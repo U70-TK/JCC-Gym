@@ -1,0 +1,400 @@
+{
+ "tables": [],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 18.7"
+  },
+  {
+   "text": "Booster Pack Table"
+  },
+  {
+   "text": "Booster Pack"
+  },
+  {
+   "text": "Offered on: 2-1"
+  },
+  {
+   "text": "3-2"
+  },
+  {
+   "text": "4-2"
+  },
+  {
+   "text": "Econ"
+  },
+  {
+   "text": "Gain 12 gold of random champions. (At least one 3-cost guaranteed!)"
+  },
+  {
+   "text": "(Each champion has a small chance of being holographic!)"
+  },
+  {
+   "text": "Booster Pack Loot Distribution"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "1.5%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "1.5%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Booster Pack Loot Distribution"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "1.5%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "1.5%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/booster-pack",
+ "patch": "18.7"
+}

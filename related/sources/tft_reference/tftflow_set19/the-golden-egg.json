@@ -1,0 +1,391 @@
+{
+ "tables": [],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "The Golden Egg Table"
+  },
+  {
+   "text": "The Golden Egg"
+  },
+  {
+   "text": "Offered on: 2-1"
+  },
+  {
+   "text": "3-2"
+  },
+  {
+   "text": "4-2"
+  },
+  {
+   "text": "Econ"
+  },
+  {
+   "text": "Gain a golden egg that hatches in 11 rounds for a huge amount of loot. Winning player combat speeds up the hatch timer by an extra round."
+  },
+  {
+   "text": "Egg Reward"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "x88"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Thief's Gloves"
+  },
+  {
+   "text": "x30"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Radiant Thief's Gloves"
+  },
+  {
+   "text": "Thief's Gloves"
+  },
+  {
+   "text": "x25"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random Radiant Item"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Infinity Force"
+  },
+  {
+   "text": "Zhonya's Paradox"
+  },
+  {
+   "text": "The Indomitable"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "x25"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Random Completed Item"
+  },
+  {
+   "text": "Random Artifact"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Random Radiant Item"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x30"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Infinity Edge"
+  },
+  {
+   "text": "Jeweled Gauntlet"
+  },
+  {
+   "text": "Striker's Flail"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Hand Of Justice"
+  },
+  {
+   "text": "Quicksilver"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Egg Reward"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "x88"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Thief's Gloves"
+  },
+  {
+   "text": "x30"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Radiant Thief's Gloves"
+  },
+  {
+   "text": "Thief's Gloves"
+  },
+  {
+   "text": "x25"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random Radiant Item"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Infinity Force"
+  },
+  {
+   "text": "Zhonya's Paradox"
+  },
+  {
+   "text": "The Indomitable"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "x25"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Random Completed Item"
+  },
+  {
+   "text": "Random Artifact"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Random Radiant Item"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x30"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Infinity Edge"
+  },
+  {
+   "text": "Jeweled Gauntlet"
+  },
+  {
+   "text": "Striker's Flail"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Hand Of Justice"
+  },
+  {
+   "text": "Quicksilver"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/the-golden-egg",
+ "patch": "19.2"
+}

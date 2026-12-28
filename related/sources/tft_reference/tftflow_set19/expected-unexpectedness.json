@@ -1,0 +1,400 @@
+{
+ "tables": [
+  [
+   [
+    "Roll",
+    "Stage 2",
+    "Stage 3",
+    "Stage 4"
+   ],
+   [
+    "25% [Dice Icon] Total 4-8",
+    "x9 [Gold Coin] Gold Coin",
+    "x15 [Gold Coin] Gold Coin",
+    "x18 [Gold Coin] Gold Coin"
+   ],
+   [
+    "36.11% [Dice Icon] Total 9-11",
+    "x2 [Random 4-cost] Random 4-cost",
+    "x2 [Lesser Champion Duplicator] Lesser Champion Duplicator x5 [Gold Coin] Gold Coin",
+    "x2 [Random 5-cost] Random 5-cost x3 [Gold Coin] Gold Coin"
+   ],
+   [
+    "31.94% [Dice Icon] Total 12-15",
+    "x2 [Component Anvil] Component Anvil x3 [Reforger] Reforger",
+    "[Completed Item Anvil] Completed Item Anvil x3 [Gold Coin] Gold Coin",
+    "[Lucky Item Chest] Lucky Item Chest x5 [Gold Coin] Gold Coin"
+   ],
+   [
+    "4.17% [Dice Icon] Total 16-17",
+    "[Artifact Item Anvil] Artifact Item Anvil",
+    "x3 [Random Components] Random Components",
+    "x2 [Random Components] Random Components [Random Completed Item] Random Completed Item"
+   ],
+   [
+    "2.78% [Dice Icon] 111, 222, 333, 444, 555, 666",
+    "[Tacticians Crown] Tacticians Crown",
+    "x2 [Random Emblems] Random Emblems",
+    "x3 [Random 5-cost] Random 5-cost [Champion Duplicator] Champion Duplicator"
+   ]
+  ],
+  [
+   [
+    "Roll",
+    "Stage 2"
+   ],
+   [
+    "25% [Dice Icon] Total 4-8",
+    "x9 [Gold Coin] Gold Coin"
+   ],
+   [
+    "36.11% [Dice Icon] Total 9-11",
+    "x2 [Random 4-cost] Random 4-cost"
+   ],
+   [
+    "31.94% [Dice Icon] Total 12-15",
+    "x2 [Component Anvil] Component Anvil x3 [Reforger] Reforger"
+   ],
+   [
+    "4.17% [Dice Icon] Total 16-17",
+    "[Artifact Item Anvil] Artifact Item Anvil"
+   ],
+   [
+    "2.78% [Dice Icon] 111, 222, 333, 444, 555, 666",
+    "[Tacticians Crown] Tacticians Crown"
+   ]
+  ],
+  [
+   [
+    "Roll",
+    "Stage 3"
+   ],
+   [
+    "25% [Dice Icon] Total 4-8",
+    "x15 [Gold Coin] Gold Coin"
+   ],
+   [
+    "36.11% [Dice Icon] Total 9-11",
+    "x2 [Lesser Champion Duplicator] Lesser Champion Duplicator x5 [Gold Coin] Gold Coin"
+   ],
+   [
+    "31.94% [Dice Icon] Total 12-15",
+    "[Completed Item Anvil] Completed Item Anvil x3 [Gold Coin] Gold Coin"
+   ],
+   [
+    "4.17% [Dice Icon] Total 16-17",
+    "x3 [Random Components] Random Components"
+   ],
+   [
+    "2.78% [Dice Icon] 111, 222, 333, 444, 555, 666",
+    "x2 [Random Emblems] Random Emblems"
+   ]
+  ],
+  [
+   [
+    "Roll",
+    "Stage 4"
+   ],
+   [
+    "25% [Dice Icon] Total 4-8",
+    "x18 [Gold Coin] Gold Coin"
+   ],
+   [
+    "36.11% [Dice Icon] Total 9-11",
+    "x2 [Random 5-cost] Random 5-cost x3 [Gold Coin] Gold Coin"
+   ],
+   [
+    "31.94% [Dice Icon] Total 12-15",
+    "[Lucky Item Chest] Lucky Item Chest x5 [Gold Coin] Gold Coin"
+   ],
+   [
+    "4.17% [Dice Icon] Total 16-17",
+    "x2 [Random Components] Random Components [Random Completed Item] Random Completed Item"
+   ],
+   [
+    "2.78% [Dice Icon] 111, 222, 333, 444, 555, 666",
+    "x3 [Random 5-cost] Random 5-cost [Champion Duplicator] Champion Duplicator"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 18.7"
+  },
+  {
+   "text": "Expected Unexpectedness Tables"
+  },
+  {
+   "text": "Expected Unexpectedness"
+  },
+  {
+   "text": "Offered on: 2-1"
+  },
+  {
+   "text": "3-2"
+  },
+  {
+   "text": "4-2"
+  },
+  {
+   "text": "Now and at the start of the next 2 stages, roll 3 dice. Gain various rewards based on their total."
+  },
+  {
+   "text": "How Expected Unexpectedness Works"
+  },
+  {
+   "text": "Roll the dice now (Stage 2) and at the start of Stages 3 and 4. The total picks the reward."
+  },
+  {
+   "text": "With Loaded Dice"
+  },
+  {
+   "table": 0
+  },
+  {
+   "table": 1
+  },
+  {
+   "table": 2
+  },
+  {
+   "table": 3
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Stage 2"
+  },
+  {
+   "text": "With Loaded Dice"
+  },
+  {
+   "text": "36.11%"
+  },
+  {
+   "text": "Total 9-11"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "31.94%"
+  },
+  {
+   "text": "Total 12-15"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Total 4-8"
+  },
+  {
+   "text": "x9"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "4.17%"
+  },
+  {
+   "text": "Total 16-17"
+  },
+  {
+   "text": "Artifact Item Anvil"
+  },
+  {
+   "text": "2.78%"
+  },
+  {
+   "text": "111, 222, 333, 444, 555, 666"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Stage 3"
+  },
+  {
+   "text": "With Loaded Dice"
+  },
+  {
+   "text": "36.11%"
+  },
+  {
+   "text": "Total 9-11"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "31.94%"
+  },
+  {
+   "text": "Total 12-15"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Total 4-8"
+  },
+  {
+   "text": "x15"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "4.17%"
+  },
+  {
+   "text": "Total 16-17"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random Components"
+  },
+  {
+   "text": "2.78%"
+  },
+  {
+   "text": "111, 222, 333, 444, 555, 666"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random Emblems"
+  },
+  {
+   "text": "Stage 4"
+  },
+  {
+   "text": "With Loaded Dice"
+  },
+  {
+   "text": "36.11%"
+  },
+  {
+   "text": "Total 9-11"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "31.94%"
+  },
+  {
+   "text": "Total 12-15"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Total 4-8"
+  },
+  {
+   "text": "x18"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "4.17%"
+  },
+  {
+   "text": "Total 16-17"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random Components"
+  },
+  {
+   "text": "Random Completed Item"
+  },
+  {
+   "text": "2.78%"
+  },
+  {
+   "text": "111, 222, 333, 444, 555, 666"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/expected-unexpectedness",
+ "patch": "18.7"
+}

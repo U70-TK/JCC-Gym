@@ -1,0 +1,232 @@
+{
+ "tables": [
+  [
+   [
+    "",
+    "Normal Kill",
+    "Crit Kill"
+   ],
+   [
+    "Chance",
+    "1 - [] Renegade Crit Chance",
+    "[] Renegade Crit Chance"
+   ],
+   [
+    "Counts as",
+    "1 Kill",
+    "[] 1.4 Kills or more (scales with Crit Damage Multiplier)"
+   ]
+  ],
+  [
+   [
+    "Drop Value",
+    "Gives",
+    "Stage 2",
+    "Stage 3",
+    "Stage 4",
+    "Stage 5+"
+   ],
+   [
+    "[] 1 Gold",
+    "[1 Gold] x1 1 Gold",
+    "80%",
+    "30%",
+    "30%",
+    "20%"
+   ],
+   [
+    "[] 2 Gold",
+    "[2 Gold] x2 2 Gold",
+    "20%",
+    "60%",
+    "48%",
+    "45%"
+   ],
+   [
+    "[] 3 Gold",
+    "[3-cost] 3-cost 50% [3 Gold] x3 3 Gold 50%",
+    "-",
+    "5%",
+    "15%",
+    "25%"
+   ],
+   [
+    "[] 4 Gold",
+    "[4-cost] 4-cost 50% [4 Gold] x4 4 Gold 50%",
+    "-",
+    "5%",
+    "5%",
+    "8%"
+   ],
+   [
+    "[] 5 Gold",
+    "[5-cost] 5-cost 50% [5 Gold] x5 5 Gold 50%",
+    "-",
+    "-",
+    "2%",
+    "2%"
+   ],
+   [
+    "[] 6 Gold",
+    "[5-cost] 5-cost 50% [6 Gold] x6 6 Gold 50%",
+    "[] Only from Crit Loot"
+   ],
+   [
+    "[] 7 Gold",
+    "[Component] Component 1 78% 1, 2 [5-cost] 5-cost 11% [7 Gold] x7 7 Gold 11%",
+    "[] Only from Crit Loot"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "How High Rolling Works"
+  },
+  {
+   "text": "High Rolling"
+  },
+  {
+   "text": "Offered on: 2-1"
+  },
+  {
+   "text": "3-2"
+  },
+  {
+   "text": "4-2"
+  },
+  {
+   "text": "Trait"
+  },
+  {
+   "text": "Renegade kills have a chance to drop loot, scaling with Critical Strike Chance. The value of the loot given can also critically strike, granting even more loot. Gain a Qiyana."
+  },
+  {
+   "text": "Total Value Earned: 0 gold"
+  },
+  {
+   "text": "S+ Renegade Reroll"
+  },
+  {
+   "text": "How High Rolling Drops Loot"
+  },
+  {
+   "text": "Renegade kills fill an invisible counter. When the counter reaches a randomly rolled threshold, the enemy drops loot."
+  },
+  {
+   "text": "Example"
+  },
+  {
+   "text": "Kills 5.12 / 6"
+  },
+  {
+   "text": "Loot Drops once Threshold is Met"
+  },
+  {
+   "text": "+1 +1.56 +1 +1.56"
+  },
+  {
+   "text": "+1 Kill +1.56 Crit Kill"
+  },
+  {
+   "text": "Every Renegade kill contributes at least 1 to the counter."
+  },
+  {
+   "text": "Renegade kills can contribute more than 1 to the counter based on the Renegade unit's Crit Chance ( 100% Crit Chance = 100% chance to provide more than 1). This is called a \"Crit Kill\"."
+  },
+  {
+   "text": "The extra amount a Crit Kill provides is the Renegade unit's Crit Damage multiplier (e.g. a 56% Crit Damage multiplier at 3 means a Crit Kill is worth 1.56)."
+  },
+  {
+   "text": "1-6 for the first threshold"
+  },
+  {
+   "text": "1-12 for the second threshold onward, 5.5 on average"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "What Each High Rolling Drop Gives by Stage"
+  },
+  {
+   "text": "When a Kill Crosses the Threshold"
+  },
+  {
+   "text": "Normal Kill Normal Loot"
+  },
+  {
+   "text": "Drop value determined by Stage (see table below)"
+  },
+  {
+   "text": "Crit Kill Crit Loot"
+  },
+  {
+   "text": "Drop value rolled by stage x 1.4 or more ( Crit Damage Multiplier ). For example, a 5 Gold roll would use the 7 Gold rewards instead."
+  },
+  {
+   "text": "If a crit loot has a decimal, round down and add the decimal value to the next loot. Always rounds down."
+  },
+  {
+   "table": 1
+  },
+  {
+   "text": "1 Maximum of 2 Components per Game"
+  },
+  {
+   "text": "2 Component odds are 50% * Crit Damage Multiplier (78% at 156% with 3 )"
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Renegade 19 High Rolling Champion 1Pool"
+  },
+  {
+   "text": "Unique 1-cost"
+  },
+  {
+   "text": "Renegade 19 High Rolling Champion 2Pool"
+  },
+  {
+   "text": "Unique 2-cost"
+  },
+  {
+   "text": "Renegade 19 High Rolling Champion 3Pool"
+  },
+  {
+   "text": "Unique 3-cost"
+  },
+  {
+   "text": "Renegade 19 High Rolling Champion 4Pool"
+  },
+  {
+   "text": "Unique 4-cost"
+  },
+  {
+   "text": "Renegade 19 High Rolling Champion 5Pool"
+  },
+  {
+   "text": "Unique 5-cost"
+  },
+  {
+   "text": "Renegade 19 High Rolling Component Pool"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/high-rolling",
+ "patch": "19.2"
+}

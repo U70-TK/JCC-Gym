@@ -1,0 +1,325 @@
+{
+ "tables": [],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.1"
+  },
+  {
+   "text": "How Cloning Works"
+  },
+  {
+   "text": "Cloning"
+  },
+  {
+   "text": "Offered on: 2-1"
+  },
+  {
+   "text": "3-2"
+  },
+  {
+   "text": "4-2"
+  },
+  {
+   "text": "After each player combat, gain a copy of a random champion on your board."
+  },
+  {
+   "text": "If you have fewer than 3 unique champions, you may instead gain gold."
+  },
+  {
+   "text": "Which Champion Cloning Copies"
+  },
+  {
+   "text": "Example board:"
+  },
+  {
+   "text": "8"
+  },
+  {
+   "text": "Juggernaut Trickshots"
+  },
+  {
+   "text": "A"
+  },
+  {
+   "text": "70% Cheapest of 2 Random Board Champions"
+  },
+  {
+   "text": "Sample draw 2 random champions, cheapest is copied"
+  },
+  {
+   "text": "20% Highest Cost of 2 Random Board Champions"
+  },
+  {
+   "text": "Sample draw 2 random champions, highest cost is copied"
+  },
+  {
+   "text": "10% Complete Random"
+  },
+  {
+   "text": "A random one of your champions is copied"
+  },
+  {
+   "text": "Each champion counts once"
+  },
+  {
+   "text": "You cannot receive 3-star units unless your board has 2 or fewer units that aren't 3-star. In other words, if you 3-star almost your entire board, Cloning will not help you get the last two or fewer 3-stars easily as it will include all the other 3-stars in its draws."
+  },
+  {
+   "text": "You cannot receive a 4 or 5-cost you have 6 or more copies of. The only exception is if the game rolls that champion for the complete random draw."
+  },
+  {
+   "text": "Cloning Odds"
+  },
+  {
+   "text": "By Champion By Cost"
+  },
+  {
+   "text": "Unique champions per cost, excluding 3-stars"
+  },
+  {
+   "text": "1 − 1 +"
+  },
+  {
+   "text": "18.8%"
+  },
+  {
+   "text": "2 − 2 +"
+  },
+  {
+   "text": "32.1%"
+  },
+  {
+   "text": "3 − 2 +"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "4 − 2 +"
+  },
+  {
+   "text": "17.9%"
+  },
+  {
+   "text": "5 − 1 +"
+  },
+  {
+   "text": "6.3%"
+  },
+  {
+   "text": "Average gold value per player combat 2.6"
+  },
+  {
+   "text": "Fewer than 3 Unique Champions: gold instead of a copy"
+  },
+  {
+   "text": "With only 3 champions at level 4 or higher, each is equally likely."
+  },
+  {
+   "text": "Pick a comp or add champions, and tap the stars above a champion to make it 3-star"
+  },
+  {
+   "text": "Juggernaut Trickshots"
+  },
+  {
+   "text": "Default"
+  },
+  {
+   "text": "Juggernaut Trickshots"
+  },
+  {
+   "text": "Renegade Reroll"
+  },
+  {
+   "text": "Choreographer Ahri"
+  },
+  {
+   "text": "Jax Seraphine Reroll"
+  },
+  {
+   "text": "Alistar Aurora"
+  },
+  {
+   "text": "Jazz Kayle"
+  },
+  {
+   "text": "Meta"
+  },
+  {
+   "text": "Sona Max Cap"
+  },
+  {
+   "text": "Beach Pop"
+  },
+  {
+   "text": "Classical Jhin"
+  },
+  {
+   "text": "Emo Slayers"
+  },
+  {
+   "text": "Illbeats Draven"
+  },
+  {
+   "text": "Ionic Jazz"
+  },
+  {
+   "text": "Juggernaut Ashe"
+  },
+  {
+   "text": "Hyperpop Reroll"
+  },
+  {
+   "text": "K/DA Reroll"
+  },
+  {
+   "text": "Malzahar Reroll"
+  },
+  {
+   "text": "R&B Pentakill"
+  },
+  {
+   "text": "Other"
+  },
+  {
+   "text": "Axe Crescendo Olaf"
+  },
+  {
+   "text": "Draven Viego"
+  },
+  {
+   "text": "Gu Feng"
+  },
+  {
+   "text": "Ionic Spark"
+  },
+  {
+   "text": "Lifeguard on Duty Renekton"
+  },
+  {
+   "text": "Punch Line Sett"
+  },
+  {
+   "text": "Senna Reroll"
+  },
+  {
+   "text": "Zeri Fast 9"
+  },
+  {
+   "text": "Bite Marks Elise"
+  },
+  {
+   "text": "Dancin' n' Prancin' Lillia"
+  },
+  {
+   "text": "Encore Ezreal"
+  },
+  {
+   "text": "Heartsteel"
+  },
+  {
+   "text": "Rock"
+  },
+  {
+   "text": "Trickshot Draven"
+  },
+  {
+   "text": "He's Electric Kennen"
+  },
+  {
+   "text": "Karthus Reroll"
+  },
+  {
+   "text": "Pentakill"
+  },
+  {
+   "text": "Renata Bodyguards"
+  },
+  {
+   "text": "Tibbers! I Can't See the Stage"
+  },
+  {
+   "text": "Main 4 Trickshot"
+  },
+  {
+   "text": "Clear Comp"
+  },
+  {
+   "text": "15.3%"
+  },
+  {
+   "text": "15.3%"
+  },
+  {
+   "text": "15.3%"
+  },
+  {
+   "text": "10.4%"
+  },
+  {
+   "text": "10.4%"
+  },
+  {
+   "text": "10.4%"
+  },
+  {
+   "text": "10.4%"
+  },
+  {
+   "text": "6.3%"
+  },
+  {
+   "text": "6.3%"
+  },
+  {
+   "text": "No champions on the board yet."
+  },
+  {
+   "text": "1 45.8%"
+  },
+  {
+   "text": "2 0%"
+  },
+  {
+   "text": "3 0%"
+  },
+  {
+   "text": "4 41.7%"
+  },
+  {
+   "text": "5 12.5%"
+  },
+  {
+   "text": "Average gold value per player combat 2.8"
+  },
+  {
+   "text": "Fewer than 3 Unique Champions: gold instead of a copy"
+  },
+  {
+   "text": "2 or fewer units that aren't 3-star: 3-star units are included in the draws. The first few rounds like this can differ."
+  },
+  {
+   "text": "No unit below 3 stars: the odds depend on earlier rounds."
+  },
+  {
+   "text": "With only 3 champions at level 4 or higher, each is equally likely."
+  },
+  {
+   "text": "-"
+  },
+  {
+   "text": "Gold Instead of a Copy"
+  },
+  {
+   "text": "Fewer than 3 Unique Champions 2 x2"
+  },
+  {
+   "text": "Gold equal to the cost of the champion it would have copied"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/cloning",
+ "patch": "19.1"
+}

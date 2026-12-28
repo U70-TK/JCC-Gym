@@ -1,0 +1,1294 @@
+{
+ "tables": [],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "Radiant Thief's Gloves Table"
+  },
+  {
+   "text": "Radiant Thief's Gloves"
+  },
+  {
+   "text": "Radiant Thiefs Gloves Data"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Deathblade"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Giant Slayer"
+  },
+  {
+   "text": "Radiant Gargoyle Stoneplate"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Edge of Night"
+  },
+  {
+   "text": "Radiant Nashor's Tooth"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bloodthirster"
+  },
+  {
+   "text": "Radiant Archangel's Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hextech Gunblade"
+  },
+  {
+   "text": "Radiant Protector's Vow"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Striker's Flail"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "Radiant Sunfire Cape"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Morellonomicon"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Red Buff"
+  },
+  {
+   "text": "Radiant Titan's Resolve"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Titan's Resolve"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Kraken's Fury"
+  },
+  {
+   "text": "Radiant Spirit Visage"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Guinsoo's Rageblade"
+  },
+  {
+   "text": "Radiant Bramble Vest"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bloodthirster"
+  },
+  {
+   "text": "Radiant Void Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Rabadon's Deathcap"
+  },
+  {
+   "text": "Radiant Nashor's Tooth"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Last Whisper"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bramble Vest"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Last Whisper"
+  },
+  {
+   "text": "Radiant Gargoyle Stoneplate"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Crownguard"
+  },
+  {
+   "text": "Radiant Void Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Protector's Vow"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Deathblade"
+  },
+  {
+   "text": "Radiant Sunfire Cape"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Steadfast Heart"
+  },
+  {
+   "text": "Radiant Dragon's Claw"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Giant Slayer"
+  },
+  {
+   "text": "Radiant Dragon's Claw"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Ionic Spark"
+  },
+  {
+   "text": "Radiant Quicksilver"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Kraken's Fury"
+  },
+  {
+   "text": "Radiant Adaptive Helm"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Guinsoo's Rageblade"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Jeweled Gauntlet"
+  },
+  {
+   "text": "Radiant Quicksilver"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Red Buff"
+  },
+  {
+   "text": "Radiant Rabadon's Deathcap"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "Radiant Archangel's Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Steadfast Heart"
+  },
+  {
+   "text": "Radiant Morellonomicon"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Jeweled Gauntlet"
+  },
+  {
+   "text": "Radiant Warmog's Armor"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Edge of Night"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hextech Gunblade"
+  },
+  {
+   "text": "Radiant Spirit Visage"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Crownguard"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Warmog's Armor"
+  },
+  {
+   "text": "Radiant Adaptive Helm"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Ionic Spark"
+  },
+  {
+   "text": "Radiant Striker's Flail"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Deathblade"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Giant Slayer"
+  },
+  {
+   "text": "Radiant Warmog's Armor"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Red Buff"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bloodthirster"
+  },
+  {
+   "text": "Radiant Spirit Visage"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hextech Gunblade"
+  },
+  {
+   "text": "Radiant Morellonomicon"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Dragon's Claw"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "Radiant Ionic Spark"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Nashor's Tooth"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Red Buff"
+  },
+  {
+   "text": "Radiant Gargoyle Stoneplate"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Adaptive Helm"
+  },
+  {
+   "text": "Radiant Titan's Resolve"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Kraken's Fury"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Guinsoo's Rageblade"
+  },
+  {
+   "text": "Radiant Quicksilver"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Void Staff"
+  },
+  {
+   "text": "Radiant Titan's Resolve"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Last Whisper"
+  },
+  {
+   "text": "Radiant Nashor's Tooth"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Last Whisper"
+  },
+  {
+   "text": "Radiant Void Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bramble Vest"
+  },
+  {
+   "text": "Radiant Hextech Gunblade"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Gargoyle Stoneplate"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Crownguard"
+  },
+  {
+   "text": "Radiant Striker's Flail"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "Radiant Protector's Vow"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sunfire Cape"
+  },
+  {
+   "text": "Radiant Archangel's Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Steadfast Heart"
+  },
+  {
+   "text": "Radiant Bloodthirster"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Jeweled Gauntlet"
+  },
+  {
+   "text": "Radiant Dragon's Claw"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Ionic Spark"
+  },
+  {
+   "text": "Radiant Guinsoo's Rageblade"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Deathblade"
+  },
+  {
+   "text": "Radiant Adaptive Helm"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Protector's Vow"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bramble Vest"
+  },
+  {
+   "text": "Radiant Quicksilver"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Steadfast Heart"
+  },
+  {
+   "text": "Radiant Rabadon's Deathcap"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Crownguard"
+  },
+  {
+   "text": "Radiant Archangel's Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Morellonomicon"
+  },
+  {
+   "text": "Radiant Edge of Night"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Jeweled Gauntlet"
+  },
+  {
+   "text": "Radiant Kraken's Fury"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Giant Slayer"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Spirit Visage"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "Radiant Sunfire Cape"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "Radiant Warmog's Armor"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Striker's Flail"
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Radiant Thiefs Gloves Data"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Deathblade"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Giant Slayer"
+  },
+  {
+   "text": "Radiant Gargoyle Stoneplate"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Edge of Night"
+  },
+  {
+   "text": "Radiant Nashor's Tooth"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bloodthirster"
+  },
+  {
+   "text": "Radiant Archangel's Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hextech Gunblade"
+  },
+  {
+   "text": "Radiant Protector's Vow"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Striker's Flail"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "Radiant Sunfire Cape"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Morellonomicon"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Red Buff"
+  },
+  {
+   "text": "Radiant Titan's Resolve"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Titan's Resolve"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Kraken's Fury"
+  },
+  {
+   "text": "Radiant Spirit Visage"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Guinsoo's Rageblade"
+  },
+  {
+   "text": "Radiant Bramble Vest"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bloodthirster"
+  },
+  {
+   "text": "Radiant Void Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Rabadon's Deathcap"
+  },
+  {
+   "text": "Radiant Nashor's Tooth"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Last Whisper"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bramble Vest"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Last Whisper"
+  },
+  {
+   "text": "Radiant Gargoyle Stoneplate"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Prismatic Crownguard"
+  },
+  {
+   "text": "Radiant Void Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Protector's Vow"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Deathblade"
+  },
+  {
+   "text": "Radiant Sunfire Cape"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Steadfast Heart"
+  },
+  {
+   "text": "Radiant Dragon's Claw"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Giant Slayer"
+  },
+  {
+   "text": "Radiant Dragon's Claw"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Ionic Spark"
+  },
+  {
+   "text": "Radiant Quicksilver"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Kraken's Fury"
+  },
+  {
+   "text": "Radiant Adaptive Helm"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Guinsoo's Rageblade"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Jeweled Gauntlet"
+  },
+  {
+   "text": "Radiant Quicksilver"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Red Buff"
+  },
+  {
+   "text": "Radiant Rabadon's Deathcap"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "Radiant Archangel's Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Steadfast Heart"
+  },
+  {
+   "text": "Radiant Morellonomicon"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Jeweled Gauntlet"
+  },
+  {
+   "text": "Radiant Warmog's Armor"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Edge of Night"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hextech Gunblade"
+  },
+  {
+   "text": "Radiant Spirit Visage"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Prismatic Crownguard"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Warmog's Armor"
+  },
+  {
+   "text": "Radiant Adaptive Helm"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Ionic Spark"
+  },
+  {
+   "text": "Radiant Striker's Flail"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Deathblade"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Giant Slayer"
+  },
+  {
+   "text": "Radiant Warmog's Armor"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Red Buff"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bloodthirster"
+  },
+  {
+   "text": "Radiant Spirit Visage"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hextech Gunblade"
+  },
+  {
+   "text": "Radiant Morellonomicon"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Dragon's Claw"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "Radiant Ionic Spark"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Nashor's Tooth"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Red Buff"
+  },
+  {
+   "text": "Radiant Gargoyle Stoneplate"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Adaptive Helm"
+  },
+  {
+   "text": "Radiant Titan's Resolve"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Kraken's Fury"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Guinsoo's Rageblade"
+  },
+  {
+   "text": "Radiant Quicksilver"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Void Staff"
+  },
+  {
+   "text": "Radiant Titan's Resolve"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Last Whisper"
+  },
+  {
+   "text": "Radiant Nashor's Tooth"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Last Whisper"
+  },
+  {
+   "text": "Radiant Void Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bramble Vest"
+  },
+  {
+   "text": "Radiant Hextech Gunblade"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Gargoyle Stoneplate"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Prismatic Crownguard"
+  },
+  {
+   "text": "Radiant Striker's Flail"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "Radiant Protector's Vow"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Sunfire Cape"
+  },
+  {
+   "text": "Radiant Archangel's Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Steadfast Heart"
+  },
+  {
+   "text": "Radiant Bloodthirster"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Jeweled Gauntlet"
+  },
+  {
+   "text": "Radiant Dragon's Claw"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Ionic Spark"
+  },
+  {
+   "text": "Radiant Guinsoo's Rageblade"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Deathblade"
+  },
+  {
+   "text": "Radiant Adaptive Helm"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Protector's Vow"
+  },
+  {
+   "text": "Radiant Evenshroud"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Bramble Vest"
+  },
+  {
+   "text": "Radiant Quicksilver"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Steadfast Heart"
+  },
+  {
+   "text": "Radiant Rabadon's Deathcap"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Prismatic Crownguard"
+  },
+  {
+   "text": "Radiant Archangel's Staff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Morellonomicon"
+  },
+  {
+   "text": "Radiant Edge of Night"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Jeweled Gauntlet"
+  },
+  {
+   "text": "Radiant Kraken's Fury"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Giant Slayer"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Spirit Visage"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "Radiant Sunfire Cape"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "Radiant Warmog's Armor"
+  },
+  {
+   "text": "1.43%"
+  },
+  {
+   "text": "Radiant Spear of Shojin"
+  },
+  {
+   "text": "Radiant Striker's Flail"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/radiant-thiefs-gloves",
+ "patch": "19.2"
+}

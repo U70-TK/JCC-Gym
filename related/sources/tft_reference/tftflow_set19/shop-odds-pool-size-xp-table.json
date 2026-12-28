@@ -1,0 +1,225 @@
+{
+ "tables": [
+  [
+   [
+    "Level",
+    "[Cost] 1",
+    "[Cost] 2",
+    "[Cost] 3",
+    "[Cost] 4",
+    "[Cost] 5"
+   ],
+   [
+    "1",
+    "100%",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "2",
+    "100%",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "3",
+    "75%",
+    "25%",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "4",
+    "55%",
+    "30%",
+    "15%",
+    "-",
+    "-"
+   ],
+   [
+    "5",
+    "45%",
+    "33%",
+    "20%",
+    "2%",
+    "-"
+   ],
+   [
+    "6",
+    "30%",
+    "40%",
+    "25%",
+    "5%",
+    "-"
+   ],
+   [
+    "7",
+    "16%",
+    "30%",
+    "43%",
+    "10%",
+    "1%"
+   ],
+   [
+    "8",
+    "15%",
+    "20%",
+    "32%",
+    "30%",
+    "3%"
+   ],
+   [
+    "9",
+    "10%",
+    "17%",
+    "25%",
+    "33%",
+    "15%"
+   ],
+   [
+    "10",
+    "5%",
+    "10%",
+    "20%",
+    "40%",
+    "25%"
+   ],
+   [
+    "11",
+    "1%",
+    "2%",
+    "12%",
+    "50%",
+    "35%"
+   ]
+  ],
+  [
+   [
+    "Rarity",
+    "Bag Size",
+    "Unique Champions",
+    "Total in Pool"
+   ],
+   [
+    "[Cost] 1",
+    "30",
+    "15",
+    "450"
+   ],
+   [
+    "[Cost] 2",
+    "25",
+    "18",
+    "450"
+   ],
+   [
+    "[Cost] 3",
+    "18",
+    "16",
+    "288"
+   ],
+   [
+    "[Cost] 4",
+    "10",
+    "22",
+    "220"
+   ],
+   [
+    "[Cost] 5",
+    "9",
+    "19",
+    "171"
+   ],
+   [
+    "[Cost] 7",
+    "9",
+    "4",
+    "36"
+   ]
+  ],
+  [
+   [
+    "Level",
+    "XP Required"
+   ],
+   [
+    "Level 1 to 2",
+    "2 XP"
+   ],
+   [
+    "Level 2 to 3",
+    "2 XP"
+   ],
+   [
+    "Level 3 to 4",
+    "6 XP"
+   ],
+   [
+    "Level 4 to 5",
+    "10 XP"
+   ],
+   [
+    "Level 5 to 6",
+    "20 XP"
+   ],
+   [
+    "Level 6 to 7",
+    "36 XP"
+   ],
+   [
+    "Level 7 to 8",
+    "60 XP"
+   ],
+   [
+    "Level 8 to 9",
+    "68 XP"
+   ],
+   [
+    "Level 9 to 10",
+    "68 XP"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "Shop Odds, Pool Size, & XP Table"
+  },
+  {
+   "text": "Shop Odds by Level"
+  },
+  {
+   "text": "Each shop slot has a chance of rolling a specific cost of unit depending on your level. This table shows the probability distribution at each level."
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "Champion Pool Size"
+  },
+  {
+   "text": "There are a fixed number of each unit cost in the shared champion pool. This table demonstrates why it is bad to be contested, especially when rolling for 3-stars."
+  },
+  {
+   "table": 1
+  },
+  {
+   "text": "Leveling"
+  },
+  {
+   "table": 2
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/shop-odds-pool-size-xp-table",
+ "patch": "19.2"
+}

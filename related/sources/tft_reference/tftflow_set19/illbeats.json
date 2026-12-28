@@ -1,0 +1,221 @@
+{
+ "tables": [
+  [
+   [
+    "dB",
+    "[] Health",
+    "[] Attack Damage",
+    "[] Ability Power",
+    "[] Gold Chance on Kill"
+   ],
+   [
+    "1",
+    "1.8% 2.7%",
+    "3.5% 5.25%",
+    "3.2% 4.8%",
+    "3% 4.5%"
+   ],
+   [
+    "2",
+    "3.6% 5.4%",
+    "7% 10.5%",
+    "6.4% 9.6%",
+    "6% 9%"
+   ],
+   [
+    "3",
+    "5.2% 7.8%",
+    "10.2% 15.3%",
+    "9.4% 14.1%",
+    "8.6% 12.9%"
+   ],
+   [
+    "4",
+    "6.8% 10.2%",
+    "13.4% 20.1%",
+    "12.4% 18.6%",
+    "11.2% 16.8%"
+   ],
+   [
+    "5",
+    "8.4% 12.6%",
+    "16.2% 24.3%",
+    "14.9% 22.35%",
+    "13.6% 20.4%"
+   ],
+   [
+    "6",
+    "10% 15%",
+    "19% 28.5%",
+    "17.4% 26.1%",
+    "15.8% 23.7%"
+   ],
+   [
+    "7",
+    "11.6% 17.4%",
+    "21.5% 32.25%",
+    "19.7% 29.55%",
+    "18% 27%"
+   ],
+   [
+    "8",
+    "13.2% 19.8%",
+    "24% 36%",
+    "22% 33%",
+    "20.2% 30.3%"
+   ],
+   [
+    "9",
+    "14.6% 21.9%",
+    "26% 39%",
+    "24% 36%",
+    "22.2% 33.3%"
+   ],
+   [
+    "10",
+    "16% 24%",
+    "28% 42%",
+    "26% 39%",
+    "24.2% 36.3%"
+   ]
+  ],
+  [
+   [
+    "Stage",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   [
+    "Gold",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.1"
+  },
+  {
+   "text": "How Illbeats Works: Mixer, Decibels and Gold per Kill"
+  },
+  {
+   "text": "Illbeats"
+  },
+  {
+   "text": "Open the Illbeats Mixer to allocate Decibels. Illbeats champions receive different stats based on your mix. Your team gains 50% of the mix."
+  },
+  {
+   "text": "(2) 10 Decibels"
+  },
+  {
+   "text": "(3) 16 Decibels"
+  },
+  {
+   "text": "(4) 18 Decibels. The mix is 50% stronger."
+  },
+  {
+   "text": "Health:"
+  },
+  {
+   "text": "Attack Damage:"
+  },
+  {
+   "text": "Ability Power:"
+  },
+  {
+   "text": "Gold Chance on Kill:"
+  },
+  {
+   "text": "(Total Gold: 0 )"
+  },
+  {
+   "text": "Illbeat Decibel Stat Conversions"
+  },
+  {
+   "text": "(2) and (3) Illbeats (4) Illbeats"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "Unspent Illbeat Decibels"
+  },
+  {
+   "text": "Unspent Illbeat decibels are spent in this order at combat start. If you lose a trait breakpoint, it removes dB in this order too."
+  },
+  {
+   "text": "Combat starts"
+  },
+  {
+   "text": "Health to 10 dB"
+  },
+  {
+   "text": "Attack Damage to 10 dB"
+  },
+  {
+   "text": "Ability Power to 10 dB"
+  },
+  {
+   "text": "Gold Chance on Kill to 10 dB"
+  },
+  {
+   "text": "Illbeats Gold on Kill"
+  },
+  {
+   "text": "Unit killed"
+  },
+  {
+   "text": "% Chance of Gold"
+  },
+  {
+   "text": "Gold Drop"
+  },
+  {
+   "text": "Player Combat rounds only"
+  },
+  {
+   "text": "Chance of a unit dropping gold depends on your Illbeats mix"
+  },
+  {
+   "text": "Illbeats unit kill gold chance matches your Illbeats mix number. Other units on your board have half the chance."
+  },
+  {
+   "text": "Gold per Drop by Stage"
+  },
+  {
+   "table": 1
+  },
+  {
+   "text": "Illbeats Mixer"
+  },
+  {
+   "text": "2 3 4"
+  },
+  {
+   "text": "Gold per Kill"
+  },
+  {
+   "text": "Stage 1 Stage 2 Stage 3 Stage 4 Stage 5 Stage 6 Stage 7 Stage 8 Stage 9"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/illbeats",
+ "patch": "19.1"
+}

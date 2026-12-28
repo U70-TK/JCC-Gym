@@ -1,0 +1,108 @@
+{
+ "tables": [
+  [
+   [
+    "Odds",
+    "Stage 1",
+    "Stage 2",
+    "Stage 3",
+    "Stage 4",
+    "Stage 5",
+    "Stage 6",
+    "Stage 7",
+    "Stage 8"
+   ],
+   [
+    "15%",
+    "[Gold] 0",
+    "[Gold] 1",
+    "[Gold] 1",
+    "[Gold] 2",
+    "[Gold] 2",
+    "[Gold] 3",
+    "[Gold] 3",
+    "[Gold] 4"
+   ],
+   [
+    "35%",
+    "[Gold] 1",
+    "[Gold] 2",
+    "[Gold] 3",
+    "[Gold] 4",
+    "[Gold] 5",
+    "[Gold] 6",
+    "[Gold] 7",
+    "[Gold] 8"
+   ],
+   [
+    "25%",
+    "[Gold] 2",
+    "[Gold] 4",
+    "[Gold] 6",
+    "[Gold] 8",
+    "[Gold] 10",
+    "[Gold] 12",
+    "[Gold] 14",
+    "[Gold] 16"
+   ],
+   [
+    "23%",
+    "[Gold] 3",
+    "[Gold] 6",
+    "[Gold] 9",
+    "[Gold] 12",
+    "[Gold] 15",
+    "[Gold] 18",
+    "[Gold] 21",
+    "[Gold] 24"
+   ],
+   [
+    "0%",
+    "[Gold] 5",
+    "[Gold] 10",
+    "[Gold] 15",
+    "[Gold] 20",
+    "[Gold] 25",
+    "[Gold] 30",
+    "[Gold] 35",
+    "[Gold] 40"
+   ],
+   [
+    "2%",
+    "[Gold] 8",
+    "[Gold] 16",
+    "[Gold] 24",
+    "[Gold] 32",
+    "[Gold] 40",
+    "[Gold] 48",
+    "[Gold] 56",
+    "[Gold] 64"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.1"
+  },
+  {
+   "text": "Gold Subscription Table"
+  },
+  {
+   "text": "Gold Subscription"
+  },
+  {
+   "text": "Illaoi grants you gold at the start of every stage."
+  },
+  {
+   "text": "Gold by Stage"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/gold-subscription",
+ "patch": "19.1"
+}

@@ -1,0 +1,1477 @@
+{
+ "tables": [
+  [
+   [
+    "",
+    "[] 3",
+    "[] 5",
+    "[] 5 Prismatic"
+   ],
+   [
+    "Win",
+    "15",
+    "20",
+    "30"
+   ],
+   [
+    "Kill",
+    "2",
+    "4",
+    "10"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "How True Damage Works"
+  },
+  {
+   "text": "True Damage"
+  },
+  {
+   "text": "While on the A-Side, earn Bling for winning player combat. On the B-Side, earn Bling for losing."
+  },
+  {
+   "text": "Every 4 rounds, choose to convert Bling into rewards or Keep Rising."
+  },
+  {
+   "text": "A-Side: Win"
+  },
+  {
+   "text": "3) True Damage members deal 18% bonus true damage. Gain 2 Bling on kill + 15 if you win combat."
+  },
+  {
+   "text": "5) 30% true damage. 4 Bling on kill + 20 if you win combat."
+  },
+  {
+   "text": "5) 67% true damage. 10 Bling on kill + 30 if you win combat."
+  },
+  {
+   "text": "Prismatic: KNOW MY NAME blasts from the record player!"
+  },
+  {
+   "text": "True Damage members deal 99% bonus true damage and earn double the bling."
+  },
+  {
+   "text": "B-Side: Lose"
+  },
+  {
+   "text": "3) After losing, gain 22 Bling + 4 per consecutive loss on the B-Side. If you win, lose 0% of your Bling."
+  },
+  {
+   "text": "5) Each round after combat, heal 2 player Health and gain 2 XP."
+  },
+  {
+   "text": "5) Each round after combat, heal 2 player Health and gain 2 XP."
+  },
+  {
+   "text": "Prismatic: GIANTS blasts from the record player!"
+  },
+  {
+   "text": "True Damage members deal 99% bonus true damage and drop gold on kill."
+  },
+  {
+   "text": "How to Earn Bling"
+  },
+  {
+   "text": "A-Side: Win"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "True Damage units gain bonus true damage."
+  },
+  {
+   "text": "Losses give zero Bling."
+  },
+  {
+   "text": "B-Side: Lose +26 +30 +34 +38 +22 Bling per Loss"
+  },
+  {
+   "text": "+4 additional Bling for each consecutive loss."
+  },
+  {
+   "text": "Winning Costs 0% of Bling"
+  },
+  {
+   "text": "Bling Cashout Conversion every 4 Player Combats"
+  },
+  {
+   "text": "You can choose which side you are on during the planning phase. A-Side is the safest option as it won't cause you to lose Bling and it provides your True Damage Units bonus True Damage."
+  },
+  {
+   "text": "True Damage Bling Cashouts"
+  },
+  {
+   "text": "0 Bling 1 Est. Value"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "30 Bling 2 Est. Value"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "60 Bling 5 Est. Value"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "100 Bling 8 Est. Value"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x9"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "3-cost True Damage Champion"
+  },
+  {
+   "text": "150 Bling 12 Est. Value"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x6"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Ekko"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "225 Bling 18 Est. Value"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Unique Emblem"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random Components"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "x12"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "300 Bling 26 Est. Value"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique Components"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Unique Completed Item"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "True Damage Emblem"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "400 Bling 40 Est. Value"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Unique Components"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "Random Completed Item"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Spatula"
+  },
+  {
+   "text": "Frying Pan"
+  },
+  {
+   "text": "x15"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "True Damage Emblem"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique Components"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique 5-cost"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Artifact Item Anvil"
+  },
+  {
+   "text": "Unique Completed Item"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "500 Bling 65 Est. Value"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x55"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "Unique Radiant Item"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "600 Bling 100 Est. Value"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x25"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Random 5-cost 2-star"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Unique Completed Items"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Hand Of Justice"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "x20"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Yasuo"
+  },
+  {
+   "text": "Yone"
+  },
+  {
+   "text": "Quicksilver"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x30"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "Akali"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "800 Bling 200 Est. Value"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Nunu & Willump"
+  },
+  {
+   "text": "Mittens"
+  },
+  {
+   "text": "Talisman of Ascension"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "x50"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Unique Radiant Items"
+  },
+  {
+   "text": "Golden Item Remover"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "x30"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Random 5-cost 2-star"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Vi"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "Radiant Edge of Night"
+  },
+  {
+   "text": "Akali"
+  },
+  {
+   "text": "x45"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "1000 Bling 500 Est. Value"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x100"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Unique Radiant Items"
+  },
+  {
+   "text": "Unique Tacticians"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "Random 5-cost 3-star"
+  },
+  {
+   "text": "Unique Tacticians"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "How to Unlock Prismatic True Damage"
+  },
+  {
+   "text": "True Damage Prismatic Tour"
+  },
+  {
+   "text": "Quest details are provided in the respective augment page."
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "True Damage 19 Cashout 0"
+  },
+  {
+   "text": "0 Cashout Breakpoints"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "True Damage 19 Cashout 1"
+  },
+  {
+   "text": "30 Cashout Breakpoints"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "True Damage 19 Cashout 2"
+  },
+  {
+   "text": "60 Cashout Breakpoints"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "True Damage 19 Cashout 3"
+  },
+  {
+   "text": "100 Cashout Breakpoints"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x9"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "3-cost True Damage Champion"
+  },
+  {
+   "text": "True Damage 19 Cashout 4"
+  },
+  {
+   "text": "150 Cashout Breakpoints"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x6"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Ekko"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "True Damage 19 Cashout 5"
+  },
+  {
+   "text": "225 Cashout Breakpoints"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Unique Emblem"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random Components"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "x12"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "True Damage 19 Cashout 6"
+  },
+  {
+   "text": "300 Cashout Breakpoints"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique Components"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Unique Completed Item"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "True Damage Emblem"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "True Damage 19 Cashout 7"
+  },
+  {
+   "text": "400 Cashout Breakpoints"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Unique Components"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "Random Completed Item"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Spatula"
+  },
+  {
+   "text": "Frying Pan"
+  },
+  {
+   "text": "x15"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "True Damage Emblem"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique Components"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique 5-cost"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Artifact Item Anvil"
+  },
+  {
+   "text": "Unique Completed Item"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "True Damage 19 Cashout 8"
+  },
+  {
+   "text": "500 Cashout Breakpoints"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x55"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "Unique Radiant Item"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "True Damage 19 Cashout 9"
+  },
+  {
+   "text": "600 Cashout Breakpoints"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x25"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Random 5-cost 2-star"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Unique Completed Items"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "Hand Of Justice"
+  },
+  {
+   "text": "Radiant Sterak's Gage"
+  },
+  {
+   "text": "x20"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Yasuo"
+  },
+  {
+   "text": "Yone"
+  },
+  {
+   "text": "Quicksilver"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "25%"
+  },
+  {
+   "text": "x30"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "Akali"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "True Damage 19 Cashout 10"
+  },
+  {
+   "text": "800 Cashout Breakpoints"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Nunu & Willump"
+  },
+  {
+   "text": "Mittens"
+  },
+  {
+   "text": "Talisman of Ascension"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Radiant Lucky Item Chest"
+  },
+  {
+   "text": "x50"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Unique Radiant Items"
+  },
+  {
+   "text": "Golden Item Remover"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "x30"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Random 5-cost 2-star"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Vi"
+  },
+  {
+   "text": "Radiant Infinity Edge"
+  },
+  {
+   "text": "Radiant Hand of Justice"
+  },
+  {
+   "text": "Radiant Edge of Night"
+  },
+  {
+   "text": "Akali"
+  },
+  {
+   "text": "x45"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "True Damage 19 Cashout 11"
+  },
+  {
+   "text": "1000 Cashout Breakpoints"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x100"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Unique Radiant Items"
+  },
+  {
+   "text": "Unique Tacticians"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "Random 5-cost 3-star"
+  },
+  {
+   "text": "Unique Tacticians"
+  },
+  {
+   "text": "Radiant Blue Buff"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/true-damage",
+ "patch": "19.2"
+}

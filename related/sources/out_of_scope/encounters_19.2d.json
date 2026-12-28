@@ -1,0 +1,255 @@
+{
+  "_about": "Opening encounters (开局奇遇) for 19.2d, removed from the dataset on 2026-12-28 because encounters are out of scope for the simulator. Official rows come from sources/official_19.19.4/galaxy.json; 超级巨星 is the hand-collected 19.2 patch-note entry. encounter_odds are TFT Set 19 values mapped by description.",
+  "encounters": [
+    {
+      "name": "超级巨星",
+      "unit_grant_interval_rounds": 3,
+      "source": "patch_19_2",
+      "note": "listed under 奇遇调整 in the 19.2 notes; the official data files carry 超级巨星 only as 萨勒芬妮's form trait, not in the encounter list"
+    },
+    {
+      "name": "彩彩彩之旅",
+      "description": "洛将本局游戏的所有强化符文都变为棱彩阶。",
+      "official_id": "19001",
+      "source": "official_data"
+    },
+    {
+      "name": "棱彩终章",
+      "description": "努努和威朗普将本局游戏的最后一个强化符文变为棱彩阶。",
+      "official_id": "19002",
+      "source": "official_data"
+    },
+    {
+      "name": "棱彩前奏",
+      "description": "阿卡丽将本局游戏的第一个强化符文变为棱彩阶。",
+      "official_id": "19003",
+      "source": "official_data"
+    },
+    {
+      "name": "黄金终章",
+      "description": "芮尔将本局游戏的最后一个强化符文换成黄金阶。",
+      "official_id": "19004",
+      "source": "official_data"
+    },
+    {
+      "name": "黄金前奏",
+      "description": "阿狸将本局游戏的第一个强化符文变为黄金阶。",
+      "official_id": "19005",
+      "source": "official_data"
+    },
+    {
+      "name": "3费开局",
+      "description": "开局时获得1个随机3费弈子。",
+      "official_id": "19006",
+      "source": "official_data"
+    },
+    {
+      "name": "2费开局",
+      "description": "开局时获得1个随机2费弈子。",
+      "official_id": "19007",
+      "source": "official_data"
+    },
+    {
+      "name": "迅捷蟹派对",
+      "description": "这个竞技场满是带着额外战利品的螃蟹。",
+      "official_id": "19009",
+      "source": "official_data"
+    },
+    {
+      "name": "2星开局",
+      "description": "你的初始弈子升至2星。",
+      "official_id": "19011",
+      "source": "official_data"
+    },
+    {
+      "name": "基础装备锻造器",
+      "description": "开局提供两个基础装备锻造器。",
+      "official_id": "19013",
+      "source": "official_data"
+    },
+    {
+      "name": "物品锻造",
+      "description": "在3-3阶段，所有玩家获得2件随机成品装备和2个重铸器。",
+      "official_id": "19015",
+      "source": "official_data"
+    },
+    {
+      "name": "侦察小队",
+      "description": "本局游戏获得+1强化符文刷新次数。",
+      "official_id": "19017",
+      "source": "official_data"
+    },
+    {
+      "name": "《Silver Scrapes》战歌响起",
+      "description": "最终2个依然存活的玩家获得70金币，以迎接一场史诗级的决战。",
+      "official_id": "19019",
+      "source": "official_data"
+    },
+    {
+      "name": "格温的赠礼",
+      "description": "在最初的2轮选秀环节，每次结束之后，格温都会为玩家送上1件基础装备和1把特殊的剪子。",
+      "official_id": "19020",
+      "source": "official_data"
+    },
+    {
+      "name": "纹章剧团",
+      "description": "史密奇以3个随机纹章开启你的旅程。",
+      "official_id": "19022",
+      "source": "official_data"
+    },
+    {
+      "name": "金币订阅",
+      "description": "俄洛伊在每个阶段开始时为你提供金币。",
+      "official_id": "19023",
+      "source": "official_data"
+    },
+    {
+      "name": "更便宜的等级",
+      "description": "迦娜使每一级所需的经验值减少2。",
+      "official_id": "19024",
+      "source": "official_data"
+    },
+    {
+      "name": "刷新次数订阅",
+      "description": "提莫每阶段为你提供免费商店刷新次数。",
+      "official_id": "19025",
+      "source": "official_data"
+    },
+    {
+      "name": "成装开局",
+      "description": "开局时获得1个【成装锻造器】。",
+      "official_id": "19026",
+      "source": "official_data"
+    },
+    {
+      "name": "棱彩之旅",
+      "description": "本局游戏提供的所有强化符文都将是棱彩阶。获得3个1费【棱彩音乐盛典】弈子。",
+      "official_id": "19027",
+      "source": "official_data"
+    },
+    {
+      "name": "金金金之旅",
+      "description": "梅尔将本局游戏的所有强化符文都变为黄金阶。",
+      "official_id": "19028",
+      "source": "official_data"
+    },
+    {
+      "name": "节奏掉落",
+      "description": "当玩家生命值跌至40及以下时，获得1个包含强力战利品的法球。",
+      "official_id": "19029",
+      "source": "official_data"
+    }
+  ],
+  "encounter_odds": {
+    "by_encounter": {
+      "彩彩彩之旅": {
+        "tft_name": "Prismatic Party",
+        "tft_odds_pct": 3.01
+      },
+      "棱彩终章": {
+        "tft_name": "Prismatic Finale",
+        "tft_odds_pct": 3.01
+      },
+      "棱彩前奏": {
+        "tft_name": "Prismatic Opener",
+        "tft_odds_pct": 3.01
+      },
+      "黄金终章": {
+        "tft_name": "Golden Finale",
+        "tft_odds_pct": 4.51
+      },
+      "黄金前奏": {
+        "tft_name": "Golden Prelude",
+        "tft_odds_pct": 4.51
+      },
+      "3费开局": {
+        "tft_name": "3 Cost Start",
+        "tft_odds_pct": 3.76
+      },
+      "2费开局": {
+        "tft_name": "2 Cost Start",
+        "tft_odds_pct": 3.76
+      },
+      "迅捷蟹派对": {
+        "tft_name": "Scuttle Party",
+        "tft_odds_pct": 4.51
+      },
+      "2星开局": {
+        "tft_name": "Upgraded Start",
+        "tft_odds_pct": 3.76
+      },
+      "基础装备锻造器": {
+        "tft_name": "Component Anvils",
+        "tft_odds_pct": 4.51
+      },
+      "物品锻造": {
+        "tft_name": "Item Forge",
+        "tft_odds_pct": 4.51
+      },
+      "侦察小队": {
+        "tft_name": "Scouting Party",
+        "tft_odds_pct": 6.02
+      },
+      "《Silver Scrapes》战歌响起": {
+        "tft_name": null,
+        "tft_odds_pct": null
+      },
+      "格温的赠礼": {
+        "tft_name": "Gwen's Gifts",
+        "tft_odds_pct": 4.51
+      },
+      "纹章剧团": {
+        "tft_name": "Emblem Ensemble",
+        "tft_odds_pct": 3.01
+      },
+      "金币订阅": {
+        "tft_name": "Gold Subscription",
+        "tft_odds_pct": 4.51
+      },
+      "更便宜的等级": {
+        "tft_name": "Cheaper Levels",
+        "tft_odds_pct": 6.02
+      },
+      "刷新次数订阅": {
+        "tft_name": "Reroll Subscription",
+        "tft_odds_pct": 4.51
+      },
+      "成装开局": {
+        "tft_name": "Completed Item Anvil",
+        "tft_odds_pct": 4.51
+      },
+      "棱彩之旅": {
+        "tft_name": "Prismatic Tour",
+        "tft_odds_pct": 2.26
+      },
+      "金金金之旅": {
+        "tft_name": "Golden Gala",
+        "tft_odds_pct": 6.02
+      },
+      "节奏掉落": {
+        "tft_name": "Beat Drop",
+        "tft_odds_pct": 3.01
+      },
+      "超级巨星": {
+        "tft_name": "Superstar",
+        "tft_odds_pct": 1.5
+      }
+    },
+    "tft_only": {
+      "Augment Crescendo": 6.02,
+      "Star Attraction": 3.01,
+      "Lucky Treasure": 2.26
+    },
+    "tft_total_pct": 100.03,
+    "mapped_total_pct": 88.74,
+    "confidence": "tft",
+    "basis": "https://tftflow.com/tables/set19/encounter-odds (patch 19.2); matched to the JCC list by description",
+    "caveat": "the JCC 19.19.4 list has 《Silver Scrapes》战歌响起, which TFT lacks, and lacks three TFT encounters, so the JCC odds cannot be identical; renormalise and pick a weight for 战歌响起 until checked in game"
+  },
+  "city_states": {
+    "status": "not_a_19x_mechanic",
+    "explanation": "城邦 was the 16.x (英雄联盟传奇) label for the opening portal chosen at the start of a game; the 16.1 notice lists them under 开场奇遇调整 with appearance odds. In 19.x the same slot is the 22 开局奇遇 rows already stored under 'encounters'; their 'country' field is empty in the official data.",
+    "appearance_odds_19x": "see encounter_odds (TFT values mapped to the JCC encounter list)",
+    "basis": "16.1 notice; 2025-12 official-feed guide page 城邦改动; official galaxy.js 19.19.4"
+  }
+}

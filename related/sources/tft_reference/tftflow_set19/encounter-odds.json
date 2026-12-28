@@ -1,0 +1,208 @@
+{
+ "tables": [
+  [
+   [
+    "Encounter",
+    "Odds",
+    "Description",
+    "Excluded Augments"
+   ],
+   [
+    "[] [] Augment Crescendo",
+    "6.02%",
+    "Malzahar changes augments this game to be silver, gold, then prismatic tier.",
+    "-"
+   ],
+   [
+    "[] [] Cheaper Levels",
+    "6.02%",
+    "Janna modifies each level to cost 2 XP less.",
+    "[Axe Crescendo] [Bite Marks] [Dancin' n' Prancin'] [He's Electric] [Punch Line]"
+   ],
+   [
+    "Excluded: [Axe Crescendo] [Bite Marks] [Dancin' n' Prancin'] [He's Electric] [Punch Line]"
+   ],
+   [
+    "[] [] Golden Gala",
+    "6.02%",
+    "Mel changes all augments to gold tier this game.",
+    "-"
+   ],
+   [
+    "[] [] Scouting Party",
+    "6.02%",
+    "Gain +1 Augment rerolls this game.",
+    "-"
+   ],
+   [
+    "[] [] Completed Item Anvil",
+    "4.51%",
+    "Ekko grants you a completed item anvil.",
+    "-"
+   ],
+   [
+    "[] [] Component Anvils",
+    "4.51%",
+    "Jinx gives you two component anvils.",
+    "-"
+   ],
+   [
+    "[] [] Gold Subscription",
+    "4.51%",
+    "Illaoi grants you gold at the start of every stage.",
+    "-"
+   ],
+   [
+    "[] [] Golden Finale",
+    "4.51%",
+    "Rell turns the last augment to gold this game.",
+    "-"
+   ],
+   [
+    "[] [] Golden Prelude",
+    "4.51%",
+    "Ahri changes the first augment to be gold this game.",
+    "-"
+   ],
+   [
+    "[] [] Gwen's Gifts",
+    "4.51%",
+    "After the first 2 carousels, Gwen gifts players a component and a special pair of scissors.",
+    "[Crafted Crafting]"
+   ],
+   [
+    "Excluded: [Crafted Crafting]"
+   ],
+   [
+    "[] [] Item Forge",
+    "4.51%",
+    "On Stage 3-3, all players gain 2 random completed items and 2 Reforgers.",
+    "[Flexible] [Forged In Strength] [Latent Forge] [Living Forge] [Nesting Anvils] [Nesting Anvils+] [Portable Forge] [Salvage Bin] [Salvage Bin+] [Spreading Roots] [Spreading Roots+] [Sweet Treats] [The Trait Tree] [The Trait Tree+]"
+   ],
+   [
+    "Excluded: [Flexible] [Forged In Strength] [Latent Forge] [Living Forge] [Nesting Anvils] [Nesting Anvils+] [Portable Forge] [Salvage Bin] [Salvage Bin+] [Spreading Roots] [Spreading Roots+] [Sweet Treats] [The Trait Tree] [The Trait Tree+]"
+   ],
+   [
+    "[] [] Reroll Subscription",
+    "4.51%",
+    "Teemo grants you free Shop rerolls every stage.",
+    "[Calculated Loss] [Patience Is A Virtue] [Prismatic Ticket] [Rolling For Days]"
+   ],
+   [
+    "Excluded: [Calculated Loss] [Patience Is A Virtue] [Prismatic Ticket] [Rolling For Days]"
+   ],
+   [
+    "[] Scuttle Party",
+    "4.51%",
+    "The stage is overrun with crabs that drop bonus loot!",
+    "[Crafted Crafting] [Heartsteel Prismatic Tour+] [Ionic Spark Prismatic Tour+] [K/DA Prismatic Tour+] [Pentakill Prismatic Tour+] [True Damage Prismatic Tour]"
+   ],
+   [
+    "Excluded: [Crafted Crafting] [Heartsteel Prismatic Tour+] [Ionic Spark Prismatic Tour+] [K/DA Prismatic Tour+] [Pentakill Prismatic Tour+] [True Damage Prismatic Tour]"
+   ],
+   [
+    "[] [] 2 Cost Start",
+    "3.76%",
+    "Start with a random 2-cost champion this game.",
+    "-"
+   ],
+   [
+    "[] [] 3 Cost Start",
+    "3.76%",
+    "Start with a random 3-cost champion this game.",
+    "-"
+   ],
+   [
+    "[] [] Upgraded Start",
+    "3.76%",
+    "Kobuko upgrades your starting champion to 2-star.",
+    "-"
+   ],
+   [
+    "[] [] Beat Drop",
+    "3.01%",
+    "Braum drops you powerful loot at 40 player health.",
+    "[Branching Out] [Branching Out+] [Cooking Pot] [Cursed Crown] [Salvage Bin] [Salvage Bin+] [Spreading Roots] [Spreading Roots+] [The Trait Tree] [The Trait Tree+]"
+   ],
+   [
+    "Excluded: [Branching Out] [Branching Out+] [Cooking Pot] [Cursed Crown] [Salvage Bin] [Salvage Bin+] [Spreading Roots] [Spreading Roots+] [The Trait Tree] [The Trait Tree+]"
+   ],
+   [
+    "[] [] Emblem Ensemble",
+    "3.01%",
+    "Smeech begins your journey with 3 random emblems.",
+    "[Arcanist Circlet] [Beach Pop Circlet] [Branching Out] [Branching Out+] [Choreographer Circlet] [Classical Circlet] [Cooking Pot] [Cursed Crown] [Flexible] [Heartsteel Circlet] [Hitmaker Circlet] [Illbeats Circlet] [Ionic Spark Circlet] [Jazz Circlet] [K/DA Circlet] [Legion Of Threes] [Pandora's Items] [Pandora's Items II] [Pandora's Items II+] [Pandora's Items II++] [Pandora's Items III] [Pentakill Circlet] [Renegade Circlet] [Rock Circlet] [Slayer Circlet] [Spreading Roots] [Spreading Roots+] [Swiftstriker Circlet] [The Trait Tree] [The Trait Tree+] [Trait Ladder] [True Damage Circlet] [U.R.F] [We Stick Together]"
+   ],
+   [
+    "Excluded: [Arcanist Circlet] [Beach Pop Circlet] [Branching Out] [Branching Out+] [Choreographer Circlet] [Classical Circlet] [Cooking Pot] [Cursed Crown] [Flexible] [Heartsteel Circlet] [Hitmaker Circlet] [Illbeats Circlet] [Ionic Spark Circlet] [Jazz Circlet] [K/DA Circlet] [Legion Of Threes] [Pandora's Items] [Pandora's Items II] [Pandora's Items II+] [Pandora's Items II++] [Pandora's Items III] [Pentakill Circlet] [Renegade Circlet] [Rock Circlet] [Slayer Circlet] [Spreading Roots] [Spreading Roots+] [Swiftstriker Circlet] [The Trait Tree] [The Trait Tree+] [Trait Ladder] [True Damage Circlet] [U.R.F] [We Stick Together]"
+   ],
+   [
+    "[] [] Prismatic Finale",
+    "3.01%",
+    "Nunu & Willump make the final augment round prismatic!",
+    "-"
+   ],
+   [
+    "[] [] Prismatic Opener",
+    "3.01%",
+    "Akali changes the first augment to prismatic this game.",
+    "-"
+   ],
+   [
+    "[] [] Prismatic Party",
+    "3.01%",
+    "Rakan changes all augments to prismatic tier this game.",
+    "-"
+   ],
+   [
+    "[] [] Star Attraction",
+    "3.01%",
+    "Gain a 5-cost champion holding a recommended item that cannot be fielded until Stage 4-6.",
+    "-"
+   ],
+   [
+    "[] [] Lucky Treasure",
+    "2.26%",
+    "On Stage 3-5, all players gain a Radiant Lucky Item Chest.",
+    "[Forged In Strength] [Latent Forge] [Living Forge] [Nesting Anvils] [Nesting Anvils+] [Pandora's Items III] [Portable Forge] [Radiant Relics] [Sweet Treats]"
+   ],
+   [
+    "Excluded: [Forged In Strength] [Latent Forge] [Living Forge] [Nesting Anvils] [Nesting Anvils+] [Pandora's Items III] [Portable Forge] [Radiant Relics] [Sweet Treats]"
+   ],
+   [
+    "[] [] Prismatic Tour",
+    "2.26%",
+    "All augments offered this game will be prismatic tier. Gain 3 different 1-cost Prismatic Tour members.",
+    "-"
+   ],
+   [
+    "[] [] Superstar",
+    "1.5%",
+    "Gain another copy of your starting champion every 3 combats.",
+    "[Weight The Worth] [Worth the Wait] [Worth the Wait II]"
+   ],
+   [
+    "Excluded: [Weight The Worth] [Worth the Wait] [Worth the Wait II]"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "Encounter Odds"
+  },
+  {
+   "text": "Encounter Odds"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/encounter-odds",
+ "patch": "19.2"
+}

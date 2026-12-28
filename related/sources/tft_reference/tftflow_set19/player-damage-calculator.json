@@ -1,0 +1,106 @@
+{
+ "tables": [
+  [
+   [
+    "Stage",
+    "Base Damage"
+   ],
+   [
+    "Stage 2",
+    "2"
+   ],
+   [
+    "Stage 3",
+    "6"
+   ],
+   [
+    "Stage 4",
+    "7"
+   ],
+   [
+    "Stage 5",
+    "10"
+   ],
+   [
+    "Stage 6",
+    "12"
+   ],
+   [
+    "Stage 7",
+    "17"
+   ],
+   [
+    "Stage 8+",
+    "150"
+   ]
+  ],
+  [
+   [
+    "Stage",
+    "Units You Can Survive"
+   ],
+   [
+    "Stage 2",
+    "-"
+   ],
+   [
+    "Stage 3",
+    "-"
+   ],
+   [
+    "Stage 4",
+    "-"
+   ],
+   [
+    "Stage 5",
+    "-"
+   ],
+   [
+    "Stage 6",
+    "-"
+   ],
+   [
+    "Stage 7",
+    "-"
+   ],
+   [
+    "Stage 8+",
+    "-"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.1"
+  },
+  {
+   "text": "Player Damage Calculator"
+  },
+  {
+   "text": "Player Damage Formula"
+  },
+  {
+   "text": "Player Damage is equal to the base stage damage + the number of surviving units on the enemy's board. For example, if you lose a player combat on Stage 2 and the opponent has 3 surviving units, you will take 2 + 3 = 5 damage."
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "Damage Calculator"
+  },
+  {
+   "text": "Stage 2 Stage 3 Stage 4 Stage 5 Stage 6 Stage 7 Stage 8+ Units surviving Damage: 2"
+  },
+  {
+   "text": "Your HP"
+  },
+  {
+   "table": 1
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/player-damage-calculator",
+ "patch": "19.1"
+}

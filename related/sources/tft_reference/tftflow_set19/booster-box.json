@@ -1,0 +1,1045 @@
+{
+ "tables": [],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.1"
+  },
+  {
+   "text": "Booster Box Tables"
+  },
+  {
+   "text": "Booster Box"
+  },
+  {
+   "text": "Offered on: 2-1"
+  },
+  {
+   "text": "3-2"
+  },
+  {
+   "text": "4-2"
+  },
+  {
+   "text": "Econ"
+  },
+  {
+   "text": "Now and at the start of the next 2 stages, gain a pack of champions. (At least one holographic guaranteed!)"
+  },
+  {
+   "text": "Booster Box Stage 2 Loot Distribution"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "1.5%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "1.5%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Booster Box Stage 3 Loot Distribution"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 1-cost 3-star"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "3%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Booster Box Stage 4 Loot Distribution"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 2-cost 3-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 1-cost 3-star"
+  },
+  {
+   "text": "4%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost 2-star"
+  },
+  {
+   "text": "4%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 1-cost 3-star"
+  },
+  {
+   "text": "4%"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "3%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 4-cost 2-star"
+  },
+  {
+   "text": "1%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 5-cost 2-star"
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Booster Box Stage 2 Loot Distribution"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "13.5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "1.5%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "1.5%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Booster Box Stage 3 Loot Distribution"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "11%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 1-cost 3-star"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "8%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "3%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Booster Box Stage 4 Loot Distribution"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 2-cost 3-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 1-cost 2-star"
+  },
+  {
+   "text": "Random 3-cost 2-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 2-cost 2-star"
+  },
+  {
+   "text": "12%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 1-cost 3-star"
+  },
+  {
+   "text": "4%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 4-cost 2-star"
+  },
+  {
+   "text": "4%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 1-cost 3-star"
+  },
+  {
+   "text": "4%"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "3%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Random 4-cost 2-star"
+  },
+  {
+   "text": "1%"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 5-cost 2-star"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/booster-box",
+ "patch": "19.1"
+}

@@ -1,0 +1,584 @@
+{
+ "tables": [
+  [
+   [
+    "Champions",
+    "Odds"
+   ],
+   [
+    "9",
+    "85%"
+   ],
+   [
+    "11",
+    "12%"
+   ],
+   [
+    "13",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Stage 2 Normal",
+    "[Random 1-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 1-cost] [Random 1-cost] [Random 1-cost] [Random 3-cost]",
+    "92%"
+   ],
+   [
+    "1 9 Twos And Threes",
+    "[Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 2-cost] [Random 3-cost] [Random 2-cost] [Random 3-cost]",
+    "5%"
+   ],
+   [
+    "1 9 All Threes",
+    "[Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost]",
+    "3%"
+   ],
+   [
+    "1 9 All Twos",
+    "[Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost]",
+    "0%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Opening",
+    "[B.F. Sword] [Chain Vest] [Giant's Belt] [Needlessly Large Rod] [Negatron Cloak] [Recurve Bow] [Sparring Gloves] [Tear Of The Goddess] [Component] [Recurve Bow] [B.F. Sword] [Needlessly Large Rod] [Sparring Gloves]",
+    "82%"
+   ],
+   [
+    "1 9 One Of All",
+    "[B.F. Sword] [Chain Vest] [Giant's Belt] [Needlessly Large Rod] [Negatron Cloak] [Recurve Bow] [Sparring Gloves] [Tear Of The Goddess] [Frying Pan] [Spatula] [Component] [Component] [Component] [Frying Pan] [Spatula]",
+    "15%"
+   ],
+   [
+    "1 9 Spats And Random",
+    "[Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula]",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Champions",
+    "Odds"
+   ],
+   [
+    "9",
+    "60%"
+   ],
+   [
+    "11",
+    "37%"
+   ],
+   [
+    "13",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Stage 3 Normal",
+    "[Random 1-cost] [Random 2-cost] [Random 2-cost] [Random 2-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 1-cost] [Random 1-cost] [Random 4-cost] [Random 4-cost]",
+    "90%"
+   ],
+   [
+    "1 9 Threes And Fours",
+    "[Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 3-cost] [Random 4-cost] [Random 3-cost] [Random 4-cost]",
+    "10%"
+   ],
+   [
+    "1 9 All Threes",
+    "[Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 3-cost]",
+    "0%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Opening",
+    "[B.F. Sword] [Chain Vest] [Giant's Belt] [Needlessly Large Rod] [Negatron Cloak] [Recurve Bow] [Sparring Gloves] [Tear Of The Goddess] [Component] [Recurve Bow] [B.F. Sword] [Needlessly Large Rod] [Sparring Gloves]",
+    "82%"
+   ],
+   [
+    "1 9 One Of All",
+    "[B.F. Sword] [Chain Vest] [Giant's Belt] [Needlessly Large Rod] [Negatron Cloak] [Recurve Bow] [Sparring Gloves] [Tear Of The Goddess] [Frying Pan] [Spatula] [Component] [Component] [Component] [Frying Pan] [Spatula]",
+    "15%"
+   ],
+   [
+    "1 9 Spats And Random",
+    "[Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula]",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Champions",
+    "Odds"
+   ],
+   [
+    "9",
+    "85%"
+   ],
+   [
+    "11",
+    "12%"
+   ],
+   [
+    "13",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Stage 4 Normal",
+    "[Random 1-cost] [Random 2-cost] [Random 2-cost] [Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 3-cost] [Random 2-cost]",
+    "80%"
+   ],
+   [
+    "1 9 More Fives",
+    "[Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 3-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost]",
+    "10%"
+   ],
+   [
+    "1 9 Fours And Fives",
+    "[Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 5-cost] [Random 4-cost] [Random 5-cost]",
+    "5%"
+   ],
+   [
+    "1 9 All Fours",
+    "[Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost]",
+    "5%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Opening",
+    "[B.F. Sword] [Chain Vest] [Giant's Belt] [Needlessly Large Rod] [Negatron Cloak] [Recurve Bow] [Sparring Gloves] [Tear Of The Goddess] [Component] [Recurve Bow] [B.F. Sword] [Needlessly Large Rod] [Sparring Gloves]",
+    "82%"
+   ],
+   [
+    "1 9 One Of All",
+    "[B.F. Sword] [Chain Vest] [Giant's Belt] [Needlessly Large Rod] [Negatron Cloak] [Recurve Bow] [Sparring Gloves] [Tear Of The Goddess] [Frying Pan] [Spatula] [Component] [Component] [Component] [Frying Pan] [Spatula]",
+    "15%"
+   ],
+   [
+    "1 9 Spats And Random",
+    "[Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula] [Component] [Component] [Frying Pan] [Spatula]",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Champions",
+    "Odds"
+   ],
+   [
+    "9",
+    "95%"
+   ],
+   [
+    "13",
+    "5%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Stage 5 Normal",
+    "[Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 3-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost]",
+    "80%"
+   ],
+   [
+    "1 9 More Fives",
+    "[Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 3-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost]",
+    "10%"
+   ],
+   [
+    "1 9 Fours And Fives",
+    "[Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 5-cost] [Random 4-cost] [Random 5-cost]",
+    "5%"
+   ],
+   [
+    "1 9 All Fours",
+    "[Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost]",
+    "5%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 All Random Full",
+    "[Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item]",
+    "25.4%"
+   ],
+   [
+    "1 9 Completed Unbuilt",
+    "[Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item]",
+    "25%"
+   ],
+   [
+    "1 9 Completed And 2 Emblems",
+    "[Completed Item] [Emblem] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Emblem] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item]",
+    "15%"
+   ],
+   [
+    "1 9 Completed And 3 Emblems",
+    "[Completed Item] [Emblem] [Completed Item] [Completed Item] [Emblem] [Completed Item] [Completed Item] [Emblem] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item]",
+    "10%"
+   ],
+   [
+    "1 9 Sword Full",
+    "[Emblem] [Deathblade] [Edge of Night] [Sterak's Gage] [Giant Slayer] [Bloodthirster] [Spear of Shojin] [Infinity Edge] [Hextech Gunblade] [Deathblade] [Edge of Night] [Sterak's Gage] [Giant Slayer]",
+    "3%"
+   ],
+   [
+    "1 9 Vest Full",
+    "[Emblem] [Edge of Night] [Bramble Vest] [Sunfire Cape] [Titan's Resolve] [Gargoyle Stoneplate] [Protector's Vow] [Steadfast Heart] [Crownguard] [Edge of Night] [Bramble Vest] [Sunfire Cape] [Titan's Resolve]",
+    "3%"
+   ],
+   [
+    "1 9 Belt Full",
+    "[Emblem] [Sterak's Gage] [Sunfire Cape] [Warmog's Armor] [Nashor's Tooth] [Evenshroud] [Spirit Visage] [Striker's Flail] [Morellonomicon] [Sterak's Gage] [Sunfire Cape] [Warmog's Armor] [Nashor's Tooth]",
+    "3%"
+   ],
+   [
+    "1 9 Bow Full",
+    "[Emblem] [Giant Slayer] [Titan's Resolve] [Nashor's Tooth] [Red Buff] [Kraken's Fury] [Void Staff] [Last Whisper] [Guinsoo's Rageblade] [Giant Slayer] [Titan's Resolve] [Nashor's Tooth] [Red Buff]",
+    "3%"
+   ],
+   [
+    "1 9 Cloak Full",
+    "[Emblem] [Bloodthirster] [Gargoyle Stoneplate] [Evenshroud] [Kraken's Fury] [Dragon's Claw] [Adaptive Helm] [Quicksilver] [Ionic Spark] [Bloodthirster] [Gargoyle Stoneplate] [Evenshroud] [Kraken's Fury]",
+    "3%"
+   ],
+   [
+    "1 9 Tear Full",
+    "[Emblem] [Spear of Shojin] [Protector's Vow] [Spirit Visage] [Void Staff] [Adaptive Helm] [Blue Buff] [Hand Of Justice] [Archangel's Staff] [Spear of Shojin] [Protector's Vow] [Spirit Visage] [Void Staff]",
+    "3%"
+   ],
+   [
+    "1 9 Gloves Full",
+    "[Emblem] [Infinity Edge] [Steadfast Heart] [Striker's Flail] [Last Whisper] [Quicksilver] [Hand Of Justice] [Thief's Gloves] [Jeweled Gauntlet] [Infinity Edge] [Steadfast Heart] [Striker's Flail] [Last Whisper]",
+    "3%"
+   ],
+   [
+    "1 9 Rod Full",
+    "[Emblem] [Hextech Gunblade] [Crownguard] [Morellonomicon] [Guinsoo's Rageblade] [Ionic Spark] [Archangel's Staff] [Jeweled Gauntlet] [Rabadon's Deathcap] [Hextech Gunblade] [Crownguard] [Morellonomicon] [Guinsoo's Rageblade]",
+    "3%"
+   ],
+   [
+    "1 9 All Tactician Items",
+    "[Tacticians Crown] [Tactician's Cape] [Tacticians Shield] [Tacticians Crown] [Tactician's Cape] [Tacticians Shield] [Tacticians Crown] [Tactician's Cape] [Tacticians Shield] [Tacticians Crown] [Tactician's Cape] [Tacticians Shield] [Tacticians Crown]",
+    "0.6%"
+   ]
+  ],
+  [
+   [
+    "Champions",
+    "Odds"
+   ],
+   [
+    "9",
+    "95%"
+   ],
+   [
+    "13",
+    "5%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Stage 5 Normal",
+    "[Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 3-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost]",
+    "80%"
+   ],
+   [
+    "1 9 More Fives",
+    "[Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 3-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost]",
+    "10%"
+   ],
+   [
+    "1 9 Fours And Fives",
+    "[Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 5-cost] [Random 4-cost] [Random 5-cost]",
+    "5%"
+   ],
+   [
+    "1 9 All Fours",
+    "[Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost]",
+    "5%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Half Full Half Comp",
+    "[Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Component] [Component] [Component] [Component] [Completed Item] [Component] [Completed Item] [Component]",
+    "50%"
+   ],
+   [
+    "1 9 Completed Unbuilt",
+    "[Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item]",
+    "25%"
+   ],
+   [
+    "1 9 Completed And 2 Emblems",
+    "[Completed Item] [Emblem] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Emblem] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item]",
+    "15%"
+   ],
+   [
+    "1 9 Completed And 3 Emblems",
+    "[Completed Item] [Emblem] [Completed Item] [Completed Item] [Emblem] [Completed Item] [Completed Item] [Emblem] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item]",
+    "10%"
+   ]
+  ],
+  [
+   [
+    "Champions",
+    "Odds"
+   ],
+   [
+    "9",
+    "100%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Stage 5 Normal",
+    "[Random 3-cost] [Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost]",
+    "80%"
+   ],
+   [
+    "1 9 More Fives",
+    "[Random 3-cost] [Random 3-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost]",
+    "10%"
+   ],
+   [
+    "1 9 Fours And Fives",
+    "[Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost] [Random 5-cost]",
+    "5%"
+   ],
+   [
+    "1 9 All Fours",
+    "[Random 5-cost] [Random 5-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 4-cost] [Random 5-cost] [Random 5-cost]",
+    "5%"
+   ]
+  ],
+  [
+   [
+    "Type",
+    "Contents",
+    "Odds"
+   ],
+   [
+    "1 9 Half Full Half Comp",
+    "[Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Component] [Component] [Component] [Component]",
+    "50%"
+   ],
+   [
+    "1 9 Completed Unbuilt",
+    "[Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item]",
+    "25%"
+   ],
+   [
+    "1 9 Completed And 2 Emblems",
+    "[Completed Item] [Emblem] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Completed Item] [Emblem] [Completed Item]",
+    "15%"
+   ],
+   [
+    "1 9 Completed And 3 Emblems",
+    "[Completed Item] [Emblem] [Completed Item] [Completed Item] [Emblem] [Completed Item] [Completed Item] [Emblem] [Completed Item]",
+    "10%"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.1"
+  },
+  {
+   "text": "Carousel Odds"
+  },
+  {
+   "text": "Stage 2"
+  },
+  {
+   "text": "Carousel Size"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "Champion Arrangements"
+  },
+  {
+   "table": 1
+  },
+  {
+   "text": "Item Arrangements"
+  },
+  {
+   "table": 2
+  },
+  {
+   "text": "Stage 3"
+  },
+  {
+   "text": "Carousel Size"
+  },
+  {
+   "table": 3
+  },
+  {
+   "text": "Champion Arrangements"
+  },
+  {
+   "table": 4
+  },
+  {
+   "text": "Item Arrangements"
+  },
+  {
+   "table": 5
+  },
+  {
+   "text": "Stage 4"
+  },
+  {
+   "text": "Carousel Size"
+  },
+  {
+   "table": 6
+  },
+  {
+   "text": "Champion Arrangements"
+  },
+  {
+   "table": 7
+  },
+  {
+   "text": "Item Arrangements"
+  },
+  {
+   "table": 8
+  },
+  {
+   "text": "Stage 5"
+  },
+  {
+   "text": "Carousel Size"
+  },
+  {
+   "table": 9
+  },
+  {
+   "text": "Champion Arrangements"
+  },
+  {
+   "table": 10
+  },
+  {
+   "text": "Item Arrangements"
+  },
+  {
+   "table": 11
+  },
+  {
+   "text": "Stage 6"
+  },
+  {
+   "text": "Carousel Size"
+  },
+  {
+   "table": 12
+  },
+  {
+   "text": "Champion Arrangements"
+  },
+  {
+   "table": 13
+  },
+  {
+   "text": "Item Arrangements"
+  },
+  {
+   "table": 14
+  },
+  {
+   "text": "Stage 7"
+  },
+  {
+   "text": "Carousel Size"
+  },
+  {
+   "table": 15
+  },
+  {
+   "text": "Champion Arrangements"
+  },
+  {
+   "table": 16
+  },
+  {
+   "text": "Item Arrangements"
+  },
+  {
+   "table": 17
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/carousel-odds",
+ "patch": "19.1"
+}

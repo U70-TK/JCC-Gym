@@ -1,0 +1,484 @@
+{
+ "tables": [
+  [
+   [
+    "Hand",
+    "Needs",
+    "Reward"
+   ],
+   [
+    "1 or 2 of a Kind Any shop that isn't one of the below hands.",
+    "[] 2 [] 2 [] 1 [] 4 [] 5",
+    "Twisted Fate",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Gold",
+    "[] 1",
+    "[] 1",
+    "[] 100",
+    "[] 100"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "Twisted Fate Tables"
+  },
+  {
+   "text": "Tango"
+  },
+  {
+   "text": "Trickshot"
+  },
+  {
+   "text": "Twisted Fate 5"
+  },
+  {
+   "text": "At the start of every player combat, your shop becomes a 5-card hand that Twisted Fate checks for rewards"
+  },
+  {
+   "text": "Amumu 3"
+  },
+  {
+   "text": "Elise 1"
+  },
+  {
+   "text": "Bard 3"
+  },
+  {
+   "text": "Yuumi 4"
+  },
+  {
+   "text": "Braum 3"
+  },
+  {
+   "text": "3 1 3 4 3"
+  },
+  {
+   "text": "= 3 of a Kind!"
+  },
+  {
+   "text": "Twisted Fate Hand Rankings"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "3 of a Kind! 3 champs of the same cost. 3 3 3 1 2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "75%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Four of a Kind! 4 champs of the same cost. 3 3 3 3 1"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique 4-cost"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x6"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Five of a Kind! Five champs of the same cost! 3 3 3 3 3"
+  },
+  {
+   "text": "First time each game 33.33%"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "x12"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "Twisted Fate"
+  },
+  {
+   "text": "x12"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Every time after 33.33%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "33.33% x12"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x6"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "fire started The full K/DA lineup: Evelynn, Ahri, K/DA Akali, and Kai'Sa."
+  },
+  {
+   "text": "Hellfire Hatchet"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "Royal Flush Five unique royals: Ashe, Viego, Qiyana, Wukong, Elise, Baron Nashor, Swain, or Mel."
+  },
+  {
+   "text": "Any 5 different"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Lucky 7s 3 7-costs in a row: Baron Nashor, Sona, Smeech, or Rakan. Duplicates count."
+  },
+  {
+   "text": "3 in a row"
+  },
+  {
+   "text": "x40"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "FOUR! Exactly four Jhins."
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "B.F. Sword"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Shop Reroll"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Partner in Crime Four or more Graves."
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "Beach Pop Emblem"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "Eternal Pact"
+  },
+  {
+   "text": "Perfect 5 of a Kind 5 copies of the same champ."
+  },
+  {
+   "text": "That champion"
+  },
+  {
+   "text": "Random Completed Item"
+  },
+  {
+   "text": "Nothin' But a Bunch of Jokers Five Twisted Fates."
+  },
+  {
+   "text": "Twisted Fate"
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Twisted Fate 19 Hand Loot Fire Started"
+  },
+  {
+   "text": "Hellfire Hatchet"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "Twisted Fate 19 Hand Loot Four"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "B.F. Sword"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Shop Reroll"
+  },
+  {
+   "text": "x4"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Twisted Fate 19 Hand Loot Heart"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "Beach Pop Emblem"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "Eternal Pact"
+  },
+  {
+   "text": "Twisted Fate 19 Hand Loot Lucky 7s"
+  },
+  {
+   "text": "x40"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Twisted Fate 19 Hand Loot Royal Flush"
+  },
+  {
+   "text": "Tacticians Crown"
+  },
+  {
+   "text": "Twisted Fate 19 3Of AKind Loot"
+  },
+  {
+   "text": "75%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "Twisted Fate 19 4Of AKind Loot"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique 4-cost"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Unique Component"
+  },
+  {
+   "text": "Twisted Fate 19 5Of AKind Loot"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "x12"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Twisted Fate"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Twisted Fate 19 5Of AKind Repeat Loot"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "Random 1-cost"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "x12"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "33.33%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x6"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/twisted-fate",
+ "patch": "19.2"
+}

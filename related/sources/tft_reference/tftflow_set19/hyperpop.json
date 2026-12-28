@@ -1,0 +1,308 @@
+{
+ "tables": [
+  [
+   [
+    "",
+    "[Hyperpop] 2 ×1",
+    "[Hyperpop] 3 ×1.5",
+    "[Hyperpop] 4 ×2.5",
+    "[Hyperpop] 5 ×3"
+   ],
+   [
+    "",
+    "3",
+    "4",
+    "7",
+    "9"
+   ],
+   [
+    "",
+    "6",
+    "9",
+    "15",
+    "18"
+   ],
+   [
+    "",
+    "12",
+    "18",
+    "30",
+    "36"
+   ],
+   [
+    "",
+    "40",
+    "60",
+    "100",
+    "120"
+   ]
+  ],
+  [
+   [
+    "Hype",
+    "Rewards"
+   ],
+   [
+    "5",
+    "x1 [Gold Coin] Gold Coin"
+   ],
+   [
+    "15",
+    "[Tiny Champion Duplicator] Tiny Champion Duplicator"
+   ],
+   [
+    "50",
+    "x2 [Gold Coin] Gold Coin"
+   ],
+   [
+    "100",
+    "x3 [Gold Coin] Gold Coin"
+   ],
+   [
+    "200",
+    "[Tiny Champion Duplicator] Tiny Champion Duplicator x1 [Gold Coin] Gold Coin"
+   ],
+   [
+    "350",
+    "[Elise] Elise 12.5% [Sett] Sett 12.5% [Zoe] Zoe 12.5% [Yunara] Yunara 12.5% x2 [Renekton] Renekton 12.5% x2 [Illaoi] Illaoi 12.5% x2 [Lucian] Lucian 12.5% x2 [Karthus] Karthus 12.5%"
+   ],
+   [
+    "450",
+    "x2 [Gold Coin] Gold Coin x2 [Item Remover] Item Remover"
+   ]
+  ],
+  [
+   [
+    "Hype",
+    "Rewards"
+   ],
+   [
+    "600",
+    "[Lesser Champion Duplicator] Lesser Champion Duplicator"
+   ],
+   [
+    "750",
+    "[Unique Component] Unique Component"
+   ],
+   [
+    "900",
+    "x9 [Gold Coin] Gold Coin"
+   ],
+   [
+    "1,050",
+    "[Ahri] Ahri 20% [Garen] Garen 20% [Xayah] Xayah 20% [Locke] Locke 20% [Shyvana] Shyvana 20%"
+   ],
+   [
+    "1,300",
+    "x3 [Gold Coin] Gold Coin [Component Anvil] Component Anvil"
+   ],
+   [
+    "1,600",
+    "[Ahri] Ahri 20% [Garen] Garen 20% [Xayah] Xayah 20% [Locke] Locke 20% [Shyvana] Shyvana 20% + [Random 5-cost] Random 5-cost"
+   ],
+   [
+    "2,050",
+    "[Same Component] [Same Component] Same Component"
+   ]
+  ],
+  [
+   [
+    "Hype",
+    "Rewards"
+   ],
+   [
+    "2,400",
+    "[Arcanist Emblem] Arcanist Emblem 20% [Choreographer Emblem] Choreographer Emblem 20% [Frontman Emblem] Frontman Emblem 20% [Hitmaker Emblem] Hitmaker Emblem 20% [Swiftstriker Emblem] Swiftstriker Emblem 20%"
+   ],
+   [
+    "2,650",
+    "x2 [Random 5-cost] Random 5-cost"
+   ],
+   [
+    "2,900",
+    "[Artifact Item Anvil] Artifact Item Anvil"
+   ],
+   [
+    "3,300",
+    "x50 [Gold Coin] Gold Coin"
+   ],
+   [
+    "3,750",
+    "Hyperpop Radiant Finale x80 [Gold Coin] Gold Coin x2 [Tacticians Crown] Tacticians Crown"
+   ]
+  ],
+  [
+   [
+    "Hype",
+    "Rewards"
+   ],
+   [
+    "5",
+    "x1 [Gold Coin] Gold Coin"
+   ],
+   [
+    "15",
+    "[Tiny Champion Duplicator] Tiny Champion Duplicator"
+   ],
+   [
+    "50",
+    "x2 [Gold Coin] Gold Coin"
+   ],
+   [
+    "100",
+    "x3 [Gold Coin] Gold Coin"
+   ],
+   [
+    "200",
+    "[Tiny Champion Duplicator] Tiny Champion Duplicator x1 [Gold Coin] Gold Coin"
+   ],
+   [
+    "350",
+    "[Elise] Elise 12.5% [Sett] Sett 12.5% [Zoe] Zoe 12.5% [Yunara] Yunara 12.5% x2 [Renekton] Renekton 12.5% x2 [Illaoi] Illaoi 12.5% x2 [Lucian] Lucian 12.5% x2 [Karthus] Karthus 12.5%"
+   ],
+   [
+    "450",
+    "x2 [Gold Coin] Gold Coin x2 [Item Remover] Item Remover"
+   ]
+  ],
+  [
+   [
+    "Hype",
+    "Rewards"
+   ],
+   [
+    "600",
+    "[Lesser Champion Duplicator] Lesser Champion Duplicator"
+   ],
+   [
+    "750",
+    "[Unique Component] Unique Component"
+   ],
+   [
+    "900",
+    "x9 [Gold Coin] Gold Coin"
+   ],
+   [
+    "1,050",
+    "[Ahri] Ahri 20% [Garen] Garen 20% [Xayah] Xayah 20% [Locke] Locke 20% [Shyvana] Shyvana 20%"
+   ],
+   [
+    "1,300",
+    "x3 [Gold Coin] Gold Coin [Component Anvil] Component Anvil"
+   ],
+   [
+    "1,600",
+    "[Ahri] Ahri 20% [Garen] Garen 20% [Xayah] Xayah 20% [Locke] Locke 20% [Shyvana] Shyvana 20% + [Random 5-cost] Random 5-cost"
+   ],
+   [
+    "2,050",
+    "[Same Component] [Same Component] Same Component"
+   ]
+  ],
+  [
+   [
+    "Hype",
+    "Rewards"
+   ],
+   [
+    "2,400",
+    "[Arcanist Emblem] Arcanist Emblem 20% [Choreographer Emblem] Choreographer Emblem 20% [Frontman Emblem] Frontman Emblem 20% [Hitmaker Emblem] Hitmaker Emblem 20% [Swiftstriker Emblem] Swiftstriker Emblem 20%"
+   ],
+   [
+    "2,650",
+    "x2 [Random 5-cost] Random 5-cost"
+   ],
+   [
+    "2,900",
+    "[Artifact Item Anvil] Artifact Item Anvil"
+   ],
+   [
+    "3,300",
+    "x50 [Gold Coin] Gold Coin"
+   ],
+   [
+    "3,750",
+    "Hyperpop Radiant Finale x80 [Gold Coin] Gold Coin x2 [Tacticians Crown] Tacticians Crown"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.1"
+  },
+  {
+   "text": "Hyperpop Tables"
+  },
+  {
+   "text": "Hyperpop"
+  },
+  {
+   "text": "Hyperpop champions gain Health and Attack Speed. After player combat, they generate 3/6/12/40 Hype based on their star level + 1 Hype per takedown."
+  },
+  {
+   "text": "Each time you hit a new Hype Level, gain special rewards! At higher trait tiers, gain more Hype!"
+  },
+  {
+   "text": "(2) 100 , 10%"
+  },
+  {
+   "text": "(3) 150 , 15% , 1.5x Hype"
+  },
+  {
+   "text": "(4) 200 , 20% , 2.5x Hype"
+  },
+  {
+   "text": "(5) 350 , 33% , 3x Hype"
+  },
+  {
+   "text": "How Hype Works"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "At the start of each Player Combat phase, your unique Hyperpop champions contribute Hype based on its star level (see table)"
+  },
+  {
+   "text": "Each Hyperpop takedown contributes 1 Hype"
+  },
+  {
+   "text": "The total Hype for the round is multiplied by the trait tier multiplier (see table)"
+  },
+  {
+   "text": "Rewards are provided as your Hype reaches each amount in the tables below"
+  },
+  {
+   "table": 1
+  },
+  {
+   "table": 2
+  },
+  {
+   "table": 3
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "table": 4
+  },
+  {
+   "table": 5
+  },
+  {
+   "table": 6
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/hyperpop",
+ "patch": "19.1"
+}

@@ -1,0 +1,313 @@
+{
+ "tables": [],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "Trait Ladder Tables"
+  },
+  {
+   "text": "Trait Ladder"
+  },
+  {
+   "text": "Offered on: 2-1"
+  },
+  {
+   "text": "3-2"
+  },
+  {
+   "text": "4-2"
+  },
+  {
+   "text": "Gain a random emblem. After fielding 2 non-unique traits in a player combat, gain a reward. Then increase the number of traits needed and the size of the reward."
+  },
+  {
+   "text": "Traits needed: /0 traits"
+  },
+  {
+   "text": "2 Traits"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "3 Traits"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "4 Traits"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "5 Traits"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "6 Traits"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x7"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "7 Traits"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "8 Traits"
+  },
+  {
+   "text": "57.14%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique Components"
+  },
+  {
+   "text": "42.86%"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "9 Traits"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "13 Traits"
+  },
+  {
+   "text": "x15"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "Radiant Thief's Gloves"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "14 Traits"
+  },
+  {
+   "text": "Masterwork Upgrade"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "2 Traits"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Reforger"
+  },
+  {
+   "text": "3 Traits"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "4 Traits"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "5 Traits"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "6 Traits"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x7"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "7 Traits"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "8 Traits"
+  },
+  {
+   "text": "57.14%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Unique Components"
+  },
+  {
+   "text": "42.86%"
+  },
+  {
+   "text": "Completed Item Anvil"
+  },
+  {
+   "text": "9 Traits"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Lucky Item Chest"
+  },
+  {
+   "text": "13 Traits"
+  },
+  {
+   "text": "x15"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Item Remover"
+  },
+  {
+   "text": "Radiant Thief's Gloves"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "14 Traits"
+  },
+  {
+   "text": "Masterwork Upgrade"
+  },
+  {
+   "text": "x10"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/trait-ladder",
+ "patch": "19.2"
+}

@@ -1,0 +1,732 @@
+{
+ "tables": [
+  [
+   [
+    "Stage",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6+"
+   ],
+   [
+    "[] Silver Orb",
+    "45%",
+    "42.75%",
+    "40.5%",
+    "40.5%",
+    "36%"
+   ],
+   [
+    "[] Blue Orb",
+    "-",
+    "2.25%",
+    "4.5%",
+    "4.5%",
+    "9%"
+   ],
+   [
+    "[] Blue Orb limit",
+    "-",
+    "1",
+    "2",
+    "2",
+    "2"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "How Unearthed Treasure Works"
+  },
+  {
+   "text": "Unearthed Treasure"
+  },
+  {
+   "text": "Offered on: 2-1"
+  },
+  {
+   "text": "3-2"
+  },
+  {
+   "text": "4-2"
+  },
+  {
+   "text": "Trait"
+  },
+  {
+   "text": "After player combat, each unique Beach Pop champion empowered by a Beach Pop instrument has a chance to uncover some loot! Gain a Taric, a Zoe, and a Renekton."
+  },
+  {
+   "text": "A Beach Pop"
+  },
+  {
+   "text": "How does Unearthed Treasure work?"
+  },
+  {
+   "text": "After every player combat, each empowered Beach Pop champion can dig up an orb."
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "What does each stage drop?"
+  },
+  {
+   "text": "Stage 2 Silver Orb"
+  },
+  {
+   "text": "75%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Tiny Champion Duplicator"
+  },
+  {
+   "text": "No Blue Orbs in Stage 2"
+  },
+  {
+   "text": "Stage 3 Silver Orb"
+  },
+  {
+   "text": "65%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Ashe"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "Stage 3 Blue Orb"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "Stage 4 Silver Orb"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "not Ashe, Renekton"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Syndra"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "not Syndra"
+  },
+  {
+   "text": "Stage 4 Blue Orb"
+  },
+  {
+   "text": "40%"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "40%"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "not Graves"
+  },
+  {
+   "text": "Stage 5 Silver Orb"
+  },
+  {
+   "text": "40%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "not Syndra"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "not Graves"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "Stage 5 Blue Orb"
+  },
+  {
+   "text": "44.44%"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "16.67%"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "16.67%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "11.11%"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "11.11%"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Stage 6+ Silver Orb"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "not Graves"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "Stage 6+ Blue Orb"
+  },
+  {
+   "text": "40%"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 2"
+  },
+  {
+   "text": "75%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Tiny Champion Duplicator"
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 3"
+  },
+  {
+   "text": "65%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Ashe"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 3 Special"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 4"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "Random 2-cost"
+  },
+  {
+   "text": "not Ashe, Renekton"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Syndra"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "not Syndra"
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 4 Special"
+  },
+  {
+   "text": "40%"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "40%"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "not Graves"
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 5"
+  },
+  {
+   "text": "40%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "Random 3-cost"
+  },
+  {
+   "text": "not Syndra"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "not Graves"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 5 Special"
+  },
+  {
+   "text": "44.44%"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "16.67%"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "16.67%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "11.11%"
+  },
+  {
+   "text": "Champion Duplicator"
+  },
+  {
+   "text": "11.11%"
+  },
+  {
+   "text": "x5"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 6"
+  },
+  {
+   "text": "50%"
+  },
+  {
+   "text": "x2"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "15%"
+  },
+  {
+   "text": "x3"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "x1"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "10%"
+  },
+  {
+   "text": "Random 4-cost"
+  },
+  {
+   "text": "not Graves"
+  },
+  {
+   "text": "5%"
+  },
+  {
+   "text": "Lesser Champion Duplicator"
+  },
+  {
+   "text": "Oceansong 19 Econ Augment Stage 6 Special"
+  },
+  {
+   "text": "40%"
+  },
+  {
+   "text": "Component Anvil"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Random Component"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "Random 5-cost"
+  },
+  {
+   "text": "20%"
+  },
+  {
+   "text": "x8"
+  },
+  {
+   "text": "Gold Coin"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/unearthed-treasure",
+ "patch": "19.2"
+}

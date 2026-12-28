@@ -1,0 +1,1015 @@
+{
+ "tables": [
+  [
+   [
+    "Roll",
+    "Odds"
+   ],
+   [
+    "No High",
+    "63%"
+   ],
+   [
+    "One High",
+    "30%"
+   ],
+   [
+    "Two High",
+    "5.8%"
+   ],
+   [
+    "Three High",
+    "1%"
+   ],
+   [
+    "All High",
+    "0.2%"
+   ]
+  ],
+  [
+   [
+    "Loot",
+    "Odds"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] x3 [Random Component] x3",
+    "31.9%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] [Random Component] x3",
+    "31.9%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] x3 [Blue Orb (Stages 1-3)] [Random Component] x2",
+    "12.4%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] x2 [Random Component] x2",
+    "12.4%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] x3 [Random Component] x5 Upgraded",
+    "2.8%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] [Random Component] x5 Upgraded",
+    "2.8%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] [Random Component] x4 Upgraded",
+    "2.3%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] x2 [Random Component] x3 Upgraded",
+    "2.3%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] x5 [Random Component] x3 Upgraded",
+    "1.1%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] x3 [Blue Orb (Stages 1-3)] x2 [Random Component]",
+    "0%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Random 1-cost] x2",
+    "48%"
+   ],
+   [
+    "[Random 2-cost]",
+    "47%"
+   ],
+   [
+    "[Gold Coin] x2 [Item Remover]",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x2 [Reforger]",
+    "3%"
+   ],
+   [
+    "[Lesser Champion Duplicator]",
+    "1%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x3 [Random 3-cost]",
+    "31%"
+   ],
+   [
+    "[Random 3-cost] x2",
+    "33%"
+   ],
+   [
+    "[Random 2-cost] x3",
+    "31%"
+   ],
+   [
+    "[Lesser Champion Duplicator] [Random 2-cost] x2",
+    "2%"
+   ],
+   [
+    "[Champion Duplicator] [Random 3-cost]",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x6 [Reforger]",
+    "2%"
+   ]
+  ],
+  [
+   [
+    "Loot",
+    "Odds"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] [Random Component] x2",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] [Random Component] x2",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] [Random Component] x3",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] x2 [Random Component] x2",
+    "13.3%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] [Random Component] x3",
+    "13.3%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] x3 [Random Component] x3 Upgraded",
+    "5%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] [Gold Orb (Stages 2-3)] [Random Component] x2 Upgraded",
+    "5%"
+   ],
+   [
+    "[Silver Orb (Stages 1-2)] [Blue Orb (Stages 1-3)] [Random Component] x2",
+    "4.4%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] x2 [Random Component] x2",
+    "4.4%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] [Gold Orb (Stages 2-3)] [Random Component] x2 Upgraded",
+    "1.4%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x3 [Random 3-cost]",
+    "31%"
+   ],
+   [
+    "[Random 3-cost] x2",
+    "33%"
+   ],
+   [
+    "[Random 2-cost] x3",
+    "31%"
+   ],
+   [
+    "[Lesser Champion Duplicator] [Random 2-cost] x2",
+    "2%"
+   ],
+   [
+    "[Champion Duplicator] [Random 3-cost]",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x6 [Reforger]",
+    "2%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Random 1-cost] x2",
+    "48%"
+   ],
+   [
+    "[Random 2-cost]",
+    "47%"
+   ],
+   [
+    "[Gold Coin] x2 [Item Remover]",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x2 [Reforger]",
+    "3%"
+   ],
+   [
+    "[Lesser Champion Duplicator]",
+    "1%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x15",
+    "20%"
+   ],
+   [
+    "[Gold Coin] x4 [Frying Pan] [Spatula] [Reforger]",
+    "15%"
+   ],
+   [
+    "[Champion Duplicator] [Gold Coin] x6",
+    "3%"
+   ],
+   [
+    "[Gold Coin] x6 [Random 4-cost] x2",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x2 [Random 3-cost] x4",
+    "13%"
+   ],
+   [
+    "[Gold Coin] [Thief's Gloves]",
+    "10%"
+   ],
+   [
+    "[Completed Item Anvil]",
+    "18%"
+   ],
+   [
+    "[Champion Duplicator] [Gold Coin] x2 [Lesser Champion Duplicator]",
+    "3%"
+   ],
+   [
+    "[Gold Coin] x5 [Random 3-cost] x3",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Loot",
+    "Odds"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Random Component] x4",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Blue Orb (Stages 1-3)] [Random Component] x3",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] x2 [Random Component] x4",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] x3 [Random Component] x3",
+    "13.3%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] x2 [Random Component] x3",
+    "13.3%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] x2 [Random Component] x2",
+    "4.4%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] [Random Component] x4",
+    "4.4%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Gold Orb (Stages 2-3)] [Random Component] x3 Upgraded",
+    "3.5%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Random Component] x5 Upgraded",
+    "3.3%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Prismatic Orb (Stage 3+)] [Random Component] x3 Upgraded",
+    "2.8%"
+   ],
+   [
+    "[Blue Orb (Stages 1-3)] [Gold Orb (Stages 2-3)] [Random Component] x3 Upgraded",
+    "1.5%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Gold Orb (Stages 2-3)] [Random Component] x4 Upgraded",
+    "0.2%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Random 3-cost]",
+    "49%"
+   ],
+   [
+    "[Gold Coin] [Random 2-cost]",
+    "46%"
+   ],
+   [
+    "[Gold Coin] x3 [Item Remover]",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x3 [Reforger]",
+    "3%"
+   ],
+   [
+    "[Lesser Champion Duplicator]",
+    "1%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x3 [Random 3-cost]",
+    "31%"
+   ],
+   [
+    "[Random 3-cost] x2",
+    "33%"
+   ],
+   [
+    "[Random 2-cost] x3",
+    "31%"
+   ],
+   [
+    "[Lesser Champion Duplicator] [Random 2-cost] x2",
+    "2%"
+   ],
+   [
+    "[Champion Duplicator] [Random 3-cost]",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x6 [Reforger]",
+    "2%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x15",
+    "20%"
+   ],
+   [
+    "[Gold Coin] x4 [Frying Pan] [Spatula] [Reforger]",
+    "15%"
+   ],
+   [
+    "[Champion Duplicator] [Gold Coin] x6",
+    "3%"
+   ],
+   [
+    "[Gold Coin] x6 [Random 4-cost] x2",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x2 [Random 3-cost] x4",
+    "13%"
+   ],
+   [
+    "[Gold Coin] [Thief's Gloves]",
+    "10%"
+   ],
+   [
+    "[Completed Item Anvil]",
+    "18%"
+   ],
+   [
+    "[Champion Duplicator] [Gold Coin] x2 [Lesser Champion Duplicator]",
+    "3%"
+   ],
+   [
+    "[Gold Coin] x5 [Random 3-cost] x3",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Item Remover] [Artifact Item Anvil] x2",
+    "15%"
+   ],
+   [
+    "[Masterwork Upgrade] x24 [Item Remover] [Component Anvil]",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x24 [Masterwork Upgrade]",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x18 [Reforger] [Completed Item Anvil] [Component Anvil] [Spatula]",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x25 [Item Remover] [Artifact Item Anvil]",
+    "10%"
+   ],
+   [
+    "[Radiant Lucky Item Chest] [Gold Coin] x10",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x18 [Reforger] [Completed Item Anvil] [Component Anvil] [Frying Pan]",
+    "15%"
+   ]
+  ],
+  [
+   [
+    "Loot",
+    "Odds"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Blue Orb (Stage 4+)] [Random Component] x2 [Component Anvil]",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] x2 [Blue Orb (Stage 4+)] [Random Component] x2 [Component Anvil]",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] x2 [Random Component] x2 [Component Anvil]",
+    "17.7%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Random Component] x3 [Component Anvil]",
+    "13.3%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] x3 [Random Component] x2 [Component Anvil]",
+    "13.3%"
+   ],
+   [
+    "[Blue Orb (Stage 4+)] x2 [Random Component] [Component Anvil]",
+    "4.4%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Random Component] x4 [Component Anvil]",
+    "4.4%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Gold Orb (Stage 4+)] [Random Component] x2 [Component Anvil] Upgraded",
+    "3.6%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] [Blue Orb (Stage 4+)] [Random Component] x3 [Component Anvil] Upgraded",
+    "3.4%"
+   ],
+   [
+    "[Silver Orb (Stage 3+)] x2 [Prismatic Orb (Stage 3+)] [Random Component] [Component Anvil] Upgraded",
+    "3.1%"
+   ],
+   [
+    "[Blue Orb (Stage 4+)] x2 [Gold Orb (Stage 4+)] [Random Component] x2 [Component Anvil] Upgraded",
+    "0.9%"
+   ],
+   [
+    "[Gold Orb (Stage 4+)] [Prismatic Orb (Stage 3+)] [Random Component] [Component Anvil] Upgraded",
+    "0.3%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Random 3-cost]",
+    "49%"
+   ],
+   [
+    "[Gold Coin] [Random 2-cost]",
+    "46%"
+   ],
+   [
+    "[Gold Coin] x3 [Item Remover]",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x3 [Reforger]",
+    "3%"
+   ],
+   [
+    "[Lesser Champion Duplicator]",
+    "1%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x4 [Random 4-cost]",
+    "49%"
+   ],
+   [
+    "[Gold Coin] x2 [Random 3-cost] x2",
+    "47%"
+   ],
+   [
+    "[Champion Duplicator] [Gold Coin] x3",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x8 [Reforger]",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x10 [Random 4-cost] x2",
+    "15.8%"
+   ],
+   [
+    "[Gold Coin] x13 [Random 5-cost]",
+    "21.1%"
+   ],
+   [
+    "[Gold Coin] x2 [Component Anvil] x2",
+    "21.1%"
+   ],
+   [
+    "[Gold Coin] x2 [Completed Item Anvil]",
+    "15.8%"
+   ],
+   [
+    "[Gold Coin] x3 [Thief's Gloves]",
+    "10.5%"
+   ],
+   [
+    "[Gold Coin] [Frying Pan] [Spatula] [Reforger] [Component Anvil]",
+    "5.3%"
+   ],
+   [
+    "[Champion Duplicator] [Gold Coin] x8",
+    "5.3%"
+   ],
+   [
+    "[Gold Coin] x7 [Random 5-cost] x2",
+    "5.3%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Item Remover] [Artifact Item Anvil] x2",
+    "15%"
+   ],
+   [
+    "[Masterwork Upgrade] x24 [Item Remover] [Component Anvil]",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x24 [Masterwork Upgrade]",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x18 [Reforger] [Completed Item Anvil] [Component Anvil] [Spatula]",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x25 [Item Remover] [Artifact Item Anvil]",
+    "10%"
+   ],
+   [
+    "[Radiant Lucky Item Chest] [Gold Coin] x10",
+    "15%"
+   ],
+   [
+    "[Gold Coin] x18 [Reforger] [Completed Item Anvil] [Component Anvil] [Frying Pan]",
+    "15%"
+   ]
+  ],
+  [
+   [
+    "Drop",
+    "Monster Health"
+   ],
+   [
+    "[Silver Orb (Stage 3+)]",
+    "66%"
+   ],
+   [
+    "[Blue Orb (Stage 4+)]",
+    "33%"
+   ],
+   [
+    "[Completed Item Anvil]",
+    "0%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Random 3-cost]",
+    "-"
+   ],
+   [
+    "[Gold Coin] [Random 2-cost]",
+    "90.2%"
+   ],
+   [
+    "[Gold Coin] x3 [Item Remover]",
+    "2%"
+   ],
+   [
+    "[Gold Coin] x3 [Reforger]",
+    "5.9%"
+   ],
+   [
+    "[Lesser Champion Duplicator]",
+    "2%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x4 [Random 4-cost]",
+    "49%"
+   ],
+   [
+    "[Gold Coin] x2 [Random 3-cost] x2",
+    "47%"
+   ],
+   [
+    "[Champion Duplicator] [Gold Coin] x3",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x8 [Reforger]",
+    "3%"
+   ]
+  ],
+  [
+   [
+    "Drop",
+    "Monster Health"
+   ],
+   [
+    "[Silver Orb (Stage 3+)]",
+    "66%"
+   ],
+   [
+    "[Blue Orb (Stage 4+)]",
+    "33%"
+   ],
+   [
+    "[Completed Item Anvil]",
+    "0%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Random 3-cost]",
+    "-"
+   ],
+   [
+    "[Gold Coin] [Random 2-cost]",
+    "90.2%"
+   ],
+   [
+    "[Gold Coin] x3 [Item Remover]",
+    "2%"
+   ],
+   [
+    "[Gold Coin] x3 [Reforger]",
+    "5.9%"
+   ],
+   [
+    "[Lesser Champion Duplicator]",
+    "2%"
+   ]
+  ],
+  [
+   [
+    "Contents",
+    "Odds"
+   ],
+   [
+    "[Gold Coin] x4 [Random 4-cost]",
+    "49%"
+   ],
+   [
+    "[Gold Coin] x2 [Random 3-cost] x2",
+    "47%"
+   ],
+   [
+    "[Champion Duplicator] [Gold Coin] x3",
+    "1%"
+   ],
+   [
+    "[Gold Coin] x8 [Reforger]",
+    "3%"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "Stage Loot & Orbs"
+  },
+  {
+   "text": "Upgraded Loot Roll"
+  },
+  {
+   "text": "Secretly rolled once at the start of the game to determine how many stages have \"Upgraded\" loot. The stage loot tables below already factor these odds in."
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "Stage 1"
+  },
+  {
+   "text": "Loot"
+  },
+  {
+   "text": "11.4% Upgraded Loot"
+  },
+  {
+   "table": 1
+  },
+  {
+   "text": "Silver Orb (Stages 1-2)"
+  },
+  {
+   "text": "2 Est. Value"
+  },
+  {
+   "table": 2
+  },
+  {
+   "text": "Blue Orb (Stages 1-3)"
+  },
+  {
+   "text": "6 Est. Value"
+  },
+  {
+   "table": 3
+  },
+  {
+   "text": "Stage 2"
+  },
+  {
+   "text": "Loot"
+  },
+  {
+   "text": "11.4% Upgraded Loot"
+  },
+  {
+   "table": 4
+  },
+  {
+   "text": "Blue Orb (Stages 1-3)"
+  },
+  {
+   "text": "6 Est. Value"
+  },
+  {
+   "table": 5
+  },
+  {
+   "text": "Silver Orb (Stages 1-2)"
+  },
+  {
+   "text": "2 Est. Value"
+  },
+  {
+   "table": 6
+  },
+  {
+   "text": "Gold Orb (Stages 2-3)"
+  },
+  {
+   "text": "15 Est. Value"
+  },
+  {
+   "table": 7
+  },
+  {
+   "text": "Stage 3"
+  },
+  {
+   "text": "Loot"
+  },
+  {
+   "text": "11.4% Upgraded Loot"
+  },
+  {
+   "table": 8
+  },
+  {
+   "text": "Silver Orb (Stage 3+)"
+  },
+  {
+   "text": "3 Est. Value"
+  },
+  {
+   "table": 9
+  },
+  {
+   "text": "Blue Orb (Stages 1-3)"
+  },
+  {
+   "text": "6 Est. Value"
+  },
+  {
+   "table": 10
+  },
+  {
+   "text": "Gold Orb (Stages 2-3)"
+  },
+  {
+   "text": "15 Est. Value"
+  },
+  {
+   "table": 11
+  },
+  {
+   "text": "Prismatic Orb (Stage 3+)"
+  },
+  {
+   "text": "40 Est. Value"
+  },
+  {
+   "table": 12
+  },
+  {
+   "text": "Stage 4"
+  },
+  {
+   "text": "Loot"
+  },
+  {
+   "text": "11.4% Upgraded Loot"
+  },
+  {
+   "table": 13
+  },
+  {
+   "text": "Silver Orb (Stage 3+)"
+  },
+  {
+   "text": "3 Est. Value"
+  },
+  {
+   "table": 14
+  },
+  {
+   "text": "Blue Orb (Stage 4+)"
+  },
+  {
+   "text": "8 Est. Value"
+  },
+  {
+   "table": 15
+  },
+  {
+   "text": "Gold Orb (Stage 4+)"
+  },
+  {
+   "text": "18 Est. Value"
+  },
+  {
+   "table": 16
+  },
+  {
+   "text": "Prismatic Orb (Stage 3+)"
+  },
+  {
+   "text": "40 Est. Value"
+  },
+  {
+   "table": 17
+  },
+  {
+   "text": "Stage 5"
+  },
+  {
+   "text": "Dragon"
+  },
+  {
+   "text": "Dragon drops loot at certain HP thresholds and on kill."
+  },
+  {
+   "table": 18
+  },
+  {
+   "text": "Silver Orb (Stage 3+)"
+  },
+  {
+   "text": "3 Est. Value"
+  },
+  {
+   "table": 19
+  },
+  {
+   "text": "Blue Orb (Stage 4+)"
+  },
+  {
+   "text": "8 Est. Value"
+  },
+  {
+   "table": 20
+  },
+  {
+   "text": "Stages 6+"
+  },
+  {
+   "text": "Elder Dragon"
+  },
+  {
+   "text": "Elder Dragon drops loot at certain HP thresholds and on kill."
+  },
+  {
+   "table": 21
+  },
+  {
+   "text": "Silver Orb (Stage 3+)"
+  },
+  {
+   "text": "3 Est. Value"
+  },
+  {
+   "table": 22
+  },
+  {
+   "text": "Blue Orb (Stage 4+)"
+  },
+  {
+   "text": "8 Est. Value"
+  },
+  {
+   "table": 23
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/stage-loot-orbs",
+ "patch": "19.2"
+}

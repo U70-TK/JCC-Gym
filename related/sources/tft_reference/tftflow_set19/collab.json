@@ -1,0 +1,1877 @@
+{
+ "tables": [
+  [
+   [
+    "[Silver Orb] Stage 2"
+   ],
+   [
+    "[1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "18%"
+   ],
+   [
+    "x2 [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "40%"
+   ],
+   [
+    "[2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "32%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion",
+    "10%"
+   ],
+   [
+    "Average Value",
+    "[Gold] 1.92"
+   ]
+  ],
+  [
+   [
+    "[Blue Orb] Stage 3"
+   ],
+   [
+    "x2 [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "18%"
+   ],
+   [
+    "[2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "26%"
+   ],
+   [
+    "[2-cost Collab Champion] [Collab] 2-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "30%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion",
+    "25%"
+   ],
+   [
+    "[4-cost Collab Champion] [Collab] 4-cost Collab Champion",
+    "1%"
+   ],
+   [
+    "Average Value",
+    "[Gold] 2.57"
+   ]
+  ],
+  [
+   [
+    "[Gold Orb] Stage 4"
+   ],
+   [
+    "[2-cost Collab Champion] [Collab] 2-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "49%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion",
+    "35%"
+   ],
+   [
+    "x2 [2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "10%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "1%"
+   ],
+   [
+    "[4-cost Collab Champion] [Collab] 4-cost Collab Champion",
+    "4%"
+   ],
+   [
+    "[5-cost Collab Champion] [Collab] 5-cost Collab Champion",
+    "1%"
+   ],
+   [
+    "Average Value",
+    "[Gold] 3.17"
+   ]
+  ],
+  [
+   [
+    "[Gold Orb] Stage 5+"
+   ],
+   [
+    "x2 [2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "29%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "39%"
+   ],
+   [
+    "[4-cost Collab Champion] [Collab] 4-cost Collab Champion",
+    "28%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion [2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "1%"
+   ],
+   [
+    "[4-cost Collab Champion] [Collab] 4-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "1%"
+   ],
+   [
+    "[5-cost Collab Champion] [Collab] 5-cost Collab Champion",
+    "2%"
+   ],
+   [
+    "Average Value",
+    "[Gold] 4.04"
+   ]
+  ],
+  [
+   [
+    "[Silver Orb] Stage 2"
+   ],
+   [
+    "[1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "18%"
+   ],
+   [
+    "x2 [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "40%"
+   ],
+   [
+    "[2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "32%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion",
+    "10%"
+   ],
+   [
+    "Average Value",
+    "[Gold] 1.92"
+   ]
+  ],
+  [
+   [
+    "[Blue Orb] Stage 3"
+   ],
+   [
+    "x2 [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "10%"
+   ],
+   [
+    "[2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "15%"
+   ],
+   [
+    "[2-cost Collab Champion] [Collab] 2-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "30%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion",
+    "44%"
+   ],
+   [
+    "[4-cost Collab Champion] [Collab] 4-cost Collab Champion",
+    "1%"
+   ],
+   [
+    "Average Value",
+    "[Gold] 2.76"
+   ]
+  ],
+  [
+   [
+    "[Gold Orb] Stage 4"
+   ],
+   [
+    "[2-cost Collab Champion] [Collab] 2-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "28%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion",
+    "53%"
+   ],
+   [
+    "x2 [2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "10%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "4%"
+   ],
+   [
+    "[4-cost Collab Champion] [Collab] 4-cost Collab Champion",
+    "4%"
+   ],
+   [
+    "[5-cost Collab Champion] [Collab] 5-cost Collab Champion",
+    "1%"
+   ],
+   [
+    "Average Value",
+    "[Gold] 3.20"
+   ]
+  ],
+  [
+   [
+    "[Gold Orb] Stage 5+"
+   ],
+   [
+    "x2 [2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "29%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "35%"
+   ],
+   [
+    "[4-cost Collab Champion] [Collab] 4-cost Collab Champion",
+    "25%"
+   ],
+   [
+    "[3-cost Collab Champion] [Collab] 3-cost Collab Champion [2-cost Collab Champion] [Collab] 2-cost Collab Champion",
+    "5%"
+   ],
+   [
+    "[4-cost Collab Champion] [Collab] 4-cost Collab Champion [1-cost Collab Champion] [Collab] 1-cost Collab Champion",
+    "4%"
+   ],
+   [
+    "[5-cost Collab Champion] [Collab] 5-cost Collab Champion",
+    "2%"
+   ],
+   [
+    "Average Value",
+    "[Gold] 4.11"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.1b"
+  },
+  {
+   "text": "How Collab Works"
+  },
+  {
+   "text": "Collab"
+  },
+  {
+   "text": "Collab champions become inspired after taking or dealing damage 8 times, gaining Attack Damage and Ability Power."
+  },
+  {
+   "text": "Every 7 inspirations during player combat, gain copies of Collab champions. (0/7)"
+  },
+  {
+   "text": "(3) 12%"
+  },
+  {
+   "text": "(5) 25%"
+  },
+  {
+   "text": "Each game a different set of champions gain the Collab trait!"
+  },
+  {
+   "text": "How to Earn Collab Cashouts"
+  },
+  {
+   "text": "Collab champions must deal or take 8 hits during player combat to become Inspired (3) 12% (5) 25%"
+  },
+  {
+   "text": "Every 7 Inspirations provides an Orb at the start of the next planning phase"
+  },
+  {
+   "text": "The same champion can't become Inspired twice in one player combat"
+  },
+  {
+   "text": "Inspiration doesn't carry over between combats, but a counter keeps track of total Inspirations and that counter carries over between combats"
+  },
+  {
+   "text": "Collab Cashout Odds by Stage"
+  },
+  {
+   "table": 0
+  },
+  {
+   "table": 1
+  },
+  {
+   "table": 2
+  },
+  {
+   "table": 3
+  },
+  {
+   "text": "Collab Champion Groups"
+  },
+  {
+   "text": "Group 1"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Camille"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Senna"
+  },
+  {
+   "text": "Tibbers"
+  },
+  {
+   "text": "Dr. Mundo"
+  },
+  {
+   "text": "Group 2"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Camille"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Yuumi"
+  },
+  {
+   "text": "Shyvana"
+  },
+  {
+   "text": "Group 3"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Twisted Fate"
+  },
+  {
+   "text": "Group 4"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Camille"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Aurora"
+  },
+  {
+   "text": "Group 5"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Shyvana"
+  },
+  {
+   "text": "Group 6"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Amumu"
+  },
+  {
+   "text": "Aurora"
+  },
+  {
+   "text": "Group 7"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Tibbers"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "Group 8"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Jhin"
+  },
+  {
+   "text": "Group 9"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Xayah"
+  },
+  {
+   "text": "Group 10"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Locke"
+  },
+  {
+   "text": "Group 11"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Senna"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Nunu & Willump"
+  },
+  {
+   "text": "Group 12"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Syndra"
+  },
+  {
+   "text": "Vladimir"
+  },
+  {
+   "text": "Group 13"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Group 14"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Jinx"
+  },
+  {
+   "text": "Group 15"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Lux"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "K'Sante"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Rell"
+  },
+  {
+   "text": "Group 16"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Briar"
+  },
+  {
+   "text": "Mel"
+  },
+  {
+   "text": "Group 17"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Garen"
+  },
+  {
+   "text": "Group 18"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Jinx"
+  },
+  {
+   "text": "Vi"
+  },
+  {
+   "text": "Group 19"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Jinx"
+  },
+  {
+   "text": "Zeri"
+  },
+  {
+   "text": "Group 20"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Ahri"
+  },
+  {
+   "text": "Group 21"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Galio"
+  },
+  {
+   "text": "Xayah"
+  },
+  {
+   "text": "Group 22"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Senna"
+  },
+  {
+   "text": "Tibbers"
+  },
+  {
+   "text": "Rell"
+  },
+  {
+   "text": "Group 23"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "K'Sante"
+  },
+  {
+   "text": "Jhin"
+  },
+  {
+   "text": "Group 24"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Lux"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Garen"
+  },
+  {
+   "text": "Group 25"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Briar"
+  },
+  {
+   "text": "Yuumi"
+  },
+  {
+   "text": "Group 26"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Lux"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Yorick"
+  },
+  {
+   "text": "Group 27"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "Group 28"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Ahri"
+  },
+  {
+   "text": "Group 29"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Senna"
+  },
+  {
+   "text": "Tibbers"
+  },
+  {
+   "text": "Twisted Fate"
+  },
+  {
+   "text": "Group 30"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Yone"
+  },
+  {
+   "text": "Group 31"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Briar"
+  },
+  {
+   "text": "Vayne"
+  },
+  {
+   "text": "Miss Fortune"
+  },
+  {
+   "text": "Group 32"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Galio"
+  },
+  {
+   "text": "Garen"
+  },
+  {
+   "text": "Group 33"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "K'Sante"
+  },
+  {
+   "text": "Mel"
+  },
+  {
+   "text": "Group 34"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Yone"
+  },
+  {
+   "text": "Group 35"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Aurora"
+  },
+  {
+   "text": "Group 36"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Lux"
+  },
+  {
+   "text": "Galio"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Dr. Mundo"
+  },
+  {
+   "text": "Group 37"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Syndra"
+  },
+  {
+   "text": "Jinx"
+  },
+  {
+   "text": "Nunu & Willump"
+  },
+  {
+   "text": "Group 38"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Dr. Mundo"
+  },
+  {
+   "text": "Group 39"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Camille"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Xayah"
+  },
+  {
+   "text": "Group 40"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "K'Sante"
+  },
+  {
+   "text": "Ahri"
+  },
+  {
+   "text": "No group matches."
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Collab Cashout Odds by Stage"
+  },
+  {
+   "table": 4
+  },
+  {
+   "table": 5
+  },
+  {
+   "table": 6
+  },
+  {
+   "table": 7
+  },
+  {
+   "text": "Collab Champion Groups"
+  },
+  {
+   "text": "Group 1"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Camille"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Senna"
+  },
+  {
+   "text": "Tibbers"
+  },
+  {
+   "text": "Dr. Mundo"
+  },
+  {
+   "text": "Group 2"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Camille"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Yuumi"
+  },
+  {
+   "text": "Shyvana"
+  },
+  {
+   "text": "Group 3"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Twisted Fate"
+  },
+  {
+   "text": "Group 4"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Camille"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Aurora"
+  },
+  {
+   "text": "Group 5"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Shyvana"
+  },
+  {
+   "text": "Group 6"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Amumu"
+  },
+  {
+   "text": "Aurora"
+  },
+  {
+   "text": "Group 7"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Tibbers"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "Group 8"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Jhin"
+  },
+  {
+   "text": "Group 9"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Xayah"
+  },
+  {
+   "text": "Group 10"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Locke"
+  },
+  {
+   "text": "Group 11"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Senna"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Nunu & Willump"
+  },
+  {
+   "text": "Group 12"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Syndra"
+  },
+  {
+   "text": "Vladimir"
+  },
+  {
+   "text": "Group 13"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Group 14"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Jinx"
+  },
+  {
+   "text": "Group 15"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Lux"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "K'Sante"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Rell"
+  },
+  {
+   "text": "Group 16"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Briar"
+  },
+  {
+   "text": "Mel"
+  },
+  {
+   "text": "Group 17"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Garen"
+  },
+  {
+   "text": "Group 18"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Jinx"
+  },
+  {
+   "text": "Vi"
+  },
+  {
+   "text": "Group 19"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Jinx"
+  },
+  {
+   "text": "Zeri"
+  },
+  {
+   "text": "Group 20"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Ahri"
+  },
+  {
+   "text": "Group 21"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Galio"
+  },
+  {
+   "text": "Xayah"
+  },
+  {
+   "text": "Group 22"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Senna"
+  },
+  {
+   "text": "Tibbers"
+  },
+  {
+   "text": "Rell"
+  },
+  {
+   "text": "Group 23"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "K'Sante"
+  },
+  {
+   "text": "Jhin"
+  },
+  {
+   "text": "Group 24"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Lux"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Garen"
+  },
+  {
+   "text": "Group 25"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Briar"
+  },
+  {
+   "text": "Yuumi"
+  },
+  {
+   "text": "Group 26"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Lux"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Yorick"
+  },
+  {
+   "text": "Group 27"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Graves"
+  },
+  {
+   "text": "Group 28"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Ahri"
+  },
+  {
+   "text": "Group 29"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Senna"
+  },
+  {
+   "text": "Tibbers"
+  },
+  {
+   "text": "Twisted Fate"
+  },
+  {
+   "text": "Group 30"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Yone"
+  },
+  {
+   "text": "Group 31"
+  },
+  {
+   "text": "Taric"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "Briar"
+  },
+  {
+   "text": "Vayne"
+  },
+  {
+   "text": "Miss Fortune"
+  },
+  {
+   "text": "Group 32"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Yunara"
+  },
+  {
+   "text": "Ezreal"
+  },
+  {
+   "text": "Galio"
+  },
+  {
+   "text": "Garen"
+  },
+  {
+   "text": "Group 33"
+  },
+  {
+   "text": "Gnar"
+  },
+  {
+   "text": "Gragas"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "K'Sante"
+  },
+  {
+   "text": "Mel"
+  },
+  {
+   "text": "Group 34"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Draven"
+  },
+  {
+   "text": "Yone"
+  },
+  {
+   "text": "Group 35"
+  },
+  {
+   "text": "Sett"
+  },
+  {
+   "text": "Varus"
+  },
+  {
+   "text": "Nasus"
+  },
+  {
+   "text": "Malzahar"
+  },
+  {
+   "text": "Aurora"
+  },
+  {
+   "text": "Group 36"
+  },
+  {
+   "text": "Kennen"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Lux"
+  },
+  {
+   "text": "Galio"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Dr. Mundo"
+  },
+  {
+   "text": "Group 37"
+  },
+  {
+   "text": "Katarina"
+  },
+  {
+   "text": "Lillia"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Syndra"
+  },
+  {
+   "text": "Jinx"
+  },
+  {
+   "text": "Nunu & Willump"
+  },
+  {
+   "text": "Group 38"
+  },
+  {
+   "text": "Kayn"
+  },
+  {
+   "text": "Renata Glasc"
+  },
+  {
+   "text": "Renekton"
+  },
+  {
+   "text": "Braum"
+  },
+  {
+   "text": "Evelynn"
+  },
+  {
+   "text": "Dr. Mundo"
+  },
+  {
+   "text": "Group 39"
+  },
+  {
+   "text": "Zoe"
+  },
+  {
+   "text": "Camille"
+  },
+  {
+   "text": "Illaoi"
+  },
+  {
+   "text": "Bard"
+  },
+  {
+   "text": "Xayah"
+  },
+  {
+   "text": "Group 40"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Karthus"
+  },
+  {
+   "text": "Qiyana"
+  },
+  {
+   "text": "K'Sante"
+  },
+  {
+   "text": "Ahri"
+  },
+  {
+   "text": "No group matches."
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/collab",
+ "patch": "19.1b"
+}

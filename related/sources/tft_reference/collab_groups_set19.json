@@ -1,0 +1,974 @@
+{
+ "_about": "合奏 (TFT: Collab) details from https://tftflow.com/tables/set19/collab (patch 19.1b). TFT source; names mapped to JCC by the shared Set 19 roster.",
+ "fixed_member": "娑娜",
+ "groups": [
+  {
+   "group": 1,
+   "members": [
+    "塔里克",
+    "卡蜜尔",
+    "伊泽瑞尔",
+    "赛娜",
+    "提伯斯",
+    "蒙多医生"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 2,
+   "members": [
+    "纳尔",
+    "卡蜜尔",
+    "内瑟斯",
+    "悠米",
+    "希瓦娜"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    4,
+    4
+   ]
+  },
+  {
+   "group": 3,
+   "members": [
+    "凯南",
+    "瑟提",
+    "卡尔萨斯",
+    "巴德",
+    "伊芙琳",
+    "崔斯特"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 4,
+   "members": [
+    "莉莉娅",
+    "卡尔萨斯",
+    "卡蜜尔",
+    "布隆",
+    "阿萝拉"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 5,
+   "members": [
+    "塔里克",
+    "凯隐",
+    "烈娜塔·戈拉斯克",
+    "巴德",
+    "希瓦娜"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 6,
+   "members": [
+    "纳尔",
+    "凯南",
+    "古拉加斯",
+    "阿木木",
+    "阿萝拉"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 7,
+   "members": [
+    "凯隐",
+    "韦鲁斯",
+    "卡尔萨斯",
+    "俄洛伊",
+    "提伯斯",
+    "格雷福斯"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 8,
+   "members": [
+    "伊莉丝",
+    "凯隐",
+    "卡尔萨斯",
+    "玛尔扎哈",
+    "烬"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 9,
+   "members": [
+    "瑟提",
+    "芸阿娜",
+    "奇亚娜",
+    "布隆",
+    "霞"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 10,
+   "members": [
+    "凯南",
+    "纳尔",
+    "伊泽瑞尔",
+    "烈娜塔·戈拉斯克",
+    "伊芙琳",
+    "洛克"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 11,
+   "members": [
+    "凯隐",
+    "芸阿娜",
+    "内瑟斯",
+    "赛娜",
+    "伊芙琳",
+    "努努和威朗普"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 12,
+   "members": [
+    "纳尔",
+    "芸阿娜",
+    "古拉加斯",
+    "奇亚娜",
+    "辛德拉",
+    "弗拉基米尔"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 13,
+   "members": [
+    "韦鲁斯",
+    "佐伊",
+    "内瑟斯",
+    "巴德",
+    "德莱文"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "group": 14,
+   "members": [
+    "伊莉丝",
+    "纳尔",
+    "古拉加斯",
+    "奇亚娜",
+    "伊泽瑞尔",
+    "金克丝"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 15,
+   "members": [
+    "卡特琳娜",
+    "拉克丝",
+    "雷克顿",
+    "奎桑提",
+    "伊芙琳",
+    "芮尔"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 16,
+   "members": [
+    "莉莉娅",
+    "俄洛伊",
+    "烈娜塔·戈拉斯克",
+    "贝蕾亚",
+    "梅尔"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 17,
+   "members": [
+    "卡特琳娜",
+    "佐伊",
+    "古拉加斯",
+    "玛尔扎哈",
+    "盖伦"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 18,
+   "members": [
+    "莉莉娅",
+    "瑟提",
+    "烈娜塔·戈拉斯克",
+    "德莱文",
+    "金克丝",
+    "蔚"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "group": 19,
+   "members": [
+    "莉莉娅",
+    "伊泽瑞尔",
+    "雷克顿",
+    "玛尔扎哈",
+    "金克丝",
+    "泽丽"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "group": 20,
+   "members": [
+    "卡特琳娜",
+    "芸阿娜",
+    "雷克顿",
+    "德莱文",
+    "阿狸"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 21,
+   "members": [
+    "卡特琳娜",
+    "塔里克",
+    "卡尔萨斯",
+    "加里奥",
+    "霞"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 22,
+   "members": [
+    "瑟提",
+    "佐伊",
+    "烈娜塔·戈拉斯克",
+    "赛娜",
+    "提伯斯",
+    "芮尔"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 23,
+   "members": [
+    "芸阿娜",
+    "佐伊",
+    "俄洛伊",
+    "奎桑提",
+    "烬"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 24,
+   "members": [
+    "韦鲁斯",
+    "拉克丝",
+    "雷克顿",
+    "布隆",
+    "盖伦"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 25,
+   "members": [
+    "瑟提",
+    "古拉加斯",
+    "卡尔萨斯",
+    "贝蕾亚",
+    "悠米"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 26,
+   "members": [
+    "莉莉娅",
+    "拉克丝",
+    "奇亚娜",
+    "巴德",
+    "约里克"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 27,
+   "members": [
+    "伊莉丝",
+    "古拉加斯",
+    "烈娜塔·戈拉斯克",
+    "德莱文",
+    "格雷福斯"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 28,
+   "members": [
+    "纳尔",
+    "塔里克",
+    "俄洛伊",
+    "玛尔扎哈",
+    "阿狸"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 29,
+   "members": [
+    "卡特琳娜",
+    "韦鲁斯",
+    "俄洛伊",
+    "赛娜",
+    "提伯斯",
+    "崔斯特"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 30,
+   "members": [
+    "伊莉丝",
+    "佐伊",
+    "内瑟斯",
+    "布隆",
+    "永恩"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 31,
+   "members": [
+    "塔里克",
+    "韦鲁斯",
+    "奇亚娜",
+    "贝蕾亚",
+    "薇恩",
+    "厄运小姐"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "group": 32,
+   "members": [
+    "莉莉娅",
+    "芸阿娜",
+    "伊泽瑞尔",
+    "加里奥",
+    "盖伦"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 33,
+   "members": [
+    "纳尔",
+    "古拉加斯",
+    "雷克顿",
+    "奎桑提",
+    "梅尔"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 34,
+   "members": [
+    "凯南",
+    "卡尔萨斯",
+    "雷克顿",
+    "德莱文",
+    "永恩"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 35,
+   "members": [
+    "瑟提",
+    "韦鲁斯",
+    "内瑟斯",
+    "玛尔扎哈",
+    "阿萝拉"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 36,
+   "members": [
+    "凯南",
+    "佐伊",
+    "拉克丝",
+    "加里奥",
+    "伊芙琳",
+    "蒙多医生"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 37,
+   "members": [
+    "卡特琳娜",
+    "莉莉娅",
+    "卡尔萨斯",
+    "辛德拉",
+    "金克丝",
+    "努努和威朗普"
+   ],
+   "costs": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "group": 38,
+   "members": [
+    "凯隐",
+    "烈娜塔·戈拉斯克",
+    "雷克顿",
+    "布隆",
+    "伊芙琳",
+    "蒙多医生"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "group": 39,
+   "members": [
+    "佐伊",
+    "卡蜜尔",
+    "俄洛伊",
+    "巴德",
+    "霞"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 40,
+   "members": [
+    "伊莉丝",
+    "卡尔萨斯",
+    "奇亚娜",
+    "奎桑提",
+    "阿狸"
+   ],
+   "costs": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "group_rules": {
+  "per_game": "one group is active per game; its units gain the 合奏 trait in addition to their own traits",
+  "selection": "not stated; assume uniform over the 40 groups and the same group for all players in a lobby",
+  "special_units": []
+ },
+ "inspiration_rules": [
+  "a 合奏 unit becomes inspired (灵光一闪) after dealing or taking damage 8 times in a player combat",
+  "the same champion cannot become inspired twice in one player combat (JCC 19.1a fixed same-name units triggering it repeatedly)",
+  "every 7 inspirations gives an orb at the start of the next planning phase; the counter carries over between combats"
+ ],
+ "cashout_by_stage": {
+  "2": {
+   "orb": "Silver Orb",
+   "rewards": [
+    {
+     "units": [
+      {
+       "cost": 1,
+       "count": 1
+      }
+     ],
+     "odds_pct": 18.0
+    },
+    {
+     "units": [
+      {
+       "cost": 1,
+       "count": 2
+      }
+     ],
+     "odds_pct": 40.0
+    },
+    {
+     "units": [
+      {
+       "cost": 2,
+       "count": 1
+      }
+     ],
+     "odds_pct": 32.0
+    },
+    {
+     "units": [
+      {
+       "cost": 3,
+       "count": 1
+      }
+     ],
+     "odds_pct": 10.0
+    }
+   ],
+   "average_gold_value": 1.92
+  },
+  "3": {
+   "orb": "Blue Orb",
+   "rewards": [
+    {
+     "units": [
+      {
+       "cost": 1,
+       "count": 2
+      }
+     ],
+     "odds_pct": 18.0
+    },
+    {
+     "units": [
+      {
+       "cost": 2,
+       "count": 1
+      }
+     ],
+     "odds_pct": 26.0
+    },
+    {
+     "units": [
+      {
+       "cost": 2,
+       "count": 1
+      },
+      {
+       "cost": 1,
+       "count": 1
+      }
+     ],
+     "odds_pct": 30.0
+    },
+    {
+     "units": [
+      {
+       "cost": 3,
+       "count": 1
+      }
+     ],
+     "odds_pct": 25.0
+    },
+    {
+     "units": [
+      {
+       "cost": 4,
+       "count": 1
+      }
+     ],
+     "odds_pct": 1.0
+    }
+   ],
+   "average_gold_value": 2.57
+  },
+  "4": {
+   "orb": "Gold Orb",
+   "rewards": [
+    {
+     "units": [
+      {
+       "cost": 2,
+       "count": 1
+      },
+      {
+       "cost": 1,
+       "count": 1
+      }
+     ],
+     "odds_pct": 49.0
+    },
+    {
+     "units": [
+      {
+       "cost": 3,
+       "count": 1
+      }
+     ],
+     "odds_pct": 35.0
+    },
+    {
+     "units": [
+      {
+       "cost": 2,
+       "count": 2
+      }
+     ],
+     "odds_pct": 10.0
+    },
+    {
+     "units": [
+      {
+       "cost": 3,
+       "count": 1
+      },
+      {
+       "cost": 1,
+       "count": 1
+      }
+     ],
+     "odds_pct": 1.0
+    },
+    {
+     "units": [
+      {
+       "cost": 4,
+       "count": 1
+      }
+     ],
+     "odds_pct": 4.0
+    },
+    {
+     "units": [
+      {
+       "cost": 5,
+       "count": 1
+      }
+     ],
+     "odds_pct": 1.0
+    }
+   ],
+   "average_gold_value": 3.17
+  },
+  "5+": {
+   "orb": "Gold Orb",
+   "rewards": [
+    {
+     "units": [
+      {
+       "cost": 2,
+       "count": 2
+      }
+     ],
+     "odds_pct": 29.0
+    },
+    {
+     "units": [
+      {
+       "cost": 3,
+       "count": 1
+      },
+      {
+       "cost": 1,
+       "count": 1
+      }
+     ],
+     "odds_pct": 39.0
+    },
+    {
+     "units": [
+      {
+       "cost": 4,
+       "count": 1
+      }
+     ],
+     "odds_pct": 28.0
+    },
+    {
+     "units": [
+      {
+       "cost": 3,
+       "count": 1
+      },
+      {
+       "cost": 2,
+       "count": 1
+      }
+     ],
+     "odds_pct": 1.0
+    },
+    {
+     "units": [
+      {
+       "cost": 4,
+       "count": 1
+      },
+      {
+       "cost": 1,
+       "count": 1
+      }
+     ],
+     "odds_pct": 1.0
+    },
+    {
+     "units": [
+      {
+       "cost": 5,
+       "count": 1
+      }
+     ],
+     "odds_pct": 2.0
+    }
+   ],
+   "average_gold_value": 4.04
+  }
+ },
+ "cashout_note": "rewards are copies of 合奏 units of the given cost; JCC 19.1a lowered reward value at stages 3/4/5 and the 3-cost chance at stages 3/4, and the page is dated 19.1b, so it should already include that",
+ "confidence": "tft",
+ "jcc_consistency": [
+  "official trait text: 每局游戏都会有不同的1组弈子获得【合奏】羁绊",
+  "JCC 19.2 notice names 阿木木 as a possible 合奏 unit (group 6 here)",
+  "owner saw 纳尔 with 合奏 in a 19.2d game (纳尔 is in 7 groups here)"
+ ]
+}

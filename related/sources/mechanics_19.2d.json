@@ -1,0 +1,3626 @@
+{
+  "_about": "Hand-curated core-system rules for 金铲铲之战 19.2d (棱彩音乐盛典). Merged into the dataset by tools/build_jcc_dataset.py. JCC sources come first (Tencent update notices, the official news feed, official data texts). Where no JCC number exists the value is taken from Teamfight Tactics Set 19 and marked confidence 'tft'. Where the two disagree the JCC value is kept and the TFT value is recorded under tft_comparison. Edit this file after checking a value in game, then re-run the build script.",
+  "_confidence_levels": {
+    "official": "stated in a Tencent update notice (sources/official_notices/), carried forward through every later notice up to 19.2d with no announced change",
+    "official_feed": "from a creator article or image published on the official jcc.qq.com news feed, not from a patch notice",
+    "official_text": "implied by wording in the official 19.19.4 data (augment, item or encounter descriptions)",
+    "community": "only third-party 19.x tools or old guides say so; no official statement found",
+    "inferred": "my reading of indirect evidence; treat as a default to confirm",
+    "tft": "no JCC source exists; taken from Teamfight Tactics Set 19 (tftflow.com tables, the League wiki's TFT pages, tactics.tools, Community Dragon). The two games share the set and agree on every value that could be cross-checked except those listed under tft_comparison"
+  },
+  "_notice_api": {
+    "list": "https://apps.game.qq.com/cmc/cross?serviceId=283&source=JK_gw&tagids=116054&typeids=1&logic=or&start=0&limit=50",
+    "detail": "https://apps.game.qq.com/cmc/complexDetail?ibiz=283&source=JK_gw&subBiz=0&id=<docID>&detailFlag=1&t=<unix>&sign=md5('JK_gw'+'JK_gw'+'283'+t)",
+    "note": "tag 116054 is the 公告 tab of jcc.qq.com; file names in sources/official_notices/ are <publish date>_<docID>.txt"
+  },
+  "shop": {
+    "slots": 5,
+    "slots_confidence": "official_text",
+    "slots_basis": "augment 商店回溯器: 刷新出与上次商店相同的5张棋子",
+    "refresh_cost": 2,
+    "refresh_cost_confidence": "tft",
+    "refresh_cost_basis": "League wiki TFT:Arena: refresh costs 2 gold; a third-party JCC 19.x PC tool says the same (每次刷新2金); no official JCC notice states the price",
+    "odds_columns": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5+"
+    ],
+    "odds_columns_note": "the fifth column is the legendary bucket; the TFT table also has only five columns although the set has 7-cost units, so the four 7-cost units are assumed to roll from the fifth column",
+    "odds_by_level": {
+      "1": [
+        100,
+        0,
+        0,
+        0,
+        0
+      ],
+      "2": [
+        100,
+        0,
+        0,
+        0,
+        0
+      ],
+      "3": [
+        75,
+        25,
+        0,
+        0,
+        0
+      ],
+      "4": [
+        55,
+        30,
+        15,
+        0,
+        0
+      ],
+      "5": [
+        45,
+        33,
+        20,
+        2,
+        0
+      ],
+      "6": [
+        30,
+        40,
+        25,
+        5,
+        0
+      ],
+      "7": [
+        19,
+        30,
+        40,
+        10,
+        1
+      ],
+      "8": [
+        15,
+        20,
+        32,
+        30,
+        3
+      ],
+      "9": [
+        10,
+        17,
+        25,
+        33,
+        15
+      ],
+      "10": [
+        5,
+        10,
+        20,
+        40,
+        25
+      ],
+      "11": [
+        1,
+        2,
+        12,
+        50,
+        35
+      ]
+    },
+    "odds_basis": {
+      "1": "tft: tftflow Set 19 table (patch 19.2)",
+      "2-5": "official_feed: full table image in the S16 guide on the official feed (2025-12-04, sources/official_notices/feed_2025-12-04_s16_guide_xp_and_odds_table.png); no notice since 2023-11 changes levels 2-5",
+      "6": "official: 3.23 notice (2023-11-23) 25/40/30/5/0 => 30/40/25/5/0; unchanged since",
+      "7": "official: 17.1 notice (2026-04-22) 16/30/43/10/1 => 19/30/40/10/1; unchanged since",
+      "8": "official: 16.1 notice (2025-12-03) 17/24/32/24/3 => 15/20/32/30/3; unchanged since",
+      "9": "official: 16.1 notice (2025-12-03) 12/18/25/33/12 => 10/17/25/33/15; unchanged since",
+      "10": "official: 3.23 notice lists 5/10/20/40/25 as unchanged; same in the 2025-12 table image",
+      "11": "tft: tftflow Set 19 table (patch 19.2); in JCC level 11 is reachable only with the 异兽绘卷 item"
+    },
+    "odds_confidence": "official",
+    "odds_caveat": "the 18.1 and 19.1 launch notices contain no system-adjustment section, so this is the last announced state; between 2024-09 and 2025-12 the notices skipped at least one odds change (the 16.1 'before' row differs from the 4.18 'after' row), so an unannounced change is possible",
+    "pool_size_by_cost": {
+      "1": 30,
+      "2": 25,
+      "3": 18,
+      "4": 10,
+      "5": 9,
+      "7": 9
+    },
+    "pool_size_basis": {
+      "1-5": "official: 4.15 notice (2024-08-05) 英雄池数量调整 22/20/17 => 30/25/18, 4费 10, 5费 9; the same 30/25/18/10/9 header is on the 2025-12 official-feed odds table; no later notice changes it",
+      "7": "tft: tftflow lists 7-cost bag size 9 (4 units, 36 in pool); consistent with the JCC 16.1 notice that units above 5-cost keep the legendary count"
+    },
+    "pool_size_confidence": "official",
+    "pool_rules": [
+      {
+        "rule": "the pool is shared by all players; selling a unit returns its copies to the pool",
+        "basis": "official beginner site; 16.1 notice"
+      },
+      {
+        "rule": "an unlocked unit appears in the rightmost shop slot at the next refresh, and has the same pool count as other units of its cost",
+        "basis": "16.1 notice; 19.1 notice repeats the next-refresh rule"
+      },
+      {
+        "rule": "players who unlocked the same unit draw from one shared pool for it",
+        "basis": "16.1 notice"
+      },
+      {
+        "rule": "if you own no copy of an unlocked unit its appearance rate drops, and recovers when you buy it again",
+        "basis": "16.1 notice; the 2025-12 official-feed guide gives a floor of 20% of normal"
+      },
+      {
+        "rule": "for 4-cost and higher unlockables with few unlockers, appearance drops sharply once you hold 3 copies; normal again when four players have unlocked it",
+        "basis": "16.1 notice"
+      },
+      {
+        "rule": "an unlocked unit can always be rolled even if the pool is short",
+        "basis": "18.7 notice (2026-11-18) 系统性调整"
+      }
+    ],
+    "pool_rules_caveat": "the unlock rules were written for 16.1; 19.1 says the unlock mechanic returns but restates only the next-refresh rule",
+    "tft_comparison": {
+      "source": "https://tftflow.com/tables/set19/shop-odds-pool-size-xp-table",
+      "agrees": [
+        "odds at levels 2-6 and 8-10",
+        "pool sizes 30/25/18/10/9"
+      ],
+      "conflicts": [
+        {
+          "field": "odds_by_level.7",
+          "jcc": [
+            19,
+            30,
+            40,
+            10,
+            1
+          ],
+          "tft": [
+            16,
+            30,
+            43,
+            10,
+            1
+          ],
+          "kept": "jcc",
+          "jcc_basis": "JCC 17.1 notice (2026-04-22) reverted 16/30/43/10/1 to 19/30/40/10/1"
+        }
+      ]
+    }
+  },
+  "economy": {
+    "players": 8,
+    "starting_player_hp": 100,
+    "players_basis": "official beginner site text",
+    "level_cap": 10,
+    "level_cap_basis": "official: 3.23 notice made 10 the maximum level; 17.5b restored a 9 cap only for a returning-season mode; item 异兽绘卷 allows level 11 at 999 XP",
+    "xp_by_level_meaning": "XP needed to go from the previous level to this level",
+    "xp_to_reach_level_11_with_item": 999,
+    "xp_by_level": {
+      "2": 2,
+      "3": 2,
+      "4": 6,
+      "5": 10,
+      "6": 20,
+      "7": 36,
+      "8": 56,
+      "9": 68,
+      "10": 68
+    },
+    "xp_basis": {
+      "2-7": "official: 4.15 notice (2024-08-05) lists 升至2..10级 as 2/2/6/10/20/36/48/76/76; levels 2-7 never changed afterwards",
+      "8": "official: 16.1 48 => 60, then 18.2 (2026-09-09) 60 => 56; the 18.2a rollback names only levels 9 and 10",
+      "9": "official: 16.1 76 => 68, 16.3 => 76, 16.4 => 68, 18.2 => 64, 18.2a (2026-09-16) => 68",
+      "10": "official: 4.23 76 => 84, 16.1 => 68, 18.2 => 64, 18.2a => 68",
+      "11": "official_text: item 异兽绘卷, 通过获得999经验值到达11级"
+    },
+    "xp_confidence": "official",
+    "xp_caveat": "every 'before' value in this chain matches the previous 'after' value, so the chain has no gaps; the 19.1 launch notice announces no XP change",
+    "xp_purchase": {
+      "gold": 4,
+      "xp": 4
+    },
+    "xp_purchase_confidence": "official_feed",
+    "xp_purchase_basis": "official beginner site (4金币=4点经验); 19.x augment 上进心 lowers 购买经验的费用 by 1",
+    "passive_xp_per_round": 2,
+    "passive_xp_confidence": "official_feed",
+    "passive_xp_basis": "official beginner site: 每个回合都会固定获得2点经验",
+    "interest": {
+      "gold_per_step": 10,
+      "interest_per_step": 1,
+      "cap": 5
+    },
+    "interest_confidence": "official_feed",
+    "interest_basis": "official 19.x augment text defines interest as 每储存10金币 extra gold; the default cap of 5 (50+ gold) is from the 2026-10-11 economy article on the official feed; augments that raise the cap (对冲基金 to 10, 投资策略 II +2) confirm a default cap exists",
+    "streak_rewards": {
+      "applies_to": [
+        "win",
+        "loss"
+      ],
+      "gold_by_streak": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2,
+        "6+": 3
+      }
+    },
+    "streak_confidence": "official",
+    "streak_basis": "official: 4.1 notice (2024-01-10) 1金币 3-4, 2金币 5, 3金币 6; 4.8 notice (2024-04-17) 2连胜或2连败现在会提供1金币; the 2026-10-11 official-feed article shows the same table",
+    "streak_rules": [
+      {
+        "rule": "a draw resets both players' streaks and both take damage",
+        "basis": "4.1 notice 平局改动"
+      }
+    ],
+    "round_income": {
+      "base_gold_by_round": {
+        "1-1": 0,
+        "1-2": 2,
+        "1-3": 2,
+        "1-4": 3,
+        "2-1": 4,
+        "default": 5
+      },
+      "pvp_win_bonus": 1
+    },
+    "round_income_confidence": "official_feed",
+    "round_income_basis": "2026-10-11 economy article on the official feed (sources/official_notices/feed_2026-10-11_economy_article_*.png); the +1 for a PvP win is also on the official beginner site",
+    "income_formula": "base gold + interest + streak gold, plus 1 for winning a PvP round",
+    "unit_cap_by_level": "equal to player level (official beginner site; League wiki agrees)",
+    "tft_comparison": {
+      "sources": [
+        "https://tftflow.com/tables/set19/shop-odds-pool-size-xp-table",
+        "League wiki TFT:Gold, TFT:Experience"
+      ],
+      "agrees": [
+        "xp for levels 2-7, 9, 10",
+        "base income 2/2/3/4 at 1-2/1-3/1-4/2-1 then 5",
+        "interest 1 per 10 gold, cap 5",
+        "+1 gold for a PvP win",
+        "buy 4 XP for 4 gold, 2 passive XP per round",
+        "streak gold 1/2/3 at 3-4/5/6+"
+      ],
+      "conflicts": [
+        {
+          "field": "xp_by_level.8",
+          "jcc": 56,
+          "tft": 60,
+          "kept": "jcc",
+          "jcc_basis": "JCC 18.2 notice 60 => 56; 18.2a rolled back only levels 9 and 10"
+        },
+        {
+          "field": "streak_rewards.gold_by_streak.2",
+          "jcc": 1,
+          "tft": 0,
+          "kept": "jcc",
+          "jcc_basis": "JCC 4.8 notice (2024-04-17): 2连胜或2连败现在会提供1金币; the 2026-10-11 official-feed article repeats it"
+        }
+      ]
+    }
+  },
+  "combat": {
+    "player_damage": {
+      "formula": "stage base damage + 1 per surviving enemy unit",
+      "stage_base": {
+        "1": 0,
+        "2": 3,
+        "3": 6,
+        "4": 7,
+        "5": 10,
+        "6": 12,
+        "7": 17,
+        "8": 150
+      },
+      "per_surviving_enemy_unit": 1
+    },
+    "player_damage_confidence": "official",
+    "player_damage_basis": "official: 4.8 notice (2024-04-17) made every surviving enemy count as 1; 4.8b lists stage 8 = 150; 4.9 (2024-05-08) set 0/3/6/8/10/12/17; 4.18 stage 3 => 5, stage 4 => 7; 16.1 (2025-12-03) stage 3 5 => 6, stage 4 8 => 7",
+    "player_damage_caveat": "16.1 quotes stage 4 as 8 before the change while 4.18 had set it to 7, so one change in between was not announced; stages 2, 5, 6, 7 and 8 were last stated in 2024-05",
+    "player_damage_rules": [
+      {
+        "rule": "a mirror (镜像) opponent used when the player count is odd deals no base damage",
+        "basis": "official beginner site"
+      },
+      {
+        "rule": "a surrendering player has HP set to -99 and ranks below everyone else; the fight still plays out",
+        "basis": "17.1 notice"
+      }
+    ],
+    "damage_formula": {
+      "physical": "damage * 100 / (100 + armor)",
+      "magic": "damage * 100 / (100 + magic_resist)",
+      "true": "not reduced",
+      "crit_chance_base": 0.25,
+      "crit_damage_multiplier": 1.4,
+      "crit_chance_over_100": "excess critical chance converts to critical damage",
+      "crit_damage_note": "the League wiki text says a critical strike deals 30% bonus damage, while the TFT game data (Community Dragon critMultiplier) has 1.4 on every unit; the game data value is used",
+      "durability": "reduces all damage taken (multiplicative with resistances; combination rule not published)",
+      "damage_amp": "increases all damage dealt",
+      "ability_power": "each point of ability power is 1% ability effect; 100 is the baseline"
+    },
+    "mana_rules": {
+      "cast_when_full": true,
+      "gain_on_attack": {
+        "assassin": 10,
+        "marksman": 10,
+        "fighter": 10,
+        "caster": 7,
+        "tank": 5,
+        "specialist": null,
+        "tank_manaless": 0
+      },
+      "gain_on_damage_taken": {
+        "tank": {
+          "pct_of_pre_mitigation_damage": 1,
+          "pct_of_post_mitigation_damage": 3,
+          "cap_per_hit": 42.5
+        },
+        "other_roles": 0
+      },
+      "gain_rule": "since 15.1 units no longer gain mana from damage by default; the unit's role (坦克/战士/刺客/射手/术师/专家) decides how it gains mana",
+      "overflow": "mana gained from sources other than damage taken overflows past the cast (up to one cast) and is granted when the mana lock ends",
+      "three_star_five_cost": "3-star 5-cost units are immune to crowd control and gain 20 mana regeneration",
+      "skill_crit": "技能暴击 lets ability damage crit; each extra source adds 10% damage (17.1 wording) / 10% crit damage (19.x item text)",
+      "mana_regen": {
+        "caster": 2,
+        "note": "role text 获得2法力回复; the unit is per second by TFT convention, not stated"
+      },
+      "mana_lock_seconds_after_cast": 1,
+      "role_passives": {
+        "assassin": "takes 15% less damage from all enemies except its current target (also in the JCC 16.1 notice)",
+        "fighter": "gains 5-30% attack speed based on stage (TFT role text)",
+        "tank": "more likely to be targeted",
+        "specialist": "generates its cast resource in a unit-specific way"
+      }
+    },
+    "mana_rules_confidence": "tft",
+    "mana_rules_basis": "rule structure from JCC notices 4.15 / 15.1 / 17.1; the numbers per role are TFT: League wiki TFT:Mana and the Set 19 role descriptions in tactics.tools zh.js",
+    "targeting": {
+      "equal_distance_priority": [
+        "坦克",
+        "战士/射手/术师/专家",
+        "刺客"
+      ],
+      "retarget": "when the current target leaves attack range, the unit first looks for another target in range, and only then moves at most 1 hex to chase the original target"
+    },
+    "targeting_confidence": "official",
+    "targeting_basis": "15.1 notice 英雄瞄准; 17.1 notice 目标选择与移动",
+    "targeting_caveat": "role tags come from TFT data (see role_tags); the base rule (nearest enemy) is implied by the 15.1 wording, not stated",
+    "four_star_skill_scaling": {
+      "multiplier_of_three_star": 1.7,
+      "basis": "17.1 notice; champions[].skill_values already hold the official 4-star numbers, which take precedence"
+    },
+    "on_hit_efficiency": "when a unit's attack efficiency is reduced, its on-hit effects are reduced by the same factor (17.1 notice)",
+    "board_dimensions": {
+      "rows_per_player": 4,
+      "hexes_per_row": 7,
+      "bench_slots": 9
+    },
+    "player_damage_tft_comparison": {
+      "source": "https://tftflow.com/tables/set19/player-damage-calculator",
+      "agrees": [
+        "formula: stage base + 1 per surviving enemy unit",
+        "stage base 6/7/10/12/17/150 for stages 3-8"
+      ],
+      "conflicts": [
+        {
+          "field": "player_damage.stage_base.2",
+          "jcc": 3,
+          "tft": 2,
+          "kept": "jcc",
+          "jcc_basis": "JCC 4.9 notice (2024-05-08) 0/2/5/6/8/11/17 => 0/3/6/8/10/12/17; never restated since, so this is the weakest JCC value"
+        }
+      ]
+    },
+    "damage_formula_confidence": "tft",
+    "damage_formula_basis": "resistance formula: TFT guides state it is the League of Legends formula (the wiki TFT page itself gives no formula); crit multiplier 1.4: Community Dragon TFT unit data (critMultiplier); base crit chance 0.25 is also the per-unit value in the official JCC data; overflow rule: League wiki TFT:Critical_strike; accepted as the working formula by the owner on 2026-12-28",
+    "role_tags": {
+      "file": "sources/tft_reference/tactics_tools_roles_set19.json",
+      "confidence": "tft",
+      "note": "the build script copies each unit's tag into champions[].role; every JCC unit has a TFT Set 19 counterpart of the same name"
+    },
+    "board_dimensions_confidence": "tft",
+    "board_dimensions_basis": "League wiki TFT:Arena: battlefield 8 x 7 hexagons, 4 x 7 per player, 9 bench slots",
+    "timing": {
+      "movement_speed_units_per_second": 550,
+      "hex_size_units": 180,
+      "movement_hexes_per_second": 3.06,
+      "attack_speed_meaning": "attacks per second",
+      "attack_speed_cap": 5.0,
+      "attack_speed_slows": "based on total attack speed",
+      "attack_range_meaning": "hexes; range 1 reaches adjacent hexes only",
+      "cast_time_seconds": 0.5,
+      "mana_lock_seconds_after_cast": 1,
+      "combat_start": "melee units start moving slightly earlier than ranged units",
+      "chase_rule": "a unit chases its target for at most 1 hex before switching to the closest enemy (same rule as the JCC 17.1 notice)",
+      "miss": "a dodged attack deals no damage and applies no effects, but still gives mana on attack",
+      "attack_windup_seconds": null,
+      "projectile_speed": null,
+      "confidence": "tft",
+      "basis": {
+        "movement_speed_units_per_second": "League wiki TFT:Champion (https://wiki.leagueoflegends.com/en-us/TFT:Champion, read 2026-12-28): \"Champions have 550 base movement speed\" (from a summary of the page, not a verbatim quote)",
+        "hex_size_units": "inferred: the wiki gives no conversion; ability radii in the TFT game data (Community Dragon) cluster at 90 / 180 / 270 / 450 / 630 units, i.e. half-hex steps of a 180-unit hex",
+        "attack_speed_cap": "League wiki TFT:Champion (https://wiki.leagueoflegends.com/en-us/TFT:Champion, read 2026-12-28), verbatim: capped at 5.0 attacks per second, though some buffs can exceed it",
+        "cast_time_seconds": "League wiki TFT:Champion (https://wiki.leagueoflegends.com/en-us/TFT:Champion, read 2026-12-28): a patch 9.15 note says most ability casts are 0.5 seconds (old, and per-ability in practice)",
+        "mana_lock_seconds_after_cast": "League wiki TFT:Mana, verbatim"
+      },
+      "caveat": "movement_hexes_per_second (about 3.06) rests on the inferred hex size and is the least certain number here; attack wind-up and projectile travel are not published and can be treated as zero"
+    },
+    "star_scaling_reference": {
+      "hp_pct_of_one_star": {
+        "1": 100,
+        "2": 180,
+        "3": 324,
+        "4": 583.2
+      },
+      "ad_pct_of_one_star": {
+        "1": 100,
+        "2": 150,
+        "3": 225,
+        "4": 337.5
+      },
+      "basis": "League wiki TFT:Champion (https://wiki.leagueoflegends.com/en-us/TFT:Champion, read 2026-12-28), verbatim table",
+      "note": "reference only: champions[].star_stats holds the official JCC per-star rows, which take precedence"
+    },
+    "status_effects": {
+      "definitions_jcc": {
+        "灼烧 (burn)": "每秒造成目标一部分最大生命值的真实伤害",
+        "重伤 (wound)": "降低受到的治疗效果",
+        "减速 (chill)": "降低攻击速度",
+        "击碎 (shred / sunder)": "降低护甲值 / 降低魔法抗性",
+        "技能暴击": "技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。"
+      },
+      "rules_tft": {
+        "burn": "true damage each second as a percentage of the target's maximum health; multiple burns do not stack, a stronger burn overwrites and the duration refreshes",
+        "wound": "usually 33% healing reduction",
+        "crowd_control": "stun: no moving, attacking or casting; root: no moving; disarm: no basic attacks; silence: no casting; taunt: forced to attack the source"
+      },
+      "confidence": "official_text + tft",
+      "basis": "definitions from keyword text in the official JCC 19.19.4 data; the percentages for each source are in items[] / augments[] / champions[] text; stacking rules from League wiki TFT:Burn and TFT:Champion"
+    }
+  },
+  "rounds": {
+    "round_types": [
+      "pvp",
+      "pve",
+      "carousel"
+    ],
+    "stage_1": {
+      "rounds": [
+        "1-1",
+        "1-2",
+        "1-3",
+        "1-4"
+      ],
+      "types": {
+        "1-1": "carousel",
+        "1-2": "pve",
+        "1-3": "pve",
+        "1-4": "pve"
+      },
+      "types_confidence": "tft",
+      "types_basis": "TFT: opening carousel followed by three PvE rounds; the JCC income table also has four stage-1 rounds"
+    },
+    "later_stages": {
+      "rounds_per_stage": 7,
+      "types_by_round": {
+        "1": "pvp",
+        "2": "pvp",
+        "3": "pvp",
+        "4": "carousel",
+        "5": "pvp",
+        "6": "pvp",
+        "7": "pve"
+      }
+    },
+    "augment_rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "confidence": "inferred + tft",
+    "basis": "round ids up to x-7 and PvE at 3-7 / 4-7 appear in the 17.1 notice; 18.1c speaks of the 野怪回合 of stages 1-4; augment rounds 2-1 / 3-2 / 4-2 are named in 16.4, 17.1 and 17.3 notices and the 2026-10-11 official-feed article; carousel at 2-4 is from the 2025-12 official-feed guide; the 19.x mission 在第2阶段选秀前刷新4次 confirms a stage-2 carousel this season",
+    "caveat": "no single official JCC table lists the 19.x round order; the later-stage layout is inferred from JCC notices and matches TFT; stage-1 round types and timers are TFT; opening encounters are out of scope",
+    "timers": {
+      "planning_seconds": 30,
+      "combat_seconds": 30,
+      "overtime_seconds": 15,
+      "overtime_effect": "after 30 s of combat an overtime phase speeds the fight up for 15 s (stacking damage and attack speed)",
+      "confidence": "tft",
+      "basis": "League wiki Teamfight_Tactics_(game); the page also mentions a 40-second limit, and the owner chose 30 + 15 on 2026-12-28"
+    },
+    "carousel_stages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pve_monsters": {
+      "5": "Dragon",
+      "6+": "Elder Dragon",
+      "note": "tftflow stage-loot page; stages 1-4 monsters not named there"
+    },
+    "augment_tier_odds": {
+      "meaning": "one tier sequence is drawn per game for the three augment rounds (2-1, 3-2, 4-2); every player is offered the same tiers",
+      "sequences": [
+        {
+          "tiers": [
+            "gold",
+            "gold",
+            "gold"
+          ],
+          "weight": 22,
+          "probability": 0.2018
+        },
+        {
+          "tiers": [
+            "gold",
+            "silver",
+            "gold"
+          ],
+          "weight": 18,
+          "probability": 0.1651
+        },
+        {
+          "tiers": [
+            "gold",
+            "gold",
+            "prismatic"
+          ],
+          "weight": 12,
+          "probability": 0.1101
+        },
+        {
+          "tiers": [
+            "silver",
+            "gold",
+            "gold"
+          ],
+          "weight": 12,
+          "probability": 0.1101
+        },
+        {
+          "tiers": [
+            "gold",
+            "prismatic",
+            "gold"
+          ],
+          "weight": 10,
+          "probability": 0.0917
+        },
+        {
+          "tiers": [
+            "gold",
+            "prismatic",
+            "silver"
+          ],
+          "weight": 6,
+          "probability": 0.055
+        },
+        {
+          "tiers": [
+            "silver",
+            "gold",
+            "prismatic"
+          ],
+          "weight": 5,
+          "probability": 0.0459
+        },
+        {
+          "tiers": [
+            "silver",
+            "silver",
+            "gold"
+          ],
+          "weight": 5,
+          "probability": 0.0459
+        },
+        {
+          "tiers": [
+            "silver",
+            "silver",
+            "prismatic"
+          ],
+          "weight": 5,
+          "probability": 0.0459
+        },
+        {
+          "tiers": [
+            "prismatic",
+            "silver",
+            "gold"
+          ],
+          "weight": 4,
+          "probability": 0.0367
+        },
+        {
+          "tiers": [
+            "gold",
+            "silver",
+            "prismatic"
+          ],
+          "weight": 2,
+          "probability": 0.0183
+        },
+        {
+          "tiers": [
+            "prismatic",
+            "gold",
+            "gold"
+          ],
+          "weight": 2,
+          "probability": 0.0183
+        },
+        {
+          "tiers": [
+            "gold",
+            "prismatic",
+            "prismatic"
+          ],
+          "weight": 1,
+          "probability": 0.0092
+        },
+        {
+          "tiers": [
+            "silver",
+            "prismatic",
+            "prismatic"
+          ],
+          "weight": 1,
+          "probability": 0.0092
+        },
+        {
+          "tiers": [
+            "prismatic",
+            "silver",
+            "prismatic"
+          ],
+          "weight": 1,
+          "probability": 0.0092
+        },
+        {
+          "tiers": [
+            "prismatic",
+            "gold",
+            "prismatic"
+          ],
+          "weight": 1,
+          "probability": 0.0092
+        },
+        {
+          "tiers": [
+            "prismatic",
+            "prismatic",
+            "prismatic"
+          ],
+          "weight": 1,
+          "probability": 0.0092
+        },
+        {
+          "tiers": [
+            "prismatic",
+            "prismatic",
+            "gold"
+          ],
+          "weight": 1,
+          "probability": 0.0092
+        }
+      ],
+      "total_weight": 109,
+      "first_augment": {
+        "gold": 0.6514,
+        "silver": 0.2569,
+        "prismatic": 0.0917
+      },
+      "confidence": "tft",
+      "basis": "https://tftflow.com/tables/set19/augment-odds (patch 19.1), weights read from the page's calculator",
+      "caveat": "encounters that change augment tiers are out of scope; \"same tiers for every player\" is the TFT convention, not stated on the page"
+    }
+  },
+  "carousel": {
+    "round_in_stage": 4,
+    "first_stage": 2,
+    "pick_order": "players with the lowest HP pick first (the last two players go first)",
+    "overflow": "if the bench is full the unit goes to the board; above the unit cap it is sold automatically",
+    "special_item_odds_last_announced": {
+      "patch": "16.1",
+      "stage_2_and_4": {
+        "one_spatula_or_pan": 0.15,
+        "three_spatulas_or_pans": 0.03
+      },
+      "stage_3": {
+        "one_spatula_or_pan": 0.15
+      }
+    },
+    "confidence": "official_feed + tft",
+    "basis": "official beginner site (pick order, overflow); 16.1 notice 选秀概率调整; 2025-12 official-feed guide (2-4)",
+    "caveat": "the 16.1 JCC odds for 1 and 3 spatulas/pans (15% / 3%) match the TFT item arrangements One Of All 15% / Spats And Random 3%; no 19.x JCC notice restates carousel contents",
+    "by_stage": {
+      "2": {
+        "size_odds": [
+          {
+            "champions": 9,
+            "odds_pct": 85.0
+          },
+          {
+            "champions": 11,
+            "odds_pct": 12.0
+          },
+          {
+            "champions": 13,
+            "odds_pct": 3.0
+          }
+        ],
+        "champion_arrangements": [
+          {
+            "type": "Stage 2 Normal",
+            "contents": [
+              "Random 1-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 1-cost",
+              "Random 1-cost",
+              "Random 1-cost",
+              "Random 3-cost"
+            ],
+            "odds_pct": 92.0
+          },
+          {
+            "type": "Twos And Threes",
+            "contents": [
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 2-cost",
+              "Random 3-cost",
+              "Random 2-cost",
+              "Random 3-cost"
+            ],
+            "odds_pct": 5.0
+          },
+          {
+            "type": "All Threes",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "All Twos",
+            "contents": [
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost"
+            ],
+            "odds_pct": 0.0
+          }
+        ],
+        "item_arrangements": [
+          {
+            "type": "Opening",
+            "contents": [
+              "B.F. Sword",
+              "Chain Vest",
+              "Giant's Belt",
+              "Needlessly Large Rod",
+              "Negatron Cloak",
+              "Recurve Bow",
+              "Sparring Gloves",
+              "Tear Of The Goddess",
+              "Component",
+              "Recurve Bow",
+              "B.F. Sword",
+              "Needlessly Large Rod",
+              "Sparring Gloves"
+            ],
+            "odds_pct": 82.0
+          },
+          {
+            "type": "One Of All",
+            "contents": [
+              "B.F. Sword",
+              "Chain Vest",
+              "Giant's Belt",
+              "Needlessly Large Rod",
+              "Negatron Cloak",
+              "Recurve Bow",
+              "Sparring Gloves",
+              "Tear Of The Goddess",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula"
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "type": "Spats And Random",
+            "contents": [
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula"
+            ],
+            "odds_pct": 3.0
+          }
+        ]
+      },
+      "3": {
+        "size_odds": [
+          {
+            "champions": 9,
+            "odds_pct": 60.0
+          },
+          {
+            "champions": 11,
+            "odds_pct": 37.0
+          },
+          {
+            "champions": 13,
+            "odds_pct": 3.0
+          }
+        ],
+        "champion_arrangements": [
+          {
+            "type": "Stage 3 Normal",
+            "contents": [
+              "Random 1-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 1-cost",
+              "Random 1-cost",
+              "Random 4-cost",
+              "Random 4-cost"
+            ],
+            "odds_pct": 90.0
+          },
+          {
+            "type": "Threes And Fours",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 3-cost",
+              "Random 4-cost"
+            ],
+            "odds_pct": 10.0
+          },
+          {
+            "type": "All Threes",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost"
+            ],
+            "odds_pct": 0.0
+          }
+        ],
+        "item_arrangements": [
+          {
+            "type": "Opening",
+            "contents": [
+              "B.F. Sword",
+              "Chain Vest",
+              "Giant's Belt",
+              "Needlessly Large Rod",
+              "Negatron Cloak",
+              "Recurve Bow",
+              "Sparring Gloves",
+              "Tear Of The Goddess",
+              "Component",
+              "Recurve Bow",
+              "B.F. Sword",
+              "Needlessly Large Rod",
+              "Sparring Gloves"
+            ],
+            "odds_pct": 82.0
+          },
+          {
+            "type": "One Of All",
+            "contents": [
+              "B.F. Sword",
+              "Chain Vest",
+              "Giant's Belt",
+              "Needlessly Large Rod",
+              "Negatron Cloak",
+              "Recurve Bow",
+              "Sparring Gloves",
+              "Tear Of The Goddess",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula"
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "type": "Spats And Random",
+            "contents": [
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula"
+            ],
+            "odds_pct": 3.0
+          }
+        ]
+      },
+      "4": {
+        "size_odds": [
+          {
+            "champions": 9,
+            "odds_pct": 85.0
+          },
+          {
+            "champions": 11,
+            "odds_pct": 12.0
+          },
+          {
+            "champions": 13,
+            "odds_pct": 3.0
+          }
+        ],
+        "champion_arrangements": [
+          {
+            "type": "Stage 4 Normal",
+            "contents": [
+              "Random 1-cost",
+              "Random 2-cost",
+              "Random 2-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 3-cost",
+              "Random 2-cost"
+            ],
+            "odds_pct": 80.0
+          },
+          {
+            "type": "More Fives",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 10.0
+          },
+          {
+            "type": "Fours And Fives",
+            "contents": [
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 5.0
+          },
+          {
+            "type": "All Fours",
+            "contents": [
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost"
+            ],
+            "odds_pct": 5.0
+          }
+        ],
+        "item_arrangements": [
+          {
+            "type": "Opening",
+            "contents": [
+              "B.F. Sword",
+              "Chain Vest",
+              "Giant's Belt",
+              "Needlessly Large Rod",
+              "Negatron Cloak",
+              "Recurve Bow",
+              "Sparring Gloves",
+              "Tear Of The Goddess",
+              "Component",
+              "Recurve Bow",
+              "B.F. Sword",
+              "Needlessly Large Rod",
+              "Sparring Gloves"
+            ],
+            "odds_pct": 82.0
+          },
+          {
+            "type": "One Of All",
+            "contents": [
+              "B.F. Sword",
+              "Chain Vest",
+              "Giant's Belt",
+              "Needlessly Large Rod",
+              "Negatron Cloak",
+              "Recurve Bow",
+              "Sparring Gloves",
+              "Tear Of The Goddess",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula"
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "type": "Spats And Random",
+            "contents": [
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula",
+              "Component",
+              "Component",
+              "Frying Pan",
+              "Spatula"
+            ],
+            "odds_pct": 3.0
+          }
+        ]
+      },
+      "5": {
+        "size_odds": [
+          {
+            "champions": 9,
+            "odds_pct": 95.0
+          },
+          {
+            "champions": 13,
+            "odds_pct": 5.0
+          }
+        ],
+        "champion_arrangements": [
+          {
+            "type": "Stage 5 Normal",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 80.0
+          },
+          {
+            "type": "More Fives",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 10.0
+          },
+          {
+            "type": "Fours And Fives",
+            "contents": [
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 5.0
+          },
+          {
+            "type": "All Fours",
+            "contents": [
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost"
+            ],
+            "odds_pct": 5.0
+          }
+        ],
+        "item_arrangements": [
+          {
+            "type": "All Random Full",
+            "contents": [
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item"
+            ],
+            "odds_pct": 25.4
+          },
+          {
+            "type": "Completed Unbuilt",
+            "contents": [
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item"
+            ],
+            "odds_pct": 25.0
+          },
+          {
+            "type": "Completed And 2 Emblems",
+            "contents": [
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item"
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "type": "Completed And 3 Emblems",
+            "contents": [
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item"
+            ],
+            "odds_pct": 10.0
+          },
+          {
+            "type": "Sword Full",
+            "contents": [
+              "Emblem",
+              "Deathblade",
+              "Edge of Night",
+              "Sterak's Gage",
+              "Giant Slayer",
+              "Bloodthirster",
+              "Spear of Shojin",
+              "Infinity Edge",
+              "Hextech Gunblade",
+              "Deathblade",
+              "Edge of Night",
+              "Sterak's Gage",
+              "Giant Slayer"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "Vest Full",
+            "contents": [
+              "Emblem",
+              "Edge of Night",
+              "Bramble Vest",
+              "Sunfire Cape",
+              "Titan's Resolve",
+              "Gargoyle Stoneplate",
+              "Protector's Vow",
+              "Steadfast Heart",
+              "Crownguard",
+              "Edge of Night",
+              "Bramble Vest",
+              "Sunfire Cape",
+              "Titan's Resolve"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "Belt Full",
+            "contents": [
+              "Emblem",
+              "Sterak's Gage",
+              "Sunfire Cape",
+              "Warmog's Armor",
+              "Nashor's Tooth",
+              "Evenshroud",
+              "Spirit Visage",
+              "Striker's Flail",
+              "Morellonomicon",
+              "Sterak's Gage",
+              "Sunfire Cape",
+              "Warmog's Armor",
+              "Nashor's Tooth"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "Bow Full",
+            "contents": [
+              "Emblem",
+              "Giant Slayer",
+              "Titan's Resolve",
+              "Nashor's Tooth",
+              "Red Buff",
+              "Kraken's Fury",
+              "Void Staff",
+              "Last Whisper",
+              "Guinsoo's Rageblade",
+              "Giant Slayer",
+              "Titan's Resolve",
+              "Nashor's Tooth",
+              "Red Buff"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "Cloak Full",
+            "contents": [
+              "Emblem",
+              "Bloodthirster",
+              "Gargoyle Stoneplate",
+              "Evenshroud",
+              "Kraken's Fury",
+              "Dragon's Claw",
+              "Adaptive Helm",
+              "Quicksilver",
+              "Ionic Spark",
+              "Bloodthirster",
+              "Gargoyle Stoneplate",
+              "Evenshroud",
+              "Kraken's Fury"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "Tear Full",
+            "contents": [
+              "Emblem",
+              "Spear of Shojin",
+              "Protector's Vow",
+              "Spirit Visage",
+              "Void Staff",
+              "Adaptive Helm",
+              "Blue Buff",
+              "Hand Of Justice",
+              "Archangel's Staff",
+              "Spear of Shojin",
+              "Protector's Vow",
+              "Spirit Visage",
+              "Void Staff"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "Gloves Full",
+            "contents": [
+              "Emblem",
+              "Infinity Edge",
+              "Steadfast Heart",
+              "Striker's Flail",
+              "Last Whisper",
+              "Quicksilver",
+              "Hand Of Justice",
+              "Thief's Gloves",
+              "Jeweled Gauntlet",
+              "Infinity Edge",
+              "Steadfast Heart",
+              "Striker's Flail",
+              "Last Whisper"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "Rod Full",
+            "contents": [
+              "Emblem",
+              "Hextech Gunblade",
+              "Crownguard",
+              "Morellonomicon",
+              "Guinsoo's Rageblade",
+              "Ionic Spark",
+              "Archangel's Staff",
+              "Jeweled Gauntlet",
+              "Rabadon's Deathcap",
+              "Hextech Gunblade",
+              "Crownguard",
+              "Morellonomicon",
+              "Guinsoo's Rageblade"
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "type": "All Tactician Items",
+            "contents": [
+              "Tacticians Crown",
+              "Tactician's Cape",
+              "Tacticians Shield",
+              "Tacticians Crown",
+              "Tactician's Cape",
+              "Tacticians Shield",
+              "Tacticians Crown",
+              "Tactician's Cape",
+              "Tacticians Shield",
+              "Tacticians Crown",
+              "Tactician's Cape",
+              "Tacticians Shield",
+              "Tacticians Crown"
+            ],
+            "odds_pct": 0.6
+          }
+        ]
+      },
+      "6": {
+        "size_odds": [
+          {
+            "champions": 9,
+            "odds_pct": 95.0
+          },
+          {
+            "champions": 13,
+            "odds_pct": 5.0
+          }
+        ],
+        "champion_arrangements": [
+          {
+            "type": "Stage 5 Normal",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 80.0
+          },
+          {
+            "type": "More Fives",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 10.0
+          },
+          {
+            "type": "Fours And Fives",
+            "contents": [
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 5.0
+          },
+          {
+            "type": "All Fours",
+            "contents": [
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost"
+            ],
+            "odds_pct": 5.0
+          }
+        ],
+        "item_arrangements": [
+          {
+            "type": "Half Full Half Comp",
+            "contents": [
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Component",
+              "Component",
+              "Component",
+              "Component",
+              "Completed Item",
+              "Component",
+              "Completed Item",
+              "Component"
+            ],
+            "odds_pct": 50.0
+          },
+          {
+            "type": "Completed Unbuilt",
+            "contents": [
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item"
+            ],
+            "odds_pct": 25.0
+          },
+          {
+            "type": "Completed And 2 Emblems",
+            "contents": [
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item"
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "type": "Completed And 3 Emblems",
+            "contents": [
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item"
+            ],
+            "odds_pct": 10.0
+          }
+        ]
+      },
+      "7": {
+        "size_odds": [
+          {
+            "champions": 9,
+            "odds_pct": 100.0
+          }
+        ],
+        "champion_arrangements": [
+          {
+            "type": "Stage 5 Normal",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 80.0
+          },
+          {
+            "type": "More Fives",
+            "contents": [
+              "Random 3-cost",
+              "Random 3-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 10.0
+          },
+          {
+            "type": "Fours And Fives",
+            "contents": [
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 5.0
+          },
+          {
+            "type": "All Fours",
+            "contents": [
+              "Random 5-cost",
+              "Random 5-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 4-cost",
+              "Random 5-cost",
+              "Random 5-cost"
+            ],
+            "odds_pct": 5.0
+          }
+        ],
+        "item_arrangements": [
+          {
+            "type": "Half Full Half Comp",
+            "contents": [
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Component",
+              "Component",
+              "Component",
+              "Component"
+            ],
+            "odds_pct": 50.0
+          },
+          {
+            "type": "Completed Unbuilt",
+            "contents": [
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item"
+            ],
+            "odds_pct": 25.0
+          },
+          {
+            "type": "Completed And 2 Emblems",
+            "contents": [
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item"
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "type": "Completed And 3 Emblems",
+            "contents": [
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item",
+              "Completed Item",
+              "Emblem",
+              "Completed Item"
+            ],
+            "odds_pct": 10.0
+          }
+        ]
+      }
+    },
+    "by_stage_confidence": "tft",
+    "by_stage_basis": "https://tftflow.com/tables/set19/carousel-odds (patch 19.1); contents lists cover the largest carousel size, smaller carousels use the first N entries",
+    "first_carousel": "1-1 (tft)"
+  },
+  "loot_tables": {
+    "upgraded_roll": [
+      {
+        "roll": "No High",
+        "odds_pct": 63.0
+      },
+      {
+        "roll": "One High",
+        "odds_pct": 30.0
+      },
+      {
+        "roll": "Two High",
+        "odds_pct": 5.8
+      },
+      {
+        "roll": "Three High",
+        "odds_pct": 1.0
+      },
+      {
+        "roll": "All High",
+        "odds_pct": 0.2
+      }
+    ],
+    "stages": {
+      "1": {
+        "upgraded_loot_chance_pct": 11.4,
+        "loot": [
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 3
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 31.9
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 31.9
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 3
+              },
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 12.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 12.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 3
+              },
+              {
+                "item": "Random Component",
+                "count": 5
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 2.8
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 5
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 2.8
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 4
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 2.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 2.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 5
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 1.1
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 3
+              },
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 1
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 0.0
+          }
+        ]
+      },
+      "2": {
+        "upgraded_loot_chance_pct": 11.4,
+        "loot": [
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 13.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 13.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 3
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 5.0
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 1
+              },
+              {
+                "item": "Gold Orb (Stages 2-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 5.0
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stages 1-2)",
+                "count": 1
+              },
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 4.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 4.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Gold Orb (Stages 2-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 1.4
+          }
+        ]
+      },
+      "3": {
+        "upgraded_loot_chance_pct": 11.4,
+        "loot": [
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 4
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 4
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 3
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 13.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 13.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 4.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 4
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 4.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Gold Orb (Stages 2-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 3.5
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 5
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 3.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Prismatic Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 2.8
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stages 1-3)",
+                "count": 1
+              },
+              {
+                "item": "Gold Orb (Stages 2-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 1.5
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Gold Orb (Stages 2-3)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 4
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 0.2
+          }
+        ]
+      },
+      "4": {
+        "upgraded_loot_chance_pct": 11.4,
+        "loot": [
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Blue Orb (Stage 4+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 2
+              },
+              {
+                "item": "Blue Orb (Stage 4+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 17.7
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 13.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 3
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 13.3
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stage 4+)",
+                "count": 2
+              },
+              {
+                "item": "Random Component",
+                "count": 1
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 4.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 4
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": false,
+            "odds_pct": 4.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Gold Orb (Stage 4+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 3.6
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Blue Orb (Stage 4+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 3
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 3.4
+          },
+          {
+            "drops": [
+              {
+                "item": "Silver Orb (Stage 3+)",
+                "count": 2
+              },
+              {
+                "item": "Prismatic Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 1
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 3.1
+          },
+          {
+            "drops": [
+              {
+                "item": "Blue Orb (Stage 4+)",
+                "count": 2
+              },
+              {
+                "item": "Gold Orb (Stage 4+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 2
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 0.9
+          },
+          {
+            "drops": [
+              {
+                "item": "Gold Orb (Stage 4+)",
+                "count": 1
+              },
+              {
+                "item": "Prismatic Orb (Stage 3+)",
+                "count": 1
+              },
+              {
+                "item": "Random Component",
+                "count": 1
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "upgraded": true,
+            "odds_pct": 0.3
+          }
+        ]
+      },
+      "5": {
+        "monster": "Dragon",
+        "drops_at_monster_health_pct": [
+          {
+            "drop": "Silver Orb (Stage 3+)",
+            "monster_health_pct": 66.0
+          },
+          {
+            "drop": "Blue Orb (Stage 4+)",
+            "monster_health_pct": 33.0
+          },
+          {
+            "drop": "Completed Item Anvil",
+            "monster_health_pct": 0.0
+          }
+        ],
+        "orb_overrides": {
+          "Silver Orb (Stage 3+)": [
+            {
+              "contents": [
+                {
+                  "item": "Random 3-cost",
+                  "count": 1
+                }
+              ],
+              "odds_pct": null
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 1
+                },
+                {
+                  "item": "Random 2-cost",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 90.2
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 3
+                },
+                {
+                  "item": "Item Remover",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 2.0
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 3
+                },
+                {
+                  "item": "Reforger",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 5.9
+            },
+            {
+              "contents": [
+                {
+                  "item": "Lesser Champion Duplicator",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 2.0
+            }
+          ],
+          "Blue Orb (Stage 4+)": [
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 4
+                },
+                {
+                  "item": "Random 4-cost",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 49.0
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 2
+                },
+                {
+                  "item": "Random 3-cost",
+                  "count": 2
+                }
+              ],
+              "odds_pct": 47.0
+            },
+            {
+              "contents": [
+                {
+                  "item": "Champion Duplicator",
+                  "count": 1
+                },
+                {
+                  "item": "Gold Coin",
+                  "count": 3
+                }
+              ],
+              "odds_pct": 1.0
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 8
+                },
+                {
+                  "item": "Reforger",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 3.0
+            }
+          ]
+        }
+      },
+      "6+": {
+        "monster": "Elder Dragon",
+        "drops_at_monster_health_pct": [
+          {
+            "drop": "Silver Orb (Stage 3+)",
+            "monster_health_pct": 66.0
+          },
+          {
+            "drop": "Blue Orb (Stage 4+)",
+            "monster_health_pct": 33.0
+          },
+          {
+            "drop": "Completed Item Anvil",
+            "monster_health_pct": 0.0
+          }
+        ],
+        "orb_overrides": {
+          "Silver Orb (Stage 3+)": [
+            {
+              "contents": [
+                {
+                  "item": "Random 3-cost",
+                  "count": 1
+                }
+              ],
+              "odds_pct": null
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 1
+                },
+                {
+                  "item": "Random 2-cost",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 90.2
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 3
+                },
+                {
+                  "item": "Item Remover",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 2.0
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 3
+                },
+                {
+                  "item": "Reforger",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 5.9
+            },
+            {
+              "contents": [
+                {
+                  "item": "Lesser Champion Duplicator",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 2.0
+            }
+          ],
+          "Blue Orb (Stage 4+)": [
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 4
+                },
+                {
+                  "item": "Random 4-cost",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 49.0
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 2
+                },
+                {
+                  "item": "Random 3-cost",
+                  "count": 2
+                }
+              ],
+              "odds_pct": 47.0
+            },
+            {
+              "contents": [
+                {
+                  "item": "Champion Duplicator",
+                  "count": 1
+                },
+                {
+                  "item": "Gold Coin",
+                  "count": 3
+                }
+              ],
+              "odds_pct": 1.0
+            },
+            {
+              "contents": [
+                {
+                  "item": "Gold Coin",
+                  "count": 8
+                },
+                {
+                  "item": "Reforger",
+                  "count": 1
+                }
+              ],
+              "odds_pct": 3.0
+            }
+          ]
+        }
+      }
+    },
+    "orbs": {
+      "Silver Orb (Stages 1-2)": {
+        "estimated_gold_value": 2.0,
+        "contents": [
+          {
+            "contents": [
+              {
+                "item": "Random 1-cost",
+                "count": 2
+              }
+            ],
+            "odds_pct": 48.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Random 2-cost",
+                "count": 1
+              }
+            ],
+            "odds_pct": 47.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 2
+              },
+              {
+                "item": "Item Remover",
+                "count": 1
+              }
+            ],
+            "odds_pct": 1.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 2
+              },
+              {
+                "item": "Reforger",
+                "count": 1
+              }
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Lesser Champion Duplicator",
+                "count": 1
+              }
+            ],
+            "odds_pct": 1.0
+          }
+        ]
+      },
+      "Blue Orb (Stages 1-3)": {
+        "estimated_gold_value": 6.0,
+        "contents": [
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 3
+              },
+              {
+                "item": "Random 3-cost",
+                "count": 1
+              }
+            ],
+            "odds_pct": 31.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Random 3-cost",
+                "count": 2
+              }
+            ],
+            "odds_pct": 33.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Random 2-cost",
+                "count": 3
+              }
+            ],
+            "odds_pct": 31.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Lesser Champion Duplicator",
+                "count": 1
+              },
+              {
+                "item": "Random 2-cost",
+                "count": 2
+              }
+            ],
+            "odds_pct": 2.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Champion Duplicator",
+                "count": 1
+              },
+              {
+                "item": "Random 3-cost",
+                "count": 1
+              }
+            ],
+            "odds_pct": 1.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 6
+              },
+              {
+                "item": "Reforger",
+                "count": 1
+              }
+            ],
+            "odds_pct": 2.0
+          }
+        ]
+      },
+      "Gold Orb (Stages 2-3)": {
+        "estimated_gold_value": 15.0,
+        "contents": [
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 15
+              }
+            ],
+            "odds_pct": 20.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 4
+              },
+              {
+                "item": "Frying Pan",
+                "count": 1
+              },
+              {
+                "item": "Spatula",
+                "count": 1
+              },
+              {
+                "item": "Reforger",
+                "count": 1
+              }
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Champion Duplicator",
+                "count": 1
+              },
+              {
+                "item": "Gold Coin",
+                "count": 6
+              }
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 6
+              },
+              {
+                "item": "Random 4-cost",
+                "count": 2
+              }
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 2
+              },
+              {
+                "item": "Random 3-cost",
+                "count": 4
+              }
+            ],
+            "odds_pct": 13.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 1
+              },
+              {
+                "item": "Thief's Gloves",
+                "count": 1
+              }
+            ],
+            "odds_pct": 10.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Completed Item Anvil",
+                "count": 1
+              }
+            ],
+            "odds_pct": 18.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Champion Duplicator",
+                "count": 1
+              },
+              {
+                "item": "Gold Coin",
+                "count": 2
+              },
+              {
+                "item": "Lesser Champion Duplicator",
+                "count": 1
+              }
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 5
+              },
+              {
+                "item": "Random 3-cost",
+                "count": 3
+              }
+            ],
+            "odds_pct": 3.0
+          }
+        ]
+      },
+      "Silver Orb (Stage 3+)": {
+        "estimated_gold_value": 3.0,
+        "contents": [
+          {
+            "contents": [
+              {
+                "item": "Random 3-cost",
+                "count": 1
+              }
+            ],
+            "odds_pct": 49.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 1
+              },
+              {
+                "item": "Random 2-cost",
+                "count": 1
+              }
+            ],
+            "odds_pct": 46.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 3
+              },
+              {
+                "item": "Item Remover",
+                "count": 1
+              }
+            ],
+            "odds_pct": 1.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 3
+              },
+              {
+                "item": "Reforger",
+                "count": 1
+              }
+            ],
+            "odds_pct": 3.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Lesser Champion Duplicator",
+                "count": 1
+              }
+            ],
+            "odds_pct": 1.0
+          }
+        ]
+      },
+      "Prismatic Orb (Stage 3+)": {
+        "estimated_gold_value": 40.0,
+        "contents": [
+          {
+            "contents": [
+              {
+                "item": "Item Remover",
+                "count": 1
+              },
+              {
+                "item": "Artifact Item Anvil",
+                "count": 2
+              }
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Masterwork Upgrade",
+                "count": 24
+              },
+              {
+                "item": "Item Remover",
+                "count": 1
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 24
+              },
+              {
+                "item": "Masterwork Upgrade",
+                "count": 1
+              }
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 18
+              },
+              {
+                "item": "Reforger",
+                "count": 1
+              },
+              {
+                "item": "Completed Item Anvil",
+                "count": 1
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              },
+              {
+                "item": "Spatula",
+                "count": 1
+              }
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 25
+              },
+              {
+                "item": "Item Remover",
+                "count": 1
+              },
+              {
+                "item": "Artifact Item Anvil",
+                "count": 1
+              }
+            ],
+            "odds_pct": 10.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Radiant Lucky Item Chest",
+                "count": 1
+              },
+              {
+                "item": "Gold Coin",
+                "count": 10
+              }
+            ],
+            "odds_pct": 15.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 18
+              },
+              {
+                "item": "Reforger",
+                "count": 1
+              },
+              {
+                "item": "Completed Item Anvil",
+                "count": 1
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              },
+              {
+                "item": "Frying Pan",
+                "count": 1
+              }
+            ],
+            "odds_pct": 15.0
+          }
+        ]
+      },
+      "Blue Orb (Stage 4+)": {
+        "estimated_gold_value": 8.0,
+        "contents": [
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 4
+              },
+              {
+                "item": "Random 4-cost",
+                "count": 1
+              }
+            ],
+            "odds_pct": 49.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 2
+              },
+              {
+                "item": "Random 3-cost",
+                "count": 2
+              }
+            ],
+            "odds_pct": 47.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Champion Duplicator",
+                "count": 1
+              },
+              {
+                "item": "Gold Coin",
+                "count": 3
+              }
+            ],
+            "odds_pct": 1.0
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 8
+              },
+              {
+                "item": "Reforger",
+                "count": 1
+              }
+            ],
+            "odds_pct": 3.0
+          }
+        ]
+      },
+      "Gold Orb (Stage 4+)": {
+        "estimated_gold_value": 18.0,
+        "contents": [
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 10
+              },
+              {
+                "item": "Random 4-cost",
+                "count": 2
+              }
+            ],
+            "odds_pct": 15.8
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 13
+              },
+              {
+                "item": "Random 5-cost",
+                "count": 1
+              }
+            ],
+            "odds_pct": 21.1
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 2
+              },
+              {
+                "item": "Component Anvil",
+                "count": 2
+              }
+            ],
+            "odds_pct": 21.1
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 2
+              },
+              {
+                "item": "Completed Item Anvil",
+                "count": 1
+              }
+            ],
+            "odds_pct": 15.8
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 3
+              },
+              {
+                "item": "Thief's Gloves",
+                "count": 1
+              }
+            ],
+            "odds_pct": 10.5
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 1
+              },
+              {
+                "item": "Frying Pan",
+                "count": 1
+              },
+              {
+                "item": "Spatula",
+                "count": 1
+              },
+              {
+                "item": "Reforger",
+                "count": 1
+              },
+              {
+                "item": "Component Anvil",
+                "count": 1
+              }
+            ],
+            "odds_pct": 5.3
+          },
+          {
+            "contents": [
+              {
+                "item": "Champion Duplicator",
+                "count": 1
+              },
+              {
+                "item": "Gold Coin",
+                "count": 8
+              }
+            ],
+            "odds_pct": 5.3
+          },
+          {
+            "contents": [
+              {
+                "item": "Gold Coin",
+                "count": 7
+              },
+              {
+                "item": "Random 5-cost",
+                "count": 2
+              }
+            ],
+            "odds_pct": 5.3
+          }
+        ]
+      }
+    },
+    "confidence": "tft",
+    "basis": "https://tftflow.com/tables/set19/stage-loot-orbs (patch 19.2)",
+    "caveat": "TFT values; a 2026-12 article on the official JCC feed notes the two games can differ in drops (for 离子火花: TFT gives stat shards and gold, JCC can give components), so treat these as a starting distribution. Stage loot rows are per-stage totals; the page does not say which round drops what.",
+    "component_count_by_stage": {
+      "meaning": "chance (%) of receiving N item components from that stage's PvE loot, derived from the stage loot rows; carousel items and orb contents come on top",
+      "1": {
+        "2": 24.8,
+        "3": 67.2,
+        "4": 2.3,
+        "5": 5.6
+      },
+      "2": {
+        "2": 63.9,
+        "3": 36.0
+      },
+      "3": {
+        "2": 4.4,
+        "3": 52.1,
+        "4": 40.0,
+        "5": 3.3
+      },
+      "4": {
+        "1": 7.8,
+        "2": 70.9,
+        "3": 16.7,
+        "4": 4.4
+      },
+      "mean": {
+        "1": 2.89,
+        "2": 2.36,
+        "3": 3.42,
+        "4": 2.18
+      }
+    }
+  },
+  "loot_tables_note": "TFT Set 19 tables from tftflow; JCC publishes no drop tables",
+  "manual_check": [
+    {
+      "field": "shop.odds_by_level.7",
+      "how": "shop odds tooltip at level 7: JCC notices give 19/30/40/10/1, TFT has 16/30/43/10/1",
+      "priority": "high"
+    },
+    {
+      "field": "economy.xp_by_level.8",
+      "how": "XP bar denominator going from level 7 to 8: JCC notices give 56, TFT has 60",
+      "priority": "high"
+    },
+    {
+      "field": "economy.streak_rewards",
+      "how": "gold from a 2-round win or loss streak: JCC notices give 1, the TFT wiki gives 0",
+      "priority": "high"
+    },
+    {
+      "field": "combat.player_damage.stage_base.2",
+      "how": "damage taken after a lost stage-2 round minus surviving enemy units: JCC 3, TFT 2",
+      "priority": "high"
+    },
+    {
+      "field": "loot_tables.component_count_by_stage",
+      "how": "count the item components you hold after 1-4 (expect 3, sometimes 2) and the components dropped by 2-7 (expect 2 or 3), 3-7 (expect 3 or 4) and 4-7 (expect 2)",
+      "priority": "medium"
+    },
+    {
+      "field": "combat.mana_rules for 专家 units",
+      "how": "unit cards of 纳尔, 烬, 努努和威朗普, 史密奇, 娑娜: what the 专家 tag says about how each builds its cast resource",
+      "priority": "medium"
+    },
+    {
+      "field": "rounds.stage_1",
+      "how": "whether 1-1 is a carousel (TFT says yes)",
+      "priority": "low"
+    },
+    {
+      "field": "combat.timing.movement_hexes_per_second",
+      "how": "time how long a front-row melee unit takes to reach an enemy several hexes away (about 3 hexes per second expected); a short screen recording is enough",
+      "priority": "medium"
+    },
+    {
+      "field": "combat.board_dimensions",
+      "how": "4 rows of 7 hexes and 9 bench slots expected (TFT)",
+      "priority": "low"
+    },
+    {
+      "field": "shop.refresh_cost",
+      "how": "refresh button price (2 expected) and buy-XP price (4 gold for 4 XP expected)",
+      "priority": "low"
+    }
+  ],
+  "_tft_sources": {
+    "tftflow": "https://tftflow.com/tables/set19/ (extracted tables saved in sources/tft_reference/tftflow_set19/)",
+    "league_wiki": "https://wiki.leagueoflegends.com/en-us/ pages Teamfight_Tactics_(game), TFT:Arena, TFT:Gold, TFT:Experience, TFT:Mana, TFT:Critical_strike (read 2026-12-28, wiki version 19.1)",
+    "tactics_tools": "https://ap.tft.tools/static/s19/data.js and zh.js (role tags and role descriptions)",
+    "community_dragon": "https://raw.communitydragon.org/latest/cdragon/tft/zh_cn.json (critMultiplier field)"
+  },
+  "out_of_scope": [
+    {
+      "topic": "opening encounters (开局奇遇 / 城邦)",
+      "decided": "2026-12-28",
+      "reason": "the simulator targets lineup and item decisions; encounters are not needed",
+      "archived_at": "sources/out_of_scope/encounters_19.2d.json"
+    }
+  ],
+  "simulation_time_model": {
+    "decided": "2026-12-28 (owner)",
+    "principle": "no animations and no wall-clock waiting; the simulator advances in game time, so a fight costs only compute. If a fight is shortened to speed up rollouts, movement speed, attack speed, cast time, effect durations and the 30 s + 15 s limit must all be scaled by the same factor, so the outcome matches the real-time fight.",
+    "note": "because every quantity above is stored in game seconds, running the fight in game time already satisfies this without any rescaling; the tick length is the only speed/fidelity knob",
+    "scope": "first version covers everything in the dataset (no scope cuts): augments, unlockable units, radiant and artifact items, all traits"
+  }
+}

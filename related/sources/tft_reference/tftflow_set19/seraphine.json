@@ -1,0 +1,322 @@
+{
+ "tables": [
+  [
+   [
+    "Stage",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7+"
+   ],
+   [
+    "Bank Gold",
+    "1",
+    "1",
+    "1.5",
+    "1.5",
+    "2",
+    "2.5",
+    "2.5"
+   ]
+  ],
+  [
+   [
+    "Cost",
+    "[Cost] 1",
+    "[Cost] 2",
+    "[Cost] 3",
+    "[Cost] 4",
+    "[Cost] 5"
+   ],
+   [
+    "Copies",
+    "7+",
+    "7+",
+    "7+",
+    "2+",
+    "2+"
+   ]
+  ],
+  [
+   [
+    "Cost",
+    "[Cost] 1",
+    "[Cost] 2",
+    "[Cost] 3",
+    "[Cost] 4",
+    "[Cost] 5"
+   ],
+   [
+    "Random",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   [
+    "Tailored",
+    "1.5",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  ],
+  [
+   [
+    "Cost",
+    "[Cost] 2",
+    "[Cost] 3",
+    "[Cost] 4",
+    "[Cost] 5"
+   ],
+   [
+    "Bank needed",
+    "4",
+    "6",
+    "8",
+    "10"
+   ]
+  ],
+  [
+   [
+    "",
+    "Number of 3-stars",
+    "Rewards"
+   ],
+   [
+    "Rising Star",
+    "1",
+    "[Lesser Champion Duplicator] Lesser Champion Duplicator"
+   ]
+  ],
+  [
+   [
+    "",
+    "Number of 3-stars",
+    "Rewards"
+   ],
+   [
+    "Superstar",
+    "4",
+    "[Component Anvil] Component Anvil x5 [Gold Coin] Gold Coin"
+   ]
+  ],
+  [
+   [
+    "Stage",
+    "Gift 1",
+    "Gift 2",
+    "Gift 3",
+    "Gift 4",
+    "Gift 5"
+   ],
+   [
+    "Stage 2 +1 per round",
+    "[Elise] Elise Random 2-5 Before 0 Added +1 Cost −1 After 0",
+    "[Gnar] Gnar Random 2-6 Before 0 Added +1 Cost −1 After 0",
+    "[Katarina] Katarina Random 2-7 Before 0 Added +1 Cost −1 After 0",
+    "",
+    ""
+   ],
+   [
+    "Stage 3 +1.5 per round",
+    "[Kayn] Kayn Random 3-2 Before 0 Added +1.5 Cost −1 After 0.5",
+    "[Kennen] Kennen Tailored 3-3 Before 0.5 Added +1.5 Cost −1.5 After 0.5",
+    "[Lillia] Lillia Tailored 3-5 Before 0.5 Added +1.5 Cost −1.5 After 0.5",
+    "[Neeko] Neeko Tailored 3-6 Before 0.5 Added +1.5 Cost −1.5 After 0.5",
+    "[Olaf] Olaf Random 3-7 Before 0.5 Added +1.5 Cost −1 After 1"
+   ],
+   [
+    "Stage 4 +1.5 per round",
+    "[Sett] Sett Tailored 4-2 Before 1 Added +1.5 Cost −1.5 After 1",
+    "[Taric] Taric Tailored 4-3 Before 1 Added +1.5 Cost −1.5 After 1",
+    "[Varus] Varus Tailored 4-5 Before 1 Added +1.5 Cost −1.5 After 1",
+    "[Yunara] Yunara Random 4-6 Before 1 Added +1.5 Cost −1 After 1.5",
+    "[Annie] Annie Tailored 4-7 Before 1.5 Added +1.5 Cost −3 After 0"
+   ],
+   [
+    "Stage 5 +2 per round",
+    "[Ziggs] Ziggs Tailored 5-2 Before 0 Added +2 Cost −1.5 After 0.5",
+    "[Zoe] Zoe Tailored 5-3 Before 0.5 Added +2 Cost −1.5 After 1",
+    "[Elise] Elise Random 5-5 Before 1 Added +2 Cost −1 After 2",
+    "[Amumu] Amumu Tailored 5-6 Before 2 Added +2 Cost −4 After 0",
+    "[Gnar] Gnar Tailored 5-7 Before 0 Added +2 Cost −1.5 After 0.5"
+   ],
+   [
+    "Stage 6 +2.5 per round",
+    "[Camille] Camille Tailored 6-2 Before 0.5 Added +2.5 Cost −3 After 0",
+    "[Katarina] Katarina Random 6-3 Before 0 Added +2.5 Cost −1 After 1.5",
+    "[Bard] Bard Tailored 6-5 Before 1.5 Added +2.5 Cost −4 After 0",
+    "[Kayn] Kayn Tailored 6-6 Before 0 Added +2.5 Cost −1.5 After 1",
+    ""
+   ]
+  ],
+  [
+   [
+    "",
+    "Number of 3-stars",
+    "Rewards"
+   ],
+   [
+    "Rising Star",
+    "1",
+    "[Lesser Champion Duplicator] Lesser Champion Duplicator"
+   ],
+   [
+    "Superstar",
+    "4",
+    "[Component Anvil] Component Anvil x5 [Gold Coin] Gold Coin"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "How Seraphine and the Indie Trait Works"
+  },
+  {
+   "text": "Indie"
+  },
+  {
+   "text": "Seraphine 2"
+  },
+  {
+   "text": "The Bank"
+  },
+  {
+   "text": "Seraphine tracks an invisible number called a \"bank\" that starts at 0."
+  },
+  {
+   "text": "After each player combat that you field Seraphine, at the start of the next planning phase, she contributes to the bank and then withdraws from the bank to determine what unit she gives you."
+  },
+  {
+   "text": "The earliest Seraphine can offer a tailored unit is 3-2. Before then, she will always gift a 1-cost you do not own."
+  },
+  {
+   "text": "Seraphine's bank value can start accumulating above 0 starting 3-2. Non-tailored 1-costs cost less than the amount Seraphine contributes, so the bank value accumulates in these circumstances."
+  },
+  {
+   "text": "Bank Contributions"
+  },
+  {
+   "text": "The amount contributed to the bank is based on Stage (see the table)."
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "Tailored or Random Chance"
+  },
+  {
+   "text": "Each round, there is a chance, set by the stage, that Seraphine attempts to offer a tailored unit. A tailored unit is any unit on your board that the bank can afford (see table). A tailored unit is only eligible if you have fewer than 7 copies for 1 to 3-costs and fewer than 2 copies for 4 and 5-costs."
+  },
+  {
+   "text": "Otherwise, Seraphine provides a random non-tailored champion. This also occurs if the bank cannot afford a tailored champion or when there are no eligible tailored champions. The random champion is one you do not currently own."
+  },
+  {
+   "text": "Tailored Copy Limit"
+  },
+  {
+   "table": 1
+  },
+  {
+   "text": "Unit Provided"
+  },
+  {
+   "text": "The amount withdrawn from the bank depends on whether the unit provided is tailored or random. A random unit costs their shop price (e.g: 1-cost only costs 1 bank value), but tailored units cost MORE than their shop price (e.g: tailored 1-cost costs 1.5 bank value)."
+  },
+  {
+   "table": 2
+  },
+  {
+   "text": "Restrictions"
+  },
+  {
+   "text": "Repeat Rules"
+  },
+  {
+   "text": "You cannot receive the same champion from Seraphine twice within 4 gifts. For example, if Elise is received in Gift 1, you cannot receive Elise again until Gift 5."
+  },
+  {
+   "text": "Gift 1 3-2"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Gift 2 3-3"
+  },
+  {
+   "text": "No Elise"
+  },
+  {
+   "text": "Gift 3 3-5"
+  },
+  {
+   "text": "No Elise"
+  },
+  {
+   "text": "Gift 4 3-6"
+  },
+  {
+   "text": "No Elise"
+  },
+  {
+   "text": "Gift 5 3-7"
+  },
+  {
+   "text": "Elise"
+  },
+  {
+   "text": "Elise again"
+  },
+  {
+   "text": "Random Champion Rules"
+  },
+  {
+   "text": "You can only get offered random 2-costs, 3-costs, 4-costs, and 5-costs if your bank value is twice their shop value. For example, you will not get offered any random 2-cost champions until your bank value is 4 or greater (6 or greater for 3-costs, 8 or greater for 4-costs, and 10 or greater for 5-costs). The units still cost their actual cost once you can receive them (e.g: a random 2-cost only costs 2 bank value even though you can only receive them when Seraphine's bank value is 4 or higher). Tailored champions do not have this bank value restriction (you can see them as soon as the bank can afford them) which explains why the majority of units you receive that are 2-cost or higher are tailored champions."
+  },
+  {
+   "table": 3
+  },
+  {
+   "table": 4
+  },
+  {
+   "table": 5
+  },
+  {
+   "text": "Example Game"
+  },
+  {
+   "table": 6
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "table": 7
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/seraphine",
+ "patch": "19.2"
+}

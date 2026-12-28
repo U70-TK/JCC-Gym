@@ -1,0 +1,150 @@
+{
+ "tables": [
+  [
+   [
+    "Score",
+    "Rewards"
+   ],
+   [
+    "50,000",
+    "x4 [Gold Coin] Gold Coin"
+   ],
+   [
+    "80,000",
+    "[Lesser Champion Duplicator] Lesser Champion Duplicator x4 [Gold Coin] Gold Coin"
+   ],
+   [
+    "125,000",
+    "[Random 5-cost] Random 5-cost [Random 4-cost] Random 4-cost"
+   ],
+   [
+    "175,000",
+    "[Thief's Gloves] Thief's Gloves"
+   ]
+  ],
+  [
+   [
+    "Score",
+    "Rewards"
+   ],
+   [
+    "275,000",
+    "[Unique Completed Item] Unique Completed Item x2 [Reforger] Reforger"
+   ],
+   [
+    "500,000",
+    "[Artifact Item Anvil] Artifact Item Anvil"
+   ],
+   [
+    "700,000",
+    "[Radiant Spear of Shojin] Radiant Spear of Shojin [Radiant Infinity Edge] Radiant Infinity Edge [Radiant Deathblade] Radiant Deathblade [Golden Item Remover] Golden Item Remover"
+   ],
+   [
+    "1,000,000",
+    "x9 [Champion Duplicator] Champion Duplicator"
+   ]
+  ],
+  [
+   [
+    "Score",
+    "Rewards"
+   ],
+   [
+    "50,000",
+    "x4 [Gold Coin] Gold Coin"
+   ],
+   [
+    "80,000",
+    "[Lesser Champion Duplicator] Lesser Champion Duplicator x4 [Gold Coin] Gold Coin"
+   ],
+   [
+    "125,000",
+    "[Random 5-cost] Random 5-cost [Random 4-cost] Random 4-cost"
+   ],
+   [
+    "175,000",
+    "[Thief's Gloves] Thief's Gloves"
+   ]
+  ],
+  [
+   [
+    "Score",
+    "Rewards"
+   ],
+   [
+    "275,000",
+    "[Unique Completed Item] Unique Completed Item x2 [Reforger] Reforger"
+   ],
+   [
+    "500,000",
+    "[Artifact Item Anvil] Artifact Item Anvil"
+   ],
+   [
+    "700,000",
+    "[Radiant Spear of Shojin] Radiant Spear of Shojin [Radiant Infinity Edge] Radiant Infinity Edge [Radiant Deathblade] Radiant Deathblade [Golden Item Remover] Golden Item Remover"
+   ],
+   [
+    "1,000,000",
+    "x9 [Champion Duplicator] Champion Duplicator"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "How Miss Fortune's 8-Bit Trait Works"
+  },
+  {
+   "text": "8-Bit"
+  },
+  {
+   "text": "Hitmaker"
+  },
+  {
+   "text": "Miss Fortune 5"
+  },
+  {
+   "text": "How 8-Bit Works"
+  },
+  {
+   "text": "Damage = Score Player Combat only"
+  },
+  {
+   "text": "Miss Fortune's damage contributes ×3 to Score"
+  },
+  {
+   "text": "Score only grows when Miss Fortune is on the board."
+  },
+  {
+   "text": "8-Bit High Score Cashouts"
+  },
+  {
+   "table": 0
+  },
+  {
+   "table": 1
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "table": 2
+  },
+  {
+   "table": 3
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/8-bit",
+ "patch": "19.2"
+}

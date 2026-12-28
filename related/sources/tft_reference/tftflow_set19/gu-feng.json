@@ -1,0 +1,204 @@
+{
+ "tables": [
+  [
+   [
+    "Level",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   [
+    "(2) [] []",
+    "2%",
+    "4%",
+    "6%",
+    "8%",
+    "10%",
+    "12%",
+    "14%",
+    "16%",
+    "18%",
+    "20%",
+    "22%"
+   ],
+   [
+    "(2) [] []",
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "18",
+    "20",
+    "22"
+   ],
+   [
+    "(3) []",
+    "2%",
+    "4%",
+    "6%",
+    "8%",
+    "10%",
+    "12%",
+    "14%",
+    "16%",
+    "18%",
+    "20%",
+    "22%"
+   ]
+  ]
+ ],
+ "blocks": [
+  {
+   "text": "Last Updated: Patch 19.2"
+  },
+  {
+   "text": "How Gu Feng Works"
+  },
+  {
+   "text": "Gu Feng"
+  },
+  {
+   "text": "Gu Feng champions gain stats, scaling with your player level."
+  },
+  {
+   "text": "(2) 2% and 2 per level."
+  },
+  {
+   "text": "(3) and 2% per level."
+  },
+  {
+   "text": "(4) Choose between two Scrolls that can be equipped by Gu Feng champions. One of the Scrolls opens a dangerous path to Level 11."
+  },
+  {
+   "text": "Stats: % , , 0%"
+  },
+  {
+   "text": "Gu Feng"
+  },
+  {
+   "text": "Hitmaker"
+  },
+  {
+   "text": "Xayah 4"
+  },
+  {
+   "text": "Gu Feng"
+  },
+  {
+   "text": "Wukong 4"
+  },
+  {
+   "text": "No Level Requirement"
+  },
+  {
+   "text": "Allies deal 25000 damage while fielding Xayah."
+  },
+  {
+   "text": "Windblessed"
+  },
+  {
+   "text": "Gu Feng"
+  },
+  {
+   "text": "Prodigy"
+  },
+  {
+   "text": "Janna 5"
+  },
+  {
+   "text": "No Level Requirement"
+  },
+  {
+   "text": "Earn 25 interest while fielding Xayah."
+  },
+  {
+   "text": "Gu Feng"
+  },
+  {
+   "text": "Lee Sin 5"
+  },
+  {
+   "text": "No Level Requirement"
+  },
+  {
+   "text": "Deal 40 player damage while fielding Xayah."
+  },
+  {
+   "text": "Gu Feng Stats per Level"
+  },
+  {
+   "table": 0
+  },
+  {
+   "text": "Gu Feng Scrolls"
+  },
+  {
+   "text": "Scroll of Heavenly Prayer Becomes a random recommended item each combat"
+  },
+  {
+   "text": "Scroll of The Beast Provides XP each win and unlocks Level 11 Lose 2 in a Row = Lose the Game"
+  },
+  {
+   "text": "How Scroll of The Beast Works"
+  },
+  {
+   "text": "Receive XP equal to 20% of your Health the turn you take it"
+  },
+  {
+   "text": "+4 XP each win"
+  },
+  {
+   "text": "Level 10 Level 11 5 wins"
+  },
+  {
+   "text": "Losing with Scroll of The Beast"
+  },
+  {
+   "text": "Loss Loss = Lose the game"
+  },
+  {
+   "text": "Loss Win Loss = Safe"
+  },
+  {
+   "text": "Level 11"
+  },
+  {
+   "text": "The Beast consumes your enemies."
+  },
+  {
+   "text": "PBE Changes"
+  },
+  {
+   "text": "Show full PBE tables"
+  },
+  {
+   "text": "There are no changes on PBE for these tables."
+  },
+  {
+   "text": "Heavenscale 19 Items"
+  },
+  {
+   "text": "Scroll of Heavenly Prayer"
+  },
+  {
+   "text": "Scroll of The Beast"
+  },
+  {
+   "text": "<section"
+  }
+ ],
+ "url": "https://tftflow.com/tables/set19/gu-feng",
+ "patch": "19.2"
+}
