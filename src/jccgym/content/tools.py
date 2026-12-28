@@ -118,10 +118,9 @@ def smoke(what: str, cost: int | None, category: str | None, grep: str | None, f
     import random
     import traceback
 
-    from jccgym.sim import Combat, TeamSpec, UnitSpec
+    from jccgym.sim import Combat, UnitSpec
 
     gd = load_game_data()
-    rng = random.Random(0)
     failures = 0
 
     def run(label: str, build) -> None:

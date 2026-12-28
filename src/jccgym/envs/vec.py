@@ -111,7 +111,7 @@ def _worker(conn, wid: int, init: dict) -> None:
 
     def collect() -> dict:
         waiting.clear()
-        seqs, masks, seat, policy, reward = [], [], [], [], []
+        seqs, masks, seat, policy, reward, rounds = [], [], [], [], [], []
         for i, slot in enumerate(slots):
             while slot is not None and not advance(slot):
                 slot = slots[i] = new_slot() if state["remaining"] > 0 else None
@@ -127,6 +127,7 @@ def _worker(conn, wid: int, init: dict) -> None:
                     seat.append(slot.serial * 8 + p.pid)
                     policy.append(c)
                     reward.append(slot.pending[p.pid])
+                    rounds.append(g.stage * 16 + g.round)
                     slot.pending[p.pid] = 0.0
         n = len(seqs)
         width = max((len(s) for s in seqs), default=1)
@@ -136,7 +137,7 @@ def _worker(conn, wid: int, init: dict) -> None:
         out = {
             "seat": np.asarray(seat, dtype=np.int64), "policy": np.asarray(policy, dtype=np.int8), "tokens": tokens,
             "mask": np.packbits(np.asarray(masks, dtype=bool).reshape(n, A.N_ACTIONS), axis=1) if n else np.zeros((0, MASK_BYTES), np.uint8),
-            "reward": np.asarray(reward, dtype=np.float32), "ends": list(ends), "games": list(finished),
+            "reward": np.asarray(reward, dtype=np.float32), "round": np.asarray(rounds, dtype=np.int16), "ends": list(ends), "games": list(finished),
             "active": any(s is not None for s in slots),
         }  # fmt: skip
         ends.clear()

@@ -1,9 +1,17 @@
 # Export of single decisions for a Jev-style advisor (a language model that scores options), in the
-# dataset layout verl reads. Each row: a game state as text, the options, and each option's value
-# measured by rolling the game forward in the simulator.
+# dataset layout of verl's examples. Each row: a game state as text, the options, and each option's
+# value measured by playing the game on from there in the simulator.
 out: ${run_dir}/advisor
 decisions: 5000
-rollouts_per_option: 8
+rollouts_per_option: 8           # games played on per option; more makes the measured values less noisy
 max_options: 8
-player: heuristic
+test_fraction: 0.05
+sample:                          # chance that a decision of each kind becomes a row
+  augment: 0.5
+  carousel: 0.1
+  item: 0.2
+  unit: 0.2
+  ask: 0.2
+  option: 0.2
+  economy: 0.01                  # level up, refresh or save, asked at most once per player and round
 workers: ${runtime.cpu_workers}

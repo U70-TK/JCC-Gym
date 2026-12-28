@@ -1,6 +1,10 @@
-# Serving the board scorer with vLLM (ModernBERT sequence classification is supported there).
-# The decoder policy is not supported by vLLM or SGLang; it is run with torch (jccgym.serve.policy).
-engine: vllm
+# Serving the board scorer with vLLM: the export is a ModernBertForSequenceClassification, which vLLM
+# serves on /classify. vLLM runs from its own environment (serving/.venv, see serving/pyproject.toml)
+# because releases after 0.32.0 need CUDA 13 and this server's driver runs CUDA 12.
+# The decoder policy is not among the model classes vLLM lists; it runs with torch (jccgym.serve.policy).
+# SGLang: its cookbook serves ModernBERT for embeddings only; a route for the classification head was not found.
+engine: vllm                     # vllm | torch (torch: score in-process, no server)
+python: serving/.venv/bin/python # interpreter that has vLLM
 model_dir: ${train.scorer.out}/export
 host: 127.0.0.1
 port: 8431

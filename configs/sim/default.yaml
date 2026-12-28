@@ -29,3 +29,7 @@ assumed:
   range_stage_high: 5            # ... y from this stage on, linear in between
   idol_scale_per_star: 0.35
   bard_meep_xp: 1
+  dummy_hp_per_stage: 1150       # a 训练假人 without printed health: this much per stage (假人化 prints 1150 per stage)
+  dummy_hp: 0                    # flat addition to the above
+  statue_hp_share: 1.0           # 在剧院中永生: a statue has this share of the fallen unit's maximum health
+  kennen_true_damage_per_kill: 1 # 他是电 他是光: the text shows only a running total

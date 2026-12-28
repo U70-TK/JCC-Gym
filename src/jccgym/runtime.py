@@ -46,10 +46,23 @@ def hook_installed() -> bool:
     return path.is_file() and path.read_text() == HOOK_PTH_LINE
 
 
-def install_hook() -> Path:
-    """Write the .pth file that runs :mod:`jccgym._hook` in every interpreter of this venv."""
-    path = hook_path()
-    path.write_text(HOOK_PTH_LINE)
+def install_hook(venv: str | Path | None = None) -> Path:
+    """Write the .pth file that runs :mod:`jccgym._hook` in every interpreter of a venv.
+
+    Without ``venv`` it is this interpreter's environment. With ``venv`` (for example
+    ``serving/.venv``, where ``jccgym`` is not installed) the hook file is run by its path.
+    """
+    if venv is None:
+        path = hook_path()
+        path.write_text(HOOK_PTH_LINE)
+        return path
+    site_dirs = sorted(Path(venv).glob("lib/python*/site-packages"))
+    if not site_dirs:
+        raise FileNotFoundError(f"no site-packages under {venv}")
+    hook_file = Path(_hook.__file__).resolve()
+    line = f'import sys; exec("try:\\n    import runpy; runpy.run_path({str(hook_file)!r})\\nexcept Exception:\\n    pass")\n'
+    path = site_dirs[0] / HOOK_PTH_NAME
+    path.write_text(line)
     return path
 
 
@@ -125,11 +138,34 @@ def seed_everything(seed: int) -> None:
         pass
 
 
+def stop_on_sigterm() -> None:
+    """Turn SIGTERM into a normal exit, so ``finally`` blocks close child processes.
+
+    Every process here is titled plain ``python`` (see :mod:`jccgym._hook`), so a run cannot be
+    found by its command line; long stages write their process id to ``<out>/pid`` instead.
+    ``kill $(cat <out>/pid)`` then stops the stage and everything it started.
+    """
+    import signal
+
+    def _exit(_signum, _frame):
+        raise SystemExit(143)
+
+    signal.signal(signal.SIGTERM, _exit)
+
+
+def write_pid(folder: str | Path) -> Path:
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / "pid"
+    path.write_text(f"{os.getpid()}\n")
+    return path
+
+
 def main(argv: list[str] | None = None) -> int:
     argv = sys.argv[1:] if argv is None else argv
     cmd = argv[0] if argv else "status"
     if cmd == "install-hook":
-        print(f"hook written to {install_hook()}")
+        print(f"hook written to {install_hook(argv[1] if len(argv) > 1 else None)}")
     elif cmd == "uninstall-hook":
         uninstall_hook()
         print("hook removed")
@@ -140,7 +176,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"visible GPUs     : {visible_gpus()}")
         print(f"free allowed GPUs: {free_gpus()}")
     else:
-        print("usage: python -m jccgym.runtime [status|install-hook|uninstall-hook]", file=sys.stderr)
+        print("usage: python -m jccgym.runtime [status|install-hook [venv]|uninstall-hook]", file=sys.stderr)
         return 2
     return 0
 

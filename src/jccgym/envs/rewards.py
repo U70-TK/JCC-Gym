@@ -15,7 +15,7 @@ class RewardConfig:
     _extra: dict = field(default_factory=dict, repr=False)
 
     @classmethod
-    def from_config(cls, cfg=None) -> "RewardConfig":
+    def from_config(cls, cfg=None) -> RewardConfig:
         if cfg is None:
             return cls()
         d = dict(cfg)

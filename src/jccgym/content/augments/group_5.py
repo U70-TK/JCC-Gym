@@ -7,7 +7,7 @@ module keeps in ``p.ctx`` / ``sim.ctx[team]`` start with the name of the augment
 
 from __future__ import annotations
 
-from jccgym.content.common import flag, front_two_rows
+from jccgym.content.common import dummy_health, flag, front_two_rows
 from jccgym.content.registry import augment, game_hook
 from jccgym.data.gamedata import DUMMY_KEY
 from jccgym.data.text import names_in, nums
@@ -19,7 +19,7 @@ AGENT = "经纪人"
 DUMMY_HEX = 3  # own-board hex of a 训练假人: the middle of the front row (a dummy takes no board slot)
 DUMMY_NOTE = (
     "the health of a 训练假人 is not published: it has the base health of the dataset entry "
-    "(SimConfig.assumed['dummy_hp'] replaces it) plus what its items give, and stands in the middle of the front row"
+    "(see content.common.dummy_health) plus what its items give, and stands in the middle of the front row"
 )
 
 
@@ -44,8 +44,7 @@ def _whole_team(sim, team, give):
 
 
 def _dummy(sim, team):
-    hp = sim.cfg.assumed.get("dummy_hp", sim.gd.champion(DUMMY_KEY).hp[0])
-    return sim.spawn_dummy(team, to_combat(DUMMY_HEX, team), hp)
+    return sim.spawn_dummy(team, to_combat(DUMMY_HEX, team), dummy_health(sim, team))
 
 
 def _carry(sim, u, name):

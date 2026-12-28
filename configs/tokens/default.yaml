@@ -9,3 +9,5 @@ gold_exact_to: 20                # gold is exact up to here, then in steps of `g
 gold_step: 5
 gold_max: 150
 hp_step: 5
+action_markers: true            # mark each slot with the token of the action that targets it (see jccgym.tokens)
+unit_detail: true               # per own unit: copies held and its traits; per shop champion: copies held and its traits

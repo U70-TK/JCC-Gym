@@ -6,7 +6,13 @@ runtime: {cpu_workers: 8, max_gpus: 1}
 datagen: {fights: {pairs: 4000, shard_size: 2000}}
 train:
   scorer: {epochs: 1, batch_size: 256, logging_steps: 5}
+  imitation: {games: 16, shard_games: 8, epochs: 1, batch_size: 256, logging_steps: 10}
   ppo: {iterations: 2, games_per_iteration: 16, envs_per_worker: 4, actor_gpus: 1, minibatch_size: 256, checkpoint_every: 1}
 selfplay: {snapshot_every: 1}
-analysis: {games: 40, lineup: {min_games: 3}, transition: {min_games: 2}, items: {fights: 20, max_candidates: 20, field: 8}}
+analysis:
+  games: 40
+  lineup: {min_games: 3}
+  transition: {min_games: 2}
+  switch: {games: 6, players_per_game: 2, targets: 2, target_min_games: 3, min_tries: 1}
+  items: {fights: 20, max_candidates: 20, field: 8}
 advisor: {decisions: 40, rollouts_per_option: 2}

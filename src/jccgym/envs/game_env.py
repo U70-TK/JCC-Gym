@@ -40,14 +40,14 @@ class JccGameEnv(ParallelEnv):
         self._rr = RoundRewards(self.reward_cfg)
 
     @classmethod
-    def from_config(cls, cfg, **kwargs) -> "JccGameEnv":
+    def from_config(cls, cfg, **kwargs) -> JccGameEnv:
         """Build from a composed configuration (``jccgym.config.load_config``)."""
         gd = load_game_data(cfg.game.data, cfg.game.tables)
         return cls(gd, GameRules.from_config(cfg.game.rules), SimConfig.from_config(cfg.sim), TokenConfig.from_config(cfg.tokens),
                    RewardConfig.from_config(cfg.env.game.reward), **kwargs)  # fmt: skip
 
     # -- spaces --------------------------------------------------------------------------------
-    @functools.lru_cache(maxsize=None)  # noqa: B019 - one space object per agent name, as PettingZoo asks
+    @functools.cache  # noqa: B019 - one space object per agent name, as PettingZoo asks
     def observation_space(self, agent: str):
         n = self.vocab.cfg.policy_max_len
         return spaces.Dict({
@@ -56,7 +56,7 @@ class JccGameEnv(ParallelEnv):
             "action_mask": spaces.MultiBinary(A.N_ACTIONS),
         })  # fmt: skip
 
-    @functools.lru_cache(maxsize=None)  # noqa: B019
+    @functools.cache  # noqa: B019
     def action_space(self, agent: str):
         return spaces.Discrete(A.N_ACTIONS)
 
@@ -103,5 +103,5 @@ class JccGameEnv(ParallelEnv):
         lines = [f"round {g.label()} ({g.kind})"]
         for p in g.players:
             board = " ".join(f"{u.key}{'★' * u.star}" for _i, u in p.board())
-            lines.append(f"  P{p.pid} hp {p.hp:.0f} lvl {p.level} gold {p.gold:.0f} {'' if p.alive else '(out, place %d)' % p.placement}| {board}")
+            lines.append(f"  P{p.pid} hp {p.hp:.0f} lvl {p.level} gold {p.gold:.0f} {'' if p.alive else f'(out, place {p.placement}) '}| {board}")
         return "\n".join(lines)

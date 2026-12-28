@@ -38,7 +38,8 @@ Hooks on a unit (lists of functions; append to them)
 ``h_heal``        ``fn(sim, u, source, healed, overheal)``
 ``h_shield``      ``fn(sim, u, source, amount)``
 Team wide: ``sim.team_death[team]`` ``fn(sim, dead, killer)``, ``sim.team_cast[team]``
-``fn(sim, caster)``. ``sim.at_hp_below(u, fraction, fn(sim, u))`` fires once.
+``fn(sim, caster)``, ``sim.team_spawn[team]`` ``fn(sim, unit)`` for units summoned during the fight.
+``sim.at_hp_below(u, fraction, fn(sim, u))`` fires once.
 
 ``kind`` is ``PHYS``, ``MAGIC`` or ``TRUE``. ``attack`` marks a basic attack and ``skill`` an
 ability hit. Damage dealt from inside a hook must carry neither flag (the default), and hooks
@@ -71,7 +72,7 @@ Stats (``sim.add(u, stat, amount)`` / ``sim.buff(u, stat, amount, seconds)``)
 
 from __future__ import annotations
 
-from typing import Callable
+from collections.abc import Callable
 
 
 class Registry:
@@ -157,7 +158,7 @@ def game_hook(event: str, *names: str, note: str | None = None):
 
     ``pick``          once, when the augment is chosen
     ``round_start``   at the start of every planning phase (``info``: stage, round, kind)
-    ``combat_start``  before a fight is built (``info``: team, the TeamSpec to adjust; pvp)
+    ``combat_start``  before a fight is built (``info``: team, the TeamSpec to adjust; pvp; opponent)
     ``combat_end``    after a fight (``info``: won, lost, pvp, result, opponent)
     ``level_up``      after the player gains a level (``info``: level)
     ``buy`` / ``sell``  after a champion is bought or sold (``info``: unit)

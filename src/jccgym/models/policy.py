@@ -5,6 +5,8 @@ from __future__ import annotations
 import torch
 from torch import nn
 
+from jccgym.game import actions as A
+from jccgym.game.state import ITEM_SLOTS, SLOTS
 from jccgym.models.base import Heads, register_policy, trim_left_padding
 from jccgym.tokens import BOS, CLS, EOS, PAD, SEP
 
@@ -25,7 +27,8 @@ class ModernBertDecoderPolicy(nn.Module):
 
     def __init__(self, vocab, n_actions: int, hidden_size: int = 384, num_hidden_layers: int = 10, num_attention_heads: int = 6,
                  intermediate_size: int = 576, global_attn_every_n_layers: int = 3, local_attention: int = 128, attention_dropout: float = 0.0,
-                 embedding_dropout: float = 0.0, mlp_dropout: float = 0.0, tie_word_embeddings: bool = True, value_hidden: int = 512):  # fmt: skip
+                 embedding_dropout: float = 0.0, mlp_dropout: float = 0.0, tie_word_embeddings: bool = True, value_hidden: int = 512,
+                 factorised_targets: bool = True):  # fmt: skip
         super().__init__()
         from transformers import ModernBertDecoderConfig, ModernBertDecoderForCausalLM
 
@@ -40,6 +43,14 @@ class ModernBertDecoderPolicy(nn.Module):
         self.hidden_size = hidden_size
         self.heads = Heads(hidden_size, value_hidden)
         self.action_base, self.n_actions = vocab.action_base, n_actions
+        # Actions with two targets (move unit s to slot d, put item i on unit s) get a score that
+        # is a sum over their targets, read against the slot and item tokens' embeddings. Without
+        # it each of the 1,739 pairs is a token of its own and has to be learned one by one.
+        self.factorised = bool(factorised_targets) and n_actions == A.N_ACTIONS
+        if self.factorised:
+            self.pair = nn.ModuleDict({k: nn.Linear(hidden_size, hidden_size, bias=False) for k in ("move_from", "move_to", "equip_item", "equip_to")})
+            for layer in self.pair.values():
+                nn.init.normal_(layer.weight, std=0.02)
 
     def trunk(self, input_ids: torch.Tensor, attention_mask: torch.Tensor) -> torch.Tensor:
         input_ids, attention_mask = trim_left_padding(input_ids, attention_mask)
@@ -48,7 +59,15 @@ class ModernBertDecoderPolicy(nn.Module):
 
     def action_logits(self, hidden: torch.Tensor) -> torch.Tensor:
         logits = self.lm.decoder(self.lm.lm_head(hidden))
-        return logits[:, self.action_base : self.action_base + self.n_actions]
+        logits = logits[:, self.action_base : self.action_base + self.n_actions]
+        if not self.factorised:
+            return logits
+        emb = self.lm.get_input_embeddings().weight
+        slots = emb[self.action_base + A.SELL : self.action_base + A.SELL + SLOTS].to(hidden.dtype)
+        items = emb[self.action_base + A.USE : self.action_base + A.USE + ITEM_SLOTS].to(hidden.dtype)
+        move = (self.pair["move_from"](hidden) @ slots.T).unsqueeze(2) + (self.pair["move_to"](hidden) @ slots.T).unsqueeze(1)
+        equip = (self.pair["equip_item"](hidden) @ items.T).unsqueeze(2) + (self.pair["equip_to"](hidden) @ slots.T).unsqueeze(1)
+        return torch.cat([logits[:, : A.MOVE], logits[:, A.MOVE : A.EQUIP] + move.flatten(1), logits[:, A.EQUIP : A.USE] + equip.flatten(1), logits[:, A.USE :]], dim=1)
 
     def value(self, hidden: torch.Tensor) -> torch.Tensor:
         return self.heads.value(hidden).squeeze(-1)

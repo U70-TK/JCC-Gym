@@ -22,7 +22,7 @@ class OwnedUnit:
     perm: dict[str, float] = field(default_factory=dict)  # permanent stat gains
     flags: dict[str, float] = field(default_factory=dict)  # per-unit counters and choices
 
-    def copy(self) -> "OwnedUnit":
+    def copy(self) -> OwnedUnit:
         return OwnedUnit(self.uid, self.key, self.star, list(self.items), dict(self.perm), dict(self.flags))
 
 
@@ -54,7 +54,7 @@ class Pool:
         if key in self.count:
             self.count[key] = min(self.total[key], self.count[key] + n)
 
-    def copy(self) -> "Pool":
+    def copy(self) -> Pool:
         p = Pool.__new__(Pool)
         p.total = self.total
         p.count = dict(self.count)
@@ -115,7 +115,7 @@ class Player:
         self.next_uid += 1
         return self.next_uid
 
-    def copy(self) -> "Player":
+    def copy(self) -> Player:
         p = Player.__new__(Player)
         p.__dict__.update(self.__dict__)
         p.slots = [u.copy() if u is not None else None for u in self.slots]

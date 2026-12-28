@@ -53,7 +53,7 @@ def illbeats(sim, tc):
         if value["gold"]:
             chance = value["gold"] * f / 100.0
             gold = table["gold_by_stage"][max(0, min(len(table["gold_by_stage"]) - 1, sim.specs[tc.team].stage - 1))]
-            u.h_kill.append(lambda sim, u, victim, chance=chance: sim.give_gold(u.team, gold) if sim.rng.random() < chance else None)
+            u.h_kill.append(lambda sim, u, victim, chance=chance, gold=gold: sim.give_gold(u.team, gold) if sim.rng.random() < chance else None)
 
 
 # ----------------------------------------------------------------------------------------------

@@ -14,8 +14,19 @@ import numpy as np
 
 from jccgym.data.gamedata import GameData
 from jccgym.game import actions as A
-from jccgym.game.rewards import BASIC_COMPONENTS, Rewards, english_to_entries, pick_weighted
-from jccgym.game.state import BENCH, BOARD, COPIES, ITEM_SLOTS, MAX_ITEMS, SHOP_SLOTS, SLOTS, Choice, OwnedUnit, Player, Pool
+from jccgym.game.rewards import BASIC_COMPONENTS, ITEM_ALIASES, Rewards, english_to_entries, pick_weighted
+from jccgym.game.state import (
+    BOARD,
+    COPIES,
+    ITEM_SLOTS,
+    MAX_ITEMS,
+    SHOP_SLOTS,
+    SLOTS,
+    Choice,
+    OwnedUnit,
+    Player,
+    Pool,
+)
 from jccgym.sim.engine import Combat, CombatResult, SimConfig, count_traits
 from jccgym.sim.unit import TeamSpec, UnitSpec
 
@@ -52,7 +63,7 @@ class GameRules:
     ghost_base_damage: bool = False  # a mirror opponent deals no stage damage (official beginner site)
 
     @classmethod
-    def from_config(cls, cfg=None) -> "GameRules":
+    def from_config(cls, cfg=None) -> GameRules:
         if cfg is None:
             return cls()
         known = cls.__dataclass_fields__
@@ -222,6 +233,7 @@ class Game:
         p.hp = min(float(self.rules.start_hp + p.mod("max_hp")), p.hp + amount)
 
     def give_item(self, p: Player, name: str) -> None:
+        name = ITEM_ALIASES.get(name, name)
         if name not in self.gd.item_by_name:
             named = self.gd.tables.get("named_loot", {}).get(name)
             if named is not None:
@@ -229,9 +241,11 @@ class Game:
                 return
             if name in ("component", "Random Component"):
                 name = self.rng.choice(BASIC_COMPONENTS)
-            else:
+            elif name.isascii():  # an English name from the loot and carousel tables
                 self.rewards.grant(p, english_to_entries(name))
                 return
+            else:
+                raise KeyError(f"unknown item {name!r}: not in the item list, the aliases or configs/game named_loot")
         p.items.append(name)
 
     def give_random_item(self, p: Player, kind: str, n: int = 1) -> None:
@@ -372,7 +386,7 @@ class Game:
         base.star += 1
         for u in parts:
             for name in u.items:
-                if len(base.items) < MAX_ITEMS:
+                if self.gd.slots_used(base.items) + self.gd.item(name).slots <= MAX_ITEMS:
                     base.items.append(name)
                 else:
                     p.items.append(name)
@@ -484,6 +498,10 @@ class Game:
         self.hooks("buy", p, unit=u)
 
     # ------------------------------------------------------------------ items
+    def _fits(self, u: OwnedUnit, it) -> bool:
+        """Whether the unit has the item slots for one more item (秘法手套 takes all three)."""
+        return self.gd.slots_used(u.items) + it.slots <= MAX_ITEMS
+
     def can_equip(self, p: Player, name: str, u: OwnedUnit) -> bool:
         it = self.gd.item(name)
         cat = it.category
@@ -496,9 +514,9 @@ class Game:
                     return False
                 trait = self.gd.item(made).grants_trait
                 return not (trait and trait in self.unit_traits(u))
-            return len(u.items) < MAX_ITEMS
+            return self._fits(u, it)
         if cat in ITEM_KINDS:
-            if len(u.items) >= MAX_ITEMS:
+            if not self._fits(u, it):
                 return False
             if it.grants_trait and it.grants_trait in self.unit_traits(u):
                 return False
@@ -509,11 +527,11 @@ class Game:
             if name == "蒙多医生的唱片合约":
                 return not u.flags.get("唱片合约")
             if name in ("天祈绘卷", "异兽绘卷"):
-                return "国风" in self.unit_traits(u) and len(u.items) < MAX_ITEMS and name not in u.items
+                return "国风" in self.unit_traits(u) and self._fits(u, it) and name not in u.items
             if name == "巴德的旅者号角":
-                return cdef.name == "巴德" and len(u.items) < MAX_ITEMS and name not in u.items
+                return cdef.name == "巴德" and self._fits(u, it) and name not in u.items
             if name == "黎明核心":
-                return len(u.items) < MAX_ITEMS
+                return self._fits(u, it)
             if name == "小型安可应援":
                 return cdef.cost <= 3 and "离子火花" in self.unit_traits(u)
             return name == "幸运装备宝箱"
@@ -955,7 +973,7 @@ class Game:
                 return
             p.slots[spot], p.slots[i] = u, None
 
-    def team_spec(self, p: Player, pvp: bool = True) -> TeamSpec:
+    def team_spec(self, p: Player, pvp: bool = True, opponent: Player | None = None) -> TeamSpec:
         units = []
         for hex_, u in p.board():
             items = list(u.items)
@@ -967,7 +985,7 @@ class Game:
         if preset and preset != "even":
             ctx["混音"] = {preset: 10, "hp" if preset != "hp" else "ad": 10}
         team = TeamSpec(units, tuple(p.augments), p.level, self.stage, int(p.gold), int(p.hp), ctx)
-        self.hooks("combat_start", p, team=team, pvp=pvp)
+        self.hooks("combat_start", p, team=team, pvp=pvp, opponent=opponent)
         return team
 
     def _simulate(self, t0: TeamSpec, t1: TeamSpec, seed: int) -> CombatResult:
@@ -1008,7 +1026,7 @@ class Game:
         per_unit = self.gd.combat["player_damage"].get("per_surviving_enemy_unit", 1)
         base = self.stage_damage()
         for a, b, ghost in self._pairs():
-            ta, tb = self.team_spec(a), self.team_spec(b)
+            ta, tb = self.team_spec(a, opponent=b), self.team_spec(b, opponent=a)
             self.fights += 1
             res = self._simulate(ta, tb, self.rng.getrandbits(32))
             sides = ((a, 0, b), (b, 1, a)) if not ghost else ((a, 0, b),)
@@ -1115,7 +1133,7 @@ class Game:
         return [p.placement for p in self.players]
 
     # ------------------------------------------------------------------ copying
-    def clone(self) -> "Game":
+    def clone(self) -> Game:
         """An independent copy that continues identically (same random stream)."""
         g = Game.__new__(Game)
         g.__dict__.update(self.__dict__)

@@ -8,22 +8,37 @@ lineup:
   min_tier: 1                    # a trait names a lineup from this breakpoint index (0 = first breakpoint)
   max_traits: 2                  # at most this many traits in a lineup's name
   min_games: 30                  # lineups seen in fewer games are not ranked
-tiers:                           # average final placement at or below the value gets the tier
-  S: 3.6
-  S-: 3.9
-  A+: 4.15
-  A: 4.4
-  A-: 4.6
-  B+: 4.8
-  B: 5.1
-  C: 9.0
+  prior_games: 20                # ranking pulls a lineup's average toward the lobby average by this many games
+tiers:
+  by: quantile                   # quantile: share of the ranked lineups | placement: adjusted average placement
+  levels:                        # cumulative share (quantile) or highest adjusted placement (placement) per tier
+    S: 0.06
+    S-: 0.14
+    A+: 0.24
+    A: 0.38
+    A-: 0.52
+    B+: 0.66
+    B: 0.82
+    C: 1.0
+reuse_games: false               # true: read ${analysis.out}/games.jsonl.gz instead of playing again
+reuse_builds: false              # true: keep the item tests of the report already in ${analysis.out} (they are the slow part)
 stages: [2, 3, 4, 5, 6]
 transition:
   early_stage: 3                 # the lineup a player holds at the end of this stage ...
   late_stage: 5                  # ... and what it has become by the end of this one
   min_games: 15
+switch:                          # forced switches: copy a game at the end of early_stage, one player commits to a target
+  games: 800                     # games replayed (0 turns the experiment off)
+  players_per_game: 4            # players tried per game; each tries every target
+  targets: 8                     # the best lineups of the tier list that differ in their traits, with at least target_min_games games
+  target_min_games: 30
+  min_tries: 12                  # rows with fewer tries are left out
+  easy_reach: 0.5                # share of tries that end on the target lineup for it to count as reachable
+  possible_reach: 0.2
+  good_gain: 0.25                # places gained over staying for a reachable switch to be called good
 items:
   fights: 200                    # fights per candidate build
   max_candidates: 400            # three-item builds tried per champion
   field: 64                      # opposing boards a build is tested against
   star: 2
+  min_fights: 60                 # logged-item tables: items and builds seen in fewer fights are left out

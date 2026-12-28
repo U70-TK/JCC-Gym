@@ -8,6 +8,8 @@
 # Reward entries are resolved by jccgym.game.rewards:
 #   {gold: n}                      {xp: n}
 #   {unit: {cost: c, n: k, star: s}}   random champion of that cost (k copies, default 1)
+#   {unit: {name: 安妮, n: k, star: s}}   that champion
+#   {free_rerolls: n}              shop refreshes that cost nothing
 #   {component: n}                 random components
 #   {completed: n}  {radiant: n}  {artifact: n}  {emblem: n}   random items of that kind
 #   {item: name, n: k}             a named item or consumable
@@ -50,7 +52,7 @@ eight_bit:  # 8比特音乐: the score thresholds are in the JCC trait text; the
   - [175000,  [{item: 窃贼手套}]]
   - [275000,  [{completed: 1}, {item: 装备重铸器, n: 2}]]
   - [500000,  [{anvil: artifact}]]
-  - [700000,  [{item: 光明版朔极之矛}, {item: 光明版无尽之刃}, {item: 光明版死亡之刃}, {item: 金制拆卸器}]]
+  - [700000,  [{item: 光明版朔极之矛}, {item: 光明版无尽之刃}, {item: 光明版锐利之刃}, {item: 金制拆卸器}]]
   - [1000000, [{item: 英雄复制器, n: 9}]]
 
 true_damage:   # 真实伤害: what 珠光贵气 converts into at a cash-out (largest level not above the total)

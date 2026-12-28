@@ -41,15 +41,27 @@ def _widen(tokens: np.ndarray, width: int) -> np.ndarray:
     return out
 
 
-def collect(vec, policies: list[nn.Module], n_games: int, parallel: int, seats: dict, seed: int, device, amp_dtype, batch: int, gamma: float, lam: float) -> dict:
-    """Play ``n_games`` games and return the learner seats' decisions with advantages."""
+def collect(vec, policies: list[nn.Module], n_games: int, parallel: int, seats: dict, seed: int, device, amp_dtype, batch: int, gamma: float, lam: float,
+            lam_action: float = 1.0) -> dict:  # fmt: skip
+    """Play ``n_games`` games and return the learner seats' decisions with advantages.
+
+    ``gamma`` and ``lam`` apply once per round, not per decision: a player takes a few dozen
+    actions in a round, and discounting each of them would hide the end of the game from all
+    but its last rounds.
+
+    ``lam_action`` is the GAE lambda between two decisions of the same round. At 1 every action
+    of a round is credited with everything that follows it, which is unbiased and noisy; below 1
+    an action is credited more with the change in value it caused itself, which needs a critic
+    that can be trusted. Nothing is discounted inside a round either way.
+    """
     from torchrl.objectives.value.functional import vec_generalized_advantage_estimate
 
     from jccgym.models import act
 
     vec.start(n_games, parallel, seats, seed)
-    tok, msk, acts, logps, vals, rews, dones, stream = [], [], [], [], [], [], [], []
+    tok, msk, acts, logps, vals, rews, dones, stream, bound = [], [], [], [], [], [], [], [], []
     last: dict[tuple[int, int], int] = {}
+    last_round: dict[tuple[int, int], int] = {}
     order: dict[tuple[int, int], list[int]] = {}
     place: dict[tuple[int, int], int] = {}
     games: list[dict] = []
@@ -76,6 +88,7 @@ def collect(vec, policies: list[nn.Module], n_games: int, parallel: int, seats: 
             packed = np.concatenate([b["mask"] for b in batches])
             policy = np.concatenate([b["policy"] for b in batches])
             reward = np.concatenate([b["reward"] for b in batches])
+            rounds = np.concatenate([b["round"] for b in batches])
             seat = np.concatenate([b["seat"] for b in batches])
             worker = np.concatenate([np.full(n, w) for w, n in enumerate(sizes)])
             logp = np.zeros(total, dtype=np.float32)
@@ -97,8 +110,12 @@ def collect(vec, policies: list[nn.Module], n_games: int, parallel: int, seats: 
                 key = (int(worker[i]), int(seat[i]))
                 if key in last:
                     rews[last[key]] += float(reward[i])
+                    if last_round[key] != int(rounds[i]):
+                        bound[last[key]] = True  # that decision was the seat's last of its round
                 n = len(acts)
                 last[key] = n
+                last_round[key] = int(rounds[i])
+                bound.append(False)
                 order.setdefault(key, []).append(n)
                 tok.append(tokens[i])
                 msk.append(packed[i])
@@ -122,17 +139,22 @@ def collect(vec, policies: list[nn.Module], n_games: int, parallel: int, seats: 
     val_m = torch.zeros(S, T, 1)
     rew_m = torch.zeros(S, T, 1)
     done_m = torch.ones(S, T, 1, dtype=torch.bool)
+    end_m = torch.zeros(S, T, 1, dtype=torch.bool)  # last decision of a round
     index = torch.full((S, T), -1, dtype=torch.long)
-    vals_t, rews_t = torch.tensor(vals), torch.tensor(rews)
+    vals_t, rews_t, bound_t = torch.tensor(vals), torch.tensor(rews), torch.tensor(bound)
     for s, key in enumerate(keys):
         idx = torch.tensor(order[key])
         k = len(idx)
         val_m[s, :k, 0] = vals_t[idx]
         rew_m[s, :k, 0] = rews_t[idx]
+        end_m[s, :k, 0] = bound_t[idx]
         done_m[s, : k - 1, 0] = False
         index[s, :k] = idx
     next_val = torch.cat([val_m[:, 1:], torch.zeros(S, 1, 1)], dim=1)
-    adv_m, target_m = vec_generalized_advantage_estimate(gamma, lam, val_m, next_val, rew_m, done_m, done_m, time_dim=-2)
+    ones = torch.ones(S, T, 1)
+    gamma_m = torch.where(end_m, ones * gamma, ones)
+    lam_m = torch.where(end_m, ones * lam, ones * lam_action)
+    adv_m, target_m = vec_generalized_advantage_estimate(gamma_m, lam_m, val_m, next_val, rew_m, done_m, done_m, time_dim=-2)
     adv = torch.zeros(n)
     target = torch.zeros(n)
     sel = index >= 0
@@ -162,8 +184,9 @@ def amp_dtype_of(name: str):
 
 def _actor(conn, gpu: int | None, cfg_dict: dict, n_workers: int, actor_id: int) -> None:
     """Actor process: owns game workers and one GPU; plays games on request."""
-    from jccgym.runtime import select_gpus
+    from jccgym.runtime import select_gpus, stop_on_sigterm
 
+    stop_on_sigterm()
     if gpu is not None:
         select_gpus([gpu])
     from jccgym.data import load_game_data
@@ -181,7 +204,10 @@ def _actor(conn, gpu: int | None, cfg_dict: dict, n_workers: int, actor_id: int)
     amp = amp_dtype_of(cfg_dict["runtime"]["mixed_precision"]) if device.type == "cuda" else None
     try:
         while True:
-            msg = conn.recv()
+            try:
+                msg = conn.recv()
+            except EOFError:  # the trainer is gone
+                break
             if msg[0] != "collect":
                 break
             _tag, paths, n_games, seats, seed = msg
@@ -190,7 +216,7 @@ def _actor(conn, gpu: int | None, cfg_dict: dict, n_workers: int, actor_id: int)
             for model, path in zip(models, paths):
                 model.load_state_dict(torch.load(path, map_location=device, weights_only=True))
             data = collect(vec, models[: len(paths)], n_games, int(ppo["envs_per_worker"]), seats, seed, device, amp, int(ppo["inference_batch"]),
-                           float(ppo["gamma"]), float(ppo["gae_lambda"]))  # fmt: skip
+                           float(ppo["gamma"]), float(ppo["gae_lambda"]), float(ppo.get("gae_lambda_action", 1.0)))  # fmt: skip
             conn.send(data)
     finally:
         vec.close()
@@ -231,8 +257,16 @@ def make_loss(policy: nn.Module, ppo):
                        normalize_advantage=bool(ppo.normalize_advantage), loss_critic_type="smooth_l1")  # fmt: skip
 
 
-def update(policy: nn.Module, loss_module, optimizer, data: dict, ppo, device, amp) -> dict:
-    """One PPO update over the collected decisions. Returns the mean of each logged quantity."""
+def update(policy: nn.Module, loss_module, optimizer, data: dict, ppo, device, amp, critic_only: bool = False) -> dict:
+    """One PPO update over the collected decisions. Returns the mean of each logged quantity.
+
+    ``critic_only`` trains the value and placement heads on a frozen trunk and leaves the policy
+    untouched: a policy that starts from imitation has a critic that describes its teacher's
+    games, and advantages taken from it would push the policy around at random.
+
+    ``planned`` and ``stopped_early`` in the result say how much of the data the update used:
+    it stops once the policy has drifted ``target_kl`` from the one that played the games.
+    """
     from tensordict import TensorDict
 
     n = data["n"]
@@ -242,14 +276,19 @@ def update(policy: nn.Module, loss_module, optimizer, data: dict, ppo, device, a
     logs: dict[str, list[float]] = {}
     lp_key = loss_module.tensor_keys.sample_log_prob
     policy.train()
+    target_kl = 0.0 if critic_only else float(ppo.get("target_kl", 0) or 0)
+    stop = False
+    planned = int(ppo.epochs) * max(1, -(-n // int(ppo.minibatch_size)))
     for _ in range(int(ppo.epochs)):
+        if stop:
+            break
         perm = torch.randperm(n)
         for lo in range(0, n, int(ppo.minibatch_size)):
             idx = perm[lo : lo + int(ppo.minibatch_size)]
             if len(idx) < 2:
                 continue
             ids = tokens[idx].to(device)
-            with torch.autocast(device.type, dtype=amp, enabled=amp is not None):
+            with torch.set_grad_enabled(not critic_only), torch.autocast(device.type, dtype=amp, enabled=amp is not None):
                 hidden = policy.trunk(ids, ids != 0)
             hidden = hidden.float()
             td = TensorDict({
@@ -260,7 +299,9 @@ def update(policy: nn.Module, loss_module, optimizer, data: dict, ppo, device, a
             out = loss_module(td)
             place = cols["placement"][idx].to(device)
             aux = nn.functional.cross_entropy(policy.placement_logits(hidden).float(), place)
-            loss = out["loss_objective"] + out["loss_critic"] + out["loss_entropy"] + float(ppo.placement_coef) * aux
+            loss = out["loss_critic"] + float(ppo.placement_coef) * aux
+            if not critic_only:
+                loss = loss + out["loss_objective"] + out["loss_entropy"]
             optimizer.zero_grad(set_to_none=True)
             loss.backward()
             grad = nn.utils.clip_grad_norm_(policy.parameters(), float(ppo.max_grad_norm))
@@ -270,8 +311,36 @@ def update(policy: nn.Module, loss_module, optimizer, data: dict, ppo, device, a
                     logs.setdefault(k, []).append(float(out[k].detach().mean()))
             logs.setdefault("loss_placement", []).append(float(aux.detach()))
             logs.setdefault("grad_norm", []).append(float(grad))
+            recent = logs.get("kl_approx", [])[-8:]
+            if target_kl and len(recent) == 8 and float(np.mean(recent)) > target_kl:
+                stop = True  # the policy has moved far enough from the one that played these games
+                break
     policy.eval()
-    return {k: float(np.mean(v)) for k, v in logs.items()}
+    out_logs = {k: float(np.mean(v)) for k, v in logs.items()}
+    out_logs["minibatches"] = float(len(logs.get("grad_norm", [])))
+    out_logs["planned"] = float(planned)
+    out_logs["stopped_early"] = float(stop)
+    out_logs["kl_last"] = float(np.mean(logs.get("kl_approx", [0.0])[-8:]))
+    return out_logs
+
+
+def next_lr(lr: float, stats: dict, ppo) -> float:
+    """The learning rate of the next iteration, from how the last update went.
+
+    An update that hit the KL stop before using most of its data took steps that were too
+    large: halve the rate. One that used everything and ended well inside the target can take
+    larger steps. Without this a rate that is a little too high wastes nearly every game played:
+    the stop fires after a handful of minibatches.
+    """
+    target = float(ppo.get("target_kl", 0) or 0)
+    if not bool(ppo.get("adaptive_lr", False)) or target <= 0:
+        return lr
+    used = stats["minibatches"] / max(1.0, stats["planned"])
+    if stats["stopped_early"] and used < 0.8:
+        lr *= 0.5
+    elif not stats["stopped_early"] and stats["kl_last"] < 0.5 * target:
+        lr *= 1.25
+    return float(min(float(ppo.lr_max), max(float(ppo.lr_min), lr)))
 
 
 def summarize_games(games: list[dict]) -> dict:
@@ -287,9 +356,17 @@ def summarize_games(games: list[dict]) -> dict:
 
 
 def plan_gpus(cfg) -> tuple[int | None, list[int | None]]:
-    """Physical GPU of the learner and of each actor. With one GPU they share it."""
-    gpus = list(cfg.runtime.gpus)[: int(cfg.runtime.max_gpus)]
-    if not gpus or not torch.cuda.is_available():
+    """Physical GPU of the learner and of each actor. With one GPU they share it.
+
+    Reads the environment only. Asking torch here (``torch.cuda.is_available()``) would start
+    CUDA with every allowed GPU visible, and the learner's later choice of one GPU would be
+    ignored: it would train on the first allowed GPU whatever ``runtime.gpus`` says.
+    """
+    from jccgym.runtime import visible_gpus
+
+    seen = visible_gpus()
+    gpus = [int(g) for g in cfg.runtime.gpus if int(g) in seen][: int(cfg.runtime.max_gpus)]
+    if not gpus:
         return None, [None]
     learner = gpus[int(cfg.train.ppo.learner_gpu) % len(gpus)]
     others = [g for g in gpus if g != learner] or [learner]
@@ -302,10 +379,12 @@ def train(cfg) -> dict:
 
     from jccgym.data import load_game_data
     from jccgym.models import build_policy
-    from jccgym.runtime import select_gpus
+    from jccgym.runtime import select_gpus, stop_on_sigterm, write_pid
     from jccgym.tokens import TokenConfig, Vocab
 
     ppo, sp = cfg.train.ppo, cfg.selfplay
+    stop_on_sigterm()
+    write_pid(ppo.out)
     learner_gpu, actor_gpus = plan_gpus(cfg)
     cfg_dict = OmegaConf.to_container(cfg, resolve=True)
     ctx = mp.get_context("spawn")
@@ -319,6 +398,8 @@ def train(cfg) -> dict:
         actors.append((parent, proc))
     if learner_gpu is not None:
         select_gpus([learner_gpu])
+        if torch.cuda.is_available() and torch.cuda.device_count() != 1:
+            raise RuntimeError("the learner sees more than one GPU: CUDA was started before its GPU was selected")
     device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
     amp = amp_dtype_of(cfg.runtime.mixed_precision) if device.type == "cuda" else None
     torch.manual_seed(int(cfg.seed))
@@ -337,6 +418,9 @@ def train(cfg) -> dict:
         policy.load_state_dict(ck["model"])
         optimizer.load_state_dict(ck["optimizer"])
         start = int(ck["iteration"]) + 1
+    elif ppo.get("init_from"):
+        state = torch.load(str(ppo.init_from), map_location=device, weights_only=True)
+        policy.load_state_dict(state["model"] if "model" in state else state)
     pool = sorted((out / "pool").glob("iter_*.pt"))
     rng = np.random.default_rng(int(cfg.seed))
     history = []
@@ -357,7 +441,12 @@ def train(cfg) -> dict:
                     for k in ("tokens", "mask", "action", "logp", "value", "advantage", "target", "placement")}  # fmt: skip
             data["n"] = len(data["action"])
             t1 = time.perf_counter()
-            stats = update(policy, loss_module, optimizer, data, ppo, device, amp)
+            warmup = it < int(ppo.get("critic_warmup", 0) or 0)
+            stats = update(policy, loss_module, optimizer, data, ppo, device, amp, critic_only=warmup)
+            stats["lr"] = optimizer.param_groups[0]["lr"]
+            if not warmup:
+                for group in optimizer.param_groups:
+                    group["lr"] = next_lr(stats["lr"], stats, ppo)
             games = [g for p in parts for g in p["games"]]
             row = {
                 "iteration": it, "games": len(games), "learner_decisions": data["n"], "decisions": sum(p["decisions"] for p in parts),
@@ -370,7 +459,8 @@ def train(cfg) -> dict:
                 fh.write(json.dumps(row) + "\n")
             if it % int(ppo.log_every) == 0:
                 print(f"iter {it}: games {row['games']}  learner placement {row.get('placement_learner', float('nan')):.2f}  return {row['episode_return']:+.3f}  "
-                      f"entropy {row.get('entropy', float('nan')):.2f}  kl {row.get('kl_approx', float('nan')):.4f}  {row['decisions_per_second']:.0f} decisions/s", flush=True)  # fmt: skip
+                      f"entropy {row.get('entropy', float('nan')):.2f}  kl {row.get('kl_last', float('nan')):.4f}  steps {int(row['minibatches'])}/{int(row['planned'])}"
+                      f"{' (critic only)' if warmup else ''}  lr {row['lr']:.1e}  {row['decisions_per_second']:.0f} decisions/s", flush=True)  # fmt: skip
             if (it + 1) % int(sp.snapshot_every) == 0:
                 path = out / "pool" / f"iter_{it:06d}.pt"
                 torch.save(policy.state_dict(), path)
@@ -381,13 +471,15 @@ def train(cfg) -> dict:
             if (it + 1) % int(ppo.checkpoint_every) == 0 or it + 1 == int(ppo.iterations):
                 torch.save({"model": policy.state_dict(), "optimizer": optimizer.state_dict(), "iteration": it}, out / "checkpoint.pt")
     finally:
-        for conn, proc in actors:
+        for conn, _proc in actors:
             try:
                 conn.send(("close",))
             except (BrokenPipeError, OSError):
                 pass
+        for _conn, proc in actors:
             proc.join(timeout=20)
             if proc.is_alive():
                 proc.terminate()
+        (out / "pid").unlink(missing_ok=True)
     torch.save(policy.state_dict(), out / "latest.pt")
     return {"iterations": len(history), "out": str(out), "last": history[-1] if history else None}

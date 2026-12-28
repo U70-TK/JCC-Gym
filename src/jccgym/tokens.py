@@ -38,6 +38,8 @@ CHOICES = ("augment", "item", "unit", "carousel", "option", "ask")
 class TokenConfig:
     policy_max_len: int = 512
     duel_max_len: int = 256
+    action_markers: bool = True  # announce each slot with the token of the action that targets it
+    unit_detail: bool = True  # per own unit: copies held and its traits; per shop champion: copies held and its traits
     opponents: str = "boards"  # boards | summary | none
     opponent_units: int = 10
     opponent_items: bool = False
@@ -47,7 +49,7 @@ class TokenConfig:
     hp_step: int = 5
 
     @classmethod
-    def from_config(cls, cfg=None) -> "TokenConfig":
+    def from_config(cls, cfg=None) -> TokenConfig:
         if cfg is None:
             return cls()
         return cls(**{k: v for k, v in dict(cfg).items() if k in cls.__dataclass_fields__})
@@ -153,11 +155,16 @@ class Vocab:
 
 
 # ---------------------------------------------------------------------- the policy's view
-def _units(v: Vocab, out: list[int], units, flags: bool = True) -> None:
+def _units(v: Vocab, out: list[int], units, flags: bool = True, markers: list[int] | None = None, copies: dict | None = None, gd=None) -> None:
+    markers = markers or v.hex
     for slot, u in units:
-        out.append(v.hex[slot])
+        out.append(markers[slot])
         out.append(v.champ[u.key])
         out.append(v.star[u.star])
+        if copies is not None:  # how many units of this champion and star level the player holds
+            out.append(v.n[min(16, copies[(u.key, u.star)])])
+        if gd is not None:  # its traits, so that "fits what I am building" can be read off
+            out += [v.trait[name] for name in gd.champion(u.key).traits if name in v.trait]
         for name in u.items:
             out.append(v.item.get(name, UNK))
         if flags and u.flags:
@@ -189,18 +196,39 @@ def encode_player(v: Vocab, game, pid: int) -> list[int]:
         gd = game.gd
         for name, count in sorted(counts.items(), key=lambda kv: -kv[1])[:12]:
             out += [v.trait[name], v.n[min(16, count)], v.tier[gd.trait(name).tier(count) + 1]]
+    # With ``action_markers`` every slot is announced by the token of the action that targets it
+    # (sell that unit, buy that shop slot, use that item, pick that option). The policy's output
+    # layer is tied to the token embeddings, so choosing a target becomes copying a token that
+    # is in the context instead of recalling which action number belongs to which slot.
+    am = v.cfg.action_markers
+    base = v.action_base
+    slot_mark = [base + A.SELL + i for i in range(len(v.hex))] if am else v.hex
+    # ``unit_detail`` spells out what a player reads off the screen at a glance: for each own unit
+    # how many like it are held (pairs matter), for each shop champion how many are held and
+    # which traits it has. Without it those relations have to be discovered through embeddings.
+    copies = None
+    owned: dict[str, int] = {}
+    if v.cfg.unit_detail:
+        copies = {}
+        for _slot, u in p.units():
+            copies[(u.key, u.star)] = copies.get((u.key, u.star), 0) + 1
+            owned[u.key] = owned.get(u.key, 0) + 1
     out.append(s["<board>"])
-    _units(v, out, p.board())
+    detail_gd = game.gd if v.cfg.unit_detail else None
+    _units(v, out, p.board(), markers=slot_mark, copies=copies, gd=detail_gd)
     out.append(s["<bench>"])
-    _units(v, out, p.bench())
+    _units(v, out, p.bench(), markers=slot_mark, copies=copies, gd=detail_gd)
     out.append(s["<shop>"])
     for i, key in enumerate(p.shop):
         if key is not None:
-            out += [v.shop[i], v.champ.get(key, UNK)]
+            out += [base + A.BUY + i if am else v.shop[i], v.champ.get(key, UNK)]
+            if v.cfg.unit_detail and key in v.champ:
+                out.append(v.n[min(16, owned.get(key, 0))])
+                out += [v.trait[name] for name in game.gd.champion(key).traits if name in v.trait]
     if p.items:
         out.append(s["<items>"])
         for i, name in enumerate(p.items[:ITEM_SLOTS]):
-            out += [v.itslot[i], v.item.get(name, UNK)]
+            out += [base + A.USE + i if am else v.itslot[i], v.item.get(name, UNK)]
     if p.unlocked:
         out.append(s["<unlocked>"])
         out += [v.champ[k] for k in sorted(p.unlocked)]
@@ -208,7 +236,7 @@ def encode_player(v: Vocab, game, pid: int) -> list[int]:
         ch = p.pending[0]
         out += [s["<choice>"], v.choice.get(ch.kind, UNK)]
         for i, opt in enumerate(ch.options[: A.N_CHOOSE]):
-            out.append(v.opt[i])
+            out.append(base + A.CHOOSE + i if am else v.opt[i])
             if ch.kind == "augment":
                 out.append(v.aug.get(opt, UNK))
             elif ch.kind == "item":

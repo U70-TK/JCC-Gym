@@ -50,21 +50,25 @@ class HeuristicBot:
     RESERVE = {1: 0, 2: 10, 3: 30, 4: 50, 5: 50, 6: 30, 7: 0, 8: 0, 9: 0}
     LEVEL_BY = (((2, 1), 4), ((2, 5), 5), ((3, 2), 6), ((4, 1), 7), ((4, 5), 8), ((5, 5), 9), ((6, 5), 10))
 
-    def __init__(self, seed: int = 0, target: str | None = None, greed: float = 1.0):
+    def __init__(self, seed: int = 0, target: str | list[str] | None = None, greed: float = 1.0, commit: bool = False):
         self.rng = random.Random(seed)
         self.target = target
+        self.targets = {target} if isinstance(target, str) else set(target or ())
         self.greed = greed  # scales the gold reserve: 0 spends everything, 2 hoards
+        self.commit = commit  # build the targets only, whatever the board holds now (a pivot)
 
     # -- helpers -------------------------------------------------------------------------------
     def _focus(self, g: Game, p) -> set[str]:
         """The traits this player is building: the target plus the traits it has most units of."""
+        if self.commit and self.targets:
+            return set(self.targets)
         counts: dict[str, int] = {}
         for _i, u in p.units():
             for t in g.gd.champion(u.key).traits:
                 if not g.gd.trait(t).unique:
                     counts[t] = counts.get(t, 0) + u.star
         top = sorted(counts, key=lambda t: -counts[t])[:2]
-        return set(top) | ({self.target} if self.target else set())
+        return set(top) | self.targets
 
     def _value(self, g: Game, u, focus: set[str]) -> float:
         cdef = g.gd.champion(u.key)
@@ -120,7 +124,7 @@ class HeuristicBot:
         if m[A.REROLL] and (p.free_rerolls > 0 or spare >= g.reroll_cost(p) + 2) and (g.stage >= 3 or p.free_rerolls > 0) and p.actions_left > 6:
             return A.REROLL
         # 5. items: open what can be opened, then give items to the best unit that can take them
-        for i, name in enumerate(p.items[:10]):
+        for i in range(min(10, len(p.items))):
             if m[A.USE + i]:
                 return A.USE + i
         board = sorted(p.board(), key=lambda iu: -self._value(g, iu[1], focus))
@@ -201,8 +205,15 @@ def make_bot(kind: str, seed: int = 0, target: str | None = None):
 
 def play_bot_game(gd, bots: list, seed: int = 0, rules: GameRules | None = None, sim_cfg=None, fight=None) -> Game:
     """Play one whole game with a bot in every seat."""
-    g = Game(gd, rules or GameRules(), seed=seed, sim_cfg=sim_cfg, fight=fight)
-    while not g.done:
+    return finish_game(Game(gd, rules or GameRules(), seed=seed, sim_cfg=sim_cfg, fight=fight), bots)
+
+
+def finish_game(g: Game, bots: list, until_stage: int | None = None) -> Game:
+    """Play a game on from its current state, with a bot in every seat.
+
+    To the end, or with ``until_stage`` until the first round after that stage is about to start.
+    """
+    while not g.done and (until_stage is None or g.stage <= until_stage):
         for p in g.players:
             guard = 0
             while p.alive and not p.passed and not g.done:

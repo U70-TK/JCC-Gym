@@ -23,7 +23,7 @@ select it with ``model/policy=<your option>`` whose YAML has ``name: name``.
 
 from __future__ import annotations
 
-from typing import Callable
+from collections.abc import Callable
 
 import torch
 from torch import nn

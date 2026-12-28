@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import re
 
-from jccgym.content.common import flag, own_row, stage, strongest
+from jccgym.content.common import dummy_health, flag, own_row, stage, strongest
 from jccgym.content.registry import augment, game_hook
 from jccgym.data.text import names_in
 from jccgym.game.rewards import BASIC_COMPONENTS
@@ -747,8 +747,7 @@ def dummify_fight(sim, team, aug, n):
 )
 def dummy_offering(sim, team, aug, n):
     # n = (dummies, damage reduction %)
-    growth = next((a.desc_nums()[2] for a in sim.gd.augments if a.name == DUMMY), 0.0)
-    health = sim.cfg.assumed.get("dummy_hp_per_stage", growth) * max(1, stage(sim, team))
+    health = dummy_health(sim, team)
     if health <= 0:
         return
     dummy = sim.spawn_dummy(team, _dummy_hex(sim, team), health, dr=n[1])

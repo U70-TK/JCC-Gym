@@ -13,6 +13,7 @@ defaults:
   - model/policy: modernbert_decoder_small
   - datagen/fights: default
   - train/scorer: default
+  - train/imitation: default
   - train/ppo: default
   - selfplay: default
   - analysis: default

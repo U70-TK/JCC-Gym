@@ -1,0 +1,24 @@
+# Pretraining the policy on the scripted player's decisions (jccgym.train.imitation, Transformers
+# Trainer). Self-play from random weights learns very slowly: a game is about a thousand decisions
+# with one placement at its end. A policy that starts from the scripted player's level does not
+# have to discover buying, levelling and fielding units by chance.
+data: ${run_dir}/imitation_data
+out: ${run_dir}/imitation
+games: 1500                      # scripted games to record
+keep: 0.2                        # share of the decisions of each game that is kept
+teacher: heuristic               # the scripted player to imitate
+target_share: 0.0                # share of teachers that secretly aim for one trait; the policy cannot see that aim
+shard_games: 50
+workers: ${runtime.cpu_workers}
+epochs: 3
+batch_size: 512
+eval_batch_size: 1024
+lr: 3.0e-4
+weight_decay: 0.01
+warmup_ratio: 0.03
+lr_scheduler: cosine
+eval_fraction: 0.01
+value_coef: 0.5                  # the value head learns the placement reward of the seat
+placement_coef: 0.25             # the placement head learns the final placement
+logging_steps: 100
+gpus: 1

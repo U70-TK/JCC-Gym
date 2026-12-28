@@ -4,3 +4,4 @@ num_hidden_layers: 10
 num_attention_heads: 6
 intermediate_size: 576
 value_hidden: 512
+factorised_targets: true         # score move and equip actions as a sum over their two targets

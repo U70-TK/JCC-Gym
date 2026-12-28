@@ -85,7 +85,7 @@ class SkillVar:
 # sound-wave damage" for the 4-star unit, while the 1-star description prints 125 and 187 against a
 # sound wave of 104 (96% and 144% of armor + magic resist at 65/65). The 2-star values are assumed
 # to grow by 1.5x like the sound wave does (80% -> 120%).
-OVERRIDES: dict[str, dict[str, "SkillVar"]] = {}
+OVERRIDES: dict[str, dict[str, SkillVar]] = {}
 
 
 def _stars(values) -> Stars:

@@ -8,7 +8,7 @@ methods are shorthands for the engine calls a skill usually needs. Damage dealt 
 
 from __future__ import annotations
 
-from typing import Callable
+from collections.abc import Callable
 
 from jccgym.sim import hexgrid as hg
 from jccgym.sim.unit import MAGIC, PHYS, TRUE, Unit

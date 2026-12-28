@@ -20,6 +20,11 @@ NAMED_EN = {
     "Artifact Item Anvil": "神器装备锻造器", "Masterwork Upgrade": "杰作升级", "Tacticians Crown": "金铲铲冠冕",
     "Tactician's Cape": "金锅锅冠冕", "Tacticians Shield": "金锅铲冠冕",
 }  # fmt: skip
+# Names the augment texts use for items the item list spells differently.
+ITEM_ALIASES = {
+    "暴风大剑": "暴风之剑", "神器锻造器": "神器装备锻造器", "光明秘法手套": "光明版秘法手套", "窃贼手套": "秘法手套",
+    "灭世者的死亡之帽": "班克斯的魔法帽",
+}  # fmt: skip
 ANVIL = {"component": "基础装备锻造器", "completed": "成装锻造器", "artifact": "神器装备锻造器", "support": "辅助装锻造器"}
 BASIC_COMPONENTS = ("暴风之剑", "反曲之弓", "无用大棒", "女神之泪", "锁子甲", "负极斗篷", "巨人腰带", "拳套")
 
@@ -40,7 +45,7 @@ def english_to_entries(name: str, count: int = 1) -> list[dict]:
     if name == "Emblem":
         return [{"emblem": count}]
     if name == "Thief's Gloves":
-        return [{"item": "窃贼手套", "n": count}]
+        return [{"item": "秘法手套", "n": count}]
     if "Radiant" in name:
         return [{"radiant": count}]
     if "Orb" in name:
@@ -78,8 +83,13 @@ class Rewards:
             g.give_xp(p, e["xp"])
         elif "unit" in e:
             spec = e["unit"]
-            for _ in range(int(spec.get("n", 1))):
-                g.give_random_unit(p, int(spec["cost"]), star=int(spec.get("star", 1)))
+            if "name" in spec:  # a named champion: {unit: {name: 安妮, n: 2, star: 1}}
+                g.give_unit_named(p, spec["name"], int(spec.get("star", 1)), int(spec.get("n", 1)))
+            else:
+                for _ in range(int(spec.get("n", 1))):
+                    g.give_random_unit(p, int(spec["cost"]), star=int(spec.get("star", 1)))
+        elif "free_rerolls" in e:
+            p.free_rerolls += int(e["free_rerolls"])
         elif "item" in e:
             for _ in range(int(e.get("n", 1))):
                 g.give_item(p, e["item"])

@@ -14,9 +14,8 @@ from __future__ import annotations
 
 import re
 
-from jccgym.content.common import stage, strongest
+from jccgym.content.common import dummy_health, strongest
 from jccgym.content.registry import augment, game_hook
-from jccgym.data.gamedata import DUMMY_KEY
 from jccgym.data.text import names_in
 from jccgym.game.rewards import BASIC_COMPONENTS
 from jccgym.game.state import BOARD, COPIES, SLOTS
@@ -123,18 +122,12 @@ def focus_fire(sim, team, aug, n):
 
 @augment(
     "高塔",
-    note="the dummy's health is not published: the dataset's base health (SimConfig.assumed['dummy_hp']) plus, per stage, "
-    "the 1150 that 假人化 prints for its dummy (assumed['tower_dummy_hp_per_stage']); it stands in the middle of the front "
-    "row; a zap deals 5% of each target's own maximum health",
+    note="the dummy's health is not published: per stage it has the 1150 that 假人化 prints for its dummy "
+    "(content.common.dummy_health); it stands in the middle of the front row; a zap deals 5% of each target's own maximum health",
 )
 def the_tower(sim, team, aug, n):
     # n = (dummies, seconds between zaps, enemies zapped, max-health % as true damage)
-    assumed = sim.cfg.assumed
-    per_stage = assumed.get("tower_dummy_hp_per_stage")
-    if per_stage is None:
-        ref = next((a for a in sim.gd.augments if a.name == "假人化"), None)
-        per_stage = ref.desc_nums()[2] if ref is not None else 0.0
-    hp = assumed.get("dummy_hp", sim.gd.champion(DUMMY_KEY).hp[0]) + per_stage * stage(sim, team)
+    hp = dummy_health(sim, team)
     for _ in range(int(n[0])):
         dummy = sim.spawn_dummy(team, _own_free_hex(sim, team, DUMMY_HEX), hp)
 

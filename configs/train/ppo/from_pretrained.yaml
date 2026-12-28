@@ -1,0 +1,13 @@
+# Self-play that starts from a pretrained policy (`jccgym pretrain-policy`).
+# Select with `train/ppo=from_pretrained`. These are the settings of the run that improved the
+# pretrained policy against scripted players (README, "What has been measured"); it also used
+# `env.game.reward.per_round_win=0.01` and four scripted seats.
+defaults: [default]
+init_from: ${train.imitation.out}/policy.pt
+critic_warmup: 2                 # the pretrained critic describes the scripted player's games
+lr: 1.25e-5                      # a pretrained policy moves target_kl in a few steps at a higher rate
+target_kl: 0.02
+entropy_coef: 0.0                # the pretrained policy plays better greedily than sampled: let it sharpen
+gae_lambda: 0.9
+gae_lambda_action: 0.9           # credit an action with the change in value it caused; needs the warmed-up critic
+epochs: 1

@@ -13,8 +13,8 @@ from __future__ import annotations
 
 import heapq
 import random
+from collections.abc import Callable
 from dataclasses import dataclass, field
-from typing import Callable
 
 from jccgym.data.gamedata import GameData
 from jccgym.sim import hexgrid as hg
@@ -57,7 +57,7 @@ class SimConfig:
     assumed: dict = field(default_factory=dict)
 
     @classmethod
-    def from_config(cls, cfg=None) -> "SimConfig":
+    def from_config(cls, cfg=None) -> SimConfig:
         if cfg is None:
             return cls()
         known = {f for f in cls.__dataclass_fields__}
@@ -123,6 +123,7 @@ class Combat:
         self.trait_tier: tuple[dict, dict] = ({}, {})
         self.team_death: tuple[list, list] = ([], [])  # fn(sim, dead, killer) when a unit of that team dies
         self.team_cast: tuple[list, list] = ([], [])  # fn(sim, caster) when a unit of that team casts
+        self.team_spawn: tuple[list, list] = ([], [])  # fn(sim, unit) when a unit is summoned mid-fight
         self.on_end: list = []  # fn(sim) once the fight is decided, before the result is built
         self.scratch: tuple[dict, dict] = ({}, {})  # per-team working memory of effects, one fight only
         self.overtime = False
@@ -832,6 +833,8 @@ class Combat:
         fn = self.reg.passives.get(u.key)
         if fn is not None:
             fn(self, u)
+        for hook in self.team_spawn[team]:
+            hook(self, u)
         self.after(0.25, self._act, u)
         return u
 
@@ -866,6 +869,8 @@ class Combat:
         fn = self.reg.passives.get(u.key)
         if fn is not None:
             fn(self, u)
+        for hook in self.team_spawn[u.team]:
+            hook(self, u)
         self.after(0.25 if self.now > 0 else 0.0, self._act, u)
         return u
 

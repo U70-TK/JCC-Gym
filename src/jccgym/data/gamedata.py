@@ -91,6 +91,7 @@ class ItemDef:
     recipe: tuple[str, str] | None = None
     base_item: str | None = None  # for a radiant item: the completed item it upgrades
     unique: bool = False
+    slots: int = 1  # item slots it takes on its carrier (秘法手套: all three)
 
     def desc_nums(self) -> tuple[float, ...]:
         return nums(self.desc)
@@ -183,6 +184,15 @@ class GameData:
 
     def items_of(self, category: str) -> list[ItemDef]:
         return [i for i in self.items if i.category == category]
+
+    def slots_used(self, items) -> int:
+        return sum(self.item_by_name[i].slots for i in items)
+
+    def can_hold(self, items, max_slots: int = 3) -> bool:
+        """Whether one unit may carry these items together (slots, and unique items only once)."""
+        if self.slots_used(items) > max_slots:
+            return False
+        return all(not self.item_by_name[i].unique or list(items).count(i) == 1 for i in set(items))
 
     def craft(self, a: str, b: str) -> str | None:
         """Result of combining two components, or None if the pair makes nothing."""
@@ -342,6 +352,7 @@ def build_game_data(raw: dict, star_texts: dict | None = None) -> GameData:
                 recipe=recipe_of.get(name),
                 base_item=base,
                 unique="唯一" in desc,
+                slots=3 if "3个装备格" in desc else 1,
             )
         )
     assert len({i.name for i in items}) == len(items), "item names must be unique"

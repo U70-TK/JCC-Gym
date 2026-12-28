@@ -1,5 +1,6 @@
 """Static game data: the JCC 19.2d dataset compiled into typed, indexable tables."""
 
+from jccgym.data.formula import SkillVar
 from jccgym.data.gamedata import (
     AugmentDef,
     ChampionDef,
@@ -8,7 +9,6 @@ from jccgym.data.gamedata import (
     TraitDef,
     load_game_data,
 )
-from jccgym.data.formula import SkillVar
 from jccgym.data.text import nums, parse_stats
 
 __all__ = [

@@ -1,18 +1,25 @@
 # Self-play PPO for the game-playing policy (TorchRL losses, jccgym.train.ppo).
+# These settings are for a policy trained from scratch; `train/ppo=from_pretrained` is the option for a pretrained start.
 out: ${run_dir}/policy
 iterations: 1000
 games_per_iteration: 256         # complete games collected per iteration, over all actors
 envs_per_worker: 16              # games each simulation process steps in parallel
-gamma: 0.999
-gae_lambda: 0.95
+gamma: 1.0                       # discount per round (not per action); a game is 30 to 40 rounds
+gae_lambda: 0.95                 # GAE lambda per round
+gae_lambda_action: 1.0           # GAE lambda between two actions of one round (1 = every action is credited with all that follows)
 clip_epsilon: 0.2
-entropy_coef: 0.01
+entropy_coef: 0.005
 value_coef: 0.5
 placement_coef: 0.25             # auxiliary loss: predict the final placement (1st..8th)
 normalize_advantage: true
 epochs: 2
-minibatch_size: 512
-lr: 2.0e-4
+minibatch_size: 256              # 256 states of up to 512 tokens fit a 48 GB GPU with room to spare; 512 does not
+lr: 5.0e-5                       # the starting rate; see adaptive_lr
+target_kl: 0.03                  # stop an update early once the policy has drifted this far (0 = never)
+adaptive_lr: true                # halve the rate after an update that hit target_kl early, raise it after one that stayed well inside
+lr_min: 1.0e-6
+lr_max: 3.0e-4
+critic_warmup: 0                 # first iterations that train the value heads only; use a few with init_from
 weight_decay: 0.0
 max_grad_norm: 1.0
 actor_gpus: 3                    # GPUs that run policy inference for the games (taken from runtime.gpus)
@@ -21,3 +28,4 @@ inference_batch: 2048
 checkpoint_every: 10
 log_every: 1
 resume: null
+init_from: null                  # policy weights to start from, e.g. ${train.imitation.out}/policy.pt
