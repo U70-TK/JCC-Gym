@@ -1,0 +1,58 @@
+# Reward tables of augments (group 2) whose contents the JCC text does not list.
+#
+# Source of both tables: Teamfight Tactics Set 19 (tftflow.com tables saved under
+# related/sources/tft_reference/tftflow_set19/), used under the project rule "JCC first, TFT only
+# where JCC has no number". Entries use the vocabulary of configs/game/tables.yaml.
+
+# 强化宝盒 ("立即且在接下来2个阶段开始时各获得一包英雄"): what one pack holds, by the stage it is opened in.
+# Source: related/sources/tft_reference/tftflow_set19/booster-box.json ("Booster Box Stage N Loot
+# Distribution"; a "xN" block multiplies the champion that follows it). Rows are [odds %, entries];
+# the trailing comment is the gold value of the row (3 copies per star level), as a check of the reading.
+# The reference has tables for stages 2, 3 and 4 only; other stages use the nearest one.
+强化宝盒:
+  source: related/sources/tft_reference/tftflow_set19/booster-box.json
+  packs_by_stage:
+    2:
+      - [13.5, [{unit: {cost: 3, n: 3}}, {unit: {cost: 1}}]]                                   # 10
+      - [13.5, [{unit: {cost: 2, n: 2}}, {unit: {cost: 3}}, {unit: {cost: 1, star: 2}}]]       # 10
+      - [13.5, [{unit: {cost: 1, n: 2}}, {unit: {cost: 2}}, {unit: {cost: 3, n: 2}}]]          # 10
+      - [13.5, [{unit: {cost: 1}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 1, star: 2}}]]       # 10
+      - [13.5, [{unit: {cost: 1, n: 2}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 2, n: 2}}]]    # 12 (as printed)
+      - [13.5, [{unit: {cost: 1, n: 2}}, {unit: {cost: 1, n: 2, star: 2}}, {unit: {cost: 2}}]] # 10
+      - [8,    [{unit: {cost: 3}}, {unit: {cost: 1}}, {unit: {cost: 2, star: 2}}]]             # 10
+      - [8,    [{unit: {cost: 3}}, {unit: {cost: 1}}, {unit: {cost: 2, star: 2}}]]             # 10 (listed twice)
+      - [1.5,  [{unit: {cost: 1}}, {unit: {cost: 3, star: 2}}]]                                # 10
+      - [1.5,  [{unit: {cost: 1}}, {unit: {cost: 3}}, {unit: {cost: 4}}, {unit: {cost: 2}}]]   # 10
+    3:
+      - [11, [{unit: {cost: 2}}, {unit: {cost: 4, n: 2}}, {unit: {cost: 2, star: 2}}]]                     # 16
+      - [11, [{unit: {cost: 3, n: 2}}, {unit: {cost: 4}}, {unit: {cost: 2, star: 2}}]]                     # 16
+      - [11, [{unit: {cost: 4}}, {unit: {cost: 1, n: 4, star: 2}}]]                                        # 16
+      - [11, [{unit: {cost: 1, n: 2}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 4, n: 2}}]]                  # 16
+      - [11, [{unit: {cost: 2}}, {unit: {cost: 4, n: 2}}, {unit: {cost: 1, n: 2, star: 2}}]]               # 16
+      - [11, [{unit: {cost: 3, n: 2}}, {unit: {cost: 4}}, {unit: {cost: 2, star: 2}}]]                     # 16 (listed twice)
+      - [10, [{unit: {cost: 3}}, {unit: {cost: 4}}, {unit: {cost: 1, star: 3}}]]                           # 16
+      - [8,  [{unit: {cost: 1}}, {unit: {cost: 2}}, {unit: {cost: 4}}, {unit: {cost: 3, star: 2}}]]        # 16
+      - [8,  [{unit: {cost: 3}}, {unit: {cost: 4}}, {unit: {cost: 3, star: 2}}]]                           # 16
+      - [5,  [{unit: {cost: 2, n: 2}}, {unit: {cost: 4, n: 3}}]]                                           # 16
+      - [3,  [{unit: {cost: 3, n: 3}}, {unit: {cost: 4}}, {unit: {cost: 5}}]]                              # 18 (as printed)
+    4:
+      - [12, [{unit: {cost: 5}}, {unit: {cost: 2, star: 3}}]]                                                       # 23 (as printed)
+      - [12, [{unit: {cost: 1, n: 2}}, {unit: {cost: 2, n: 2}}, {unit: {cost: 5}}, {unit: {cost: 3, star: 2}}]]     # 20
+      - [12, [{unit: {cost: 5}}, {unit: {cost: 1, n: 2, star: 2}}, {unit: {cost: 3, star: 2}}]]                     # 20
+      - [12, [{unit: {cost: 4}}, {unit: {cost: 5, n: 2}}, {unit: {cost: 2, star: 2}}]]                              # 20
+      - [12, [{unit: {cost: 4, n: 2}}, {unit: {cost: 5, n: 2}}, {unit: {cost: 1, n: 2}}]]                           # 20
+      - [12, [{unit: {cost: 4, n: 2}}, {unit: {cost: 5}}, {unit: {cost: 1}}, {unit: {cost: 2, star: 2}}]]           # 20
+      - [12, [{unit: {cost: 1}}, {unit: {cost: 5, n: 2}}, {unit: {cost: 1, star: 3}}]]                              # 20
+      - [4,  [{unit: {cost: 5}}, {unit: {cost: 3}}, {unit: {cost: 4, star: 2}}]]                                    # 20
+      - [4,  [{unit: {cost: 3, n: 2}}, {unit: {cost: 5}}, {unit: {cost: 1, star: 3}}]]                              # 20
+      - [4,  [{unit: {cost: 5, n: 4}}]]                                                                             # 20
+      - [3,  [{unit: {cost: 3}}, {unit: {cost: 5}}, {unit: {cost: 4, star: 2}}]]                                    # 20
+      - [1,  [{unit: {cost: 1}}, {unit: {cost: 4}}, {unit: {cost: 5, star: 2}}]]                                    # 20
+
+# 征战之路 ("造成80玩家伤害后，获得一个装有高费弈子和装备的宝箱"): the chest.
+# Source: related/sources/tft_reference/tftflow_set19/warpath.json ("Warpath Final Loot": x3 Random
+# 5-cost, x2 Completed Item Anvil, Random 4-cost 2-star). The 80 damage and the 2-star 2-cost
+# champion given at once are in the JCC text.
+征战之路:
+  source: related/sources/tft_reference/tftflow_set19/warpath.json
+  chest: [{unit: {cost: 5, n: 3}}, {anvil: completed, n: 2}, {unit: {cost: 4, star: 2}}]

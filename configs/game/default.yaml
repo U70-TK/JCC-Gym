@@ -1,0 +1,23 @@
+# The game loop (jccgym.game.GameRules). Rules that JCC publishes are in the dataset
+# (related/jcc_19_2_partial.json); this file only holds switches and the values marked "assumed".
+data: related/jcc_19_2_partial.json
+tables: configs/game/tables.yaml        # labelled TFT fallbacks; files in configs/game/tables/ are merged in
+rules:
+  players: 8
+  start_hp: 100
+  start_gold: 0
+  actions_per_round: 30                 # a player who has used them all passes automatically
+  max_stage: 8                          # survivors are ranked by health after this stage
+  carousel: true
+  augments: true
+  unlocks: true
+  trait_rewards: true
+  auto_fill: true                       # free board slots are filled from the bench when a fight starts
+  star_cap: 3
+  log_boards: true                      # keep every round's boards and results (needed by the analysis)
+  only_implemented_augments: true
+  augment_choices: 3
+  armory_choices: 4
+  first_carousel_size: 9                # assumed: 1-1 offers nine 1-cost champions with one component each
+  instrument_shop_chance: 0.1           # assumed: chance that a shop slot offers 作曲家's next instrument
+  ghost_base_damage: false              # a mirrored opponent deals no stage damage (official beginner guide)

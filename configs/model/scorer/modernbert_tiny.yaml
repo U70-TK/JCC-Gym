@@ -1,0 +1,14 @@
+# Smallest ModernBERT encoder; for smoke tests.
+name: modernbert              # registry key (jccgym.models.registry)
+hidden_size: 128
+num_hidden_layers: 2
+num_attention_heads: 4
+intermediate_size: 192
+global_attn_every_n_layers: 3
+local_attention: 128
+classifier_pooling: cls
+attention_dropout: 0.0
+embedding_dropout: 0.0
+mlp_dropout: 0.0
+classifier_dropout: 0.0
+targets: [win, own_left, enemy_left, duration]    # outputs of the head, in this order

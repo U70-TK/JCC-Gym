@@ -1,0 +1,9 @@
+# Fights for the board scorer (jccgym.train.fights). Boards come from random-play games (what a
+# real game can produce) and from random boards sized by level (coverage of rare units and items).
+out: ${run_dir}/fights
+pairs: 200000                    # labelled board pairs to produce
+from_games: 0.6                  # share taken from boards logged in bot games; the rest are random boards
+bot: heuristic                   # which scripted player fills those games: random | heuristic
+fights_per_pair: 2               # seeds per pair; the label is their average
+shard_size: 20000
+workers: ${runtime.cpu_workers}

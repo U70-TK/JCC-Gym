@@ -1,0 +1,88 @@
+[project]
+name = "jccgym"
+version = "0.1.0"
+description = "Reinforcement-learning gym for JinChanChan (金铲铲之战), season 棱彩音乐盛典, patch 19.2d"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "accelerate>=1.16.0",
+    "datasets>=5.2.0",
+    "gymnasium>=1.0",
+    "numpy>=2.0",
+    "omegaconf>=2.3",
+    "pettingzoo>=1.24",
+    "pyyaml>=6.0",
+    "safetensors>=0.4",
+    "setproctitle>=1.3",
+    "tensordict>=0.15.7",
+    "tokenizers>=0.23.3",
+    "torch>=2.5",
+    # Listed so that the CUDA 12.6 index below applies to them too (vLLM pulls them in).
+    "torchaudio",
+    "torchvision",
+    "torchrl>=0.15.0",
+    "tqdm>=4.66",
+    "transformers>=4.56",
+]
+
+[project.scripts]
+jccgym = "jccgym.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+# Serving engine. Kept in its own group because it pins torch tightly.
+serve = [
+    "vllm>=0.11",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.9,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+default-groups = ["dev", "serve"]
+# The lock only has to cover the GPU server.
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+# The server's NVIDIA driver is 550.x, which runs CUDA 12 but not CUDA 13.
+# PyPI's torch wheels are built for CUDA 13, so torch comes from the CUDA 12.6 index.
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+torchvision = { index = "pytorch-cu126" }
+torchaudio = { index = "pytorch-cu126" }
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers --strict-config -q"
+testpaths = ["tests"]
+xfail_strict = true
+markers = [
+    "slow: long-running test (deselect with -m 'not slow')",
+    "gpu: needs a CUDA device",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle error
+    "F",  # pyflakes
+    "I",  # isort
+    "UP", # pyupgrade
+    "B",  # flake8-bugbear
+]
+isort.known-first-party = ["jccgym"]
+
+[tool.ruff.lint.per-file-ignores]
+# Content modules are long tables of short effect definitions.
+"src/jccgym/content/**" = ["E501"]

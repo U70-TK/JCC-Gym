@@ -1,0 +1,114 @@
+# Tables of the augments in src/jccgym/content/augments/group_3.py.
+#
+# Every table here is taken from Teamfight Tactics Set 19 (tftflow.com pages saved under
+# related/sources/tft_reference/tftflow_set19/), under the project rule "JCC first, TFT only where
+# JCC has no number". The JCC augment texts give the amounts they print (gold, counts, the 21 star
+# levels); these tables only supply what those texts leave open. Entries use the reward vocabulary
+# of configs/game/tables.yaml.
+
+# 意料之中的意外: "投掷3个骰子。根据总点数获得各种奖励" lists no reward.
+# Source: expected-unexpectedness.json. The row is picked by the dice total, three equal dice
+# (111 ... 666) being a row of their own; the column by the stage the dice are rolled in.
+意料之中的意外:
+  totals: [[4, 8], [9, 11], [12, 15], [16, 17]]   # rows 0-3; row 4 = three equal dice
+  by_stage:
+    2:
+      - [{gold: 9}]
+      - [{unit: {cost: 4, n: 2}}]
+      - [{anvil: component, n: 2}, {item: 装备重铸器, n: 3}]
+      - [{anvil: artifact}]
+      - [{item: 金铲铲冠冕}]
+    3:
+      - [{gold: 15}]
+      - [{item: 次级英雄复制器, n: 2}, {gold: 5}]
+      - [{anvil: completed}, {gold: 3}]
+      - [{component: 3}]
+      - [{emblem: 2}]
+    4:
+      - [{gold: 18}]
+      - [{unit: {cost: 5, n: 2}}, {gold: 3}]
+      - [{item: 幸运装备宝箱}, {gold: 5}]
+      - [{component: 2}, {completed: 1}]
+      - [{unit: {cost: 5, n: 3}}, {item: 英雄复制器}]
+
+# 拼盘天梯: "获得1个奖励。此后提高获得奖励所需的特质/职业数，以及奖励的规模" lists neither.
+# Source: trait-ladder.json. Each row: [active non-unique traits needed, reward]. The source's
+# "x2 Unique Components" (two different components) is written as two random components.
+拼盘天梯:
+  - [2,  [{gold: 1}, {item: 装备重铸器}]]
+  - [3,  [{gold: 3}]]
+  - [4,  [{gold: 5}]]
+  - [5,  [{component: 1}]]
+  - [6,  [{any: [[50, [{gold: 7}]], [50, [{unit: {cost: 3, n: 2}}]]]}]]
+  - [7,  [{anvil: component}, {gold: 2}]]
+  - [8,  [{any: [[57.14, [{component: 2}]], [42.86, [{anvil: completed}]]]}]]
+  - [9,  [{unit: {cost: 5, n: 2}}, {gold: 10}, {item: 幸运装备宝箱}]]
+  - [13, [{gold: 15}, {item: 装备拆卸器}, {item: 光明版秘法手套}, {item: 英雄复制器}]]
+  - [14, [{item: 杰作升级}, {gold: 10}]]
+
+# 扩展包 / 扩展包+ / 扩展包++: "获得价值12/18/26金币的随机弈子" does not say which champions.
+# Sources: booster-pack.json, booster-pack-plus.json, booster-pack-plus-plus.json. Each row:
+# [odds %, champions]; a row is worth the gold the JCC text prints and holds the guaranteed cost.
+扩展包:
+  - [13.5, [{unit: {cost: 3, n: 3}}, {unit: {cost: 1}}, {unit: {cost: 2}}]]
+  - [13.5, [{unit: {cost: 1, n: 2}}, {unit: {cost: 2, n: 2}}, {unit: {cost: 3}}, {unit: {cost: 1, star: 2}}]]
+  - [13.5, [{unit: {cost: 1, n: 2}}, {unit: {cost: 2, n: 2}}, {unit: {cost: 3, n: 2}}]]
+  - [13.5, [{unit: {cost: 1, n: 3}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 1, star: 2}}]]
+  - [13.5, [{unit: {cost: 1, n: 2}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 2, n: 2}}]]
+  - [13.5, [{unit: {cost: 3}}, {unit: {cost: 1}}, {unit: {cost: 1, star: 2, n: 2}}, {unit: {cost: 2}}]]
+  - [8,    [{unit: {cost: 3}}, {unit: {cost: 1}}, {unit: {cost: 2, star: 2}}, {unit: {cost: 2}}]]
+  - [8,    [{unit: {cost: 3}}, {unit: {cost: 1}}, {unit: {cost: 2, star: 2}}, {unit: {cost: 2}}]]
+  - [1.5,  [{unit: {cost: 1}}, {unit: {cost: 3, star: 2}}, {unit: {cost: 2}}]]
+  - [1.5,  [{unit: {cost: 1, n: 3}}, {unit: {cost: 3}}, {unit: {cost: 4}}, {unit: {cost: 2}}]]
+
+"扩展包+":
+  - [11, [{unit: {cost: 2, n: 2}}, {unit: {cost: 4, n: 2}}, {unit: {cost: 2, star: 2}}]]
+  - [11, [{unit: {cost: 2}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 4}}, {unit: {cost: 2, star: 2}}]]
+  - [11, [{unit: {cost: 2}}, {unit: {cost: 4}}, {unit: {cost: 1, star: 2, n: 4}}]]
+  - [11, [{unit: {cost: 1}}, {unit: {cost: 3, n: 3}}, {unit: {cost: 4, n: 2}}]]
+  - [11, [{unit: {cost: 2, n: 2}}, {unit: {cost: 4, n: 2}}, {unit: {cost: 1, star: 2, n: 2}}]]
+  - [11, [{unit: {cost: 2}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 4}}, {unit: {cost: 2, star: 2}}]]
+  - [10, [{unit: {cost: 2}}, {unit: {cost: 3}}, {unit: {cost: 4}}, {unit: {cost: 1, star: 3}}]]
+  - [8,  [{unit: {cost: 1}}, {unit: {cost: 2, n: 2}}, {unit: {cost: 4}}, {unit: {cost: 3, star: 2}}]]
+  - [8,  [{unit: {cost: 2}}, {unit: {cost: 3}}, {unit: {cost: 4}}, {unit: {cost: 3, star: 2}}]]
+  - [5,  [{unit: {cost: 2, n: 3}}, {unit: {cost: 4, n: 3}}]]
+  - [3,  [{unit: {cost: 3, n: 3}}, {unit: {cost: 4}}, {unit: {cost: 5}}]]
+
+# The ninth row of the source also lists a "Random 2-cost", which would make it worth 28 gold;
+# it is left out so that the row is worth the 26 gold of the JCC text.
+"扩展包++":
+  - [12, [{unit: {cost: 3}}, {unit: {cost: 5}}, {unit: {cost: 2, star: 3}}]]
+  - [12, [{unit: {cost: 1}}, {unit: {cost: 2}}, {unit: {cost: 5}}, {unit: {cost: 3, star: 2, n: 2}}]]
+  - [12, [{unit: {cost: 5}}, {unit: {cost: 1, star: 2, n: 2}}, {unit: {cost: 2, star: 2}}, {unit: {cost: 3, star: 2}}]]
+  - [12, [{unit: {cost: 4}}, {unit: {cost: 5, n: 2}}, {unit: {cost: 2, star: 2, n: 2}}]]
+  - [12, [{unit: {cost: 4, n: 4}}, {unit: {cost: 5, n: 2}}]]
+  - [12, [{unit: {cost: 4, n: 3}}, {unit: {cost: 5}}, {unit: {cost: 1, star: 2}}, {unit: {cost: 2, star: 2}}]]
+  - [12, [{unit: {cost: 1}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 5, n: 2}}, {unit: {cost: 1, star: 3}}]]
+  - [4,  [{unit: {cost: 5}}, {unit: {cost: 3, star: 2}}, {unit: {cost: 4, star: 2}}]]
+  - [4,  [{unit: {cost: 3}}, {unit: {cost: 5}}, {unit: {cost: 1, star: 3, n: 2}}]]
+  - [4,  [{unit: {cost: 3, n: 2}}, {unit: {cost: 5, n: 4}}]]
+  - [3,  [{unit: {cost: 3}}, {unit: {cost: 5}}, {unit: {cost: 2, star: 2}}, {unit: {cost: 4, star: 2}}]]
+  - [1,  [{unit: {cost: 1}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 4}}, {unit: {cost: 5, star: 2}}]]
+
+# 棱彩巡演: the JCC texts say "3个【乐队】弈子" and "N件基础装备" without naming them.
+# Sources: k-da-prismatic-tour(-plus).json, pentakill-prismatic-tour(-plus).json,
+# heartsteel-prismatic-tour(-plus).json ("Get the Quest"), names translated to the JCC units.
+# ascend_seconds is the K/DA quest's unlock: "(21) K/DA members ascend to 4-star every 2.5 seconds
+# in combat, lowest cost first". The same pages give no usable effect for the unlocks of the other
+# two bands ("MOSH PIT!!!!!!!", "HEARTSTEEL IS BACK!"), so those quests have no table here.
+"棱彩巡演：K/DA":
+  units: [莉莉娅, 妮蔻, 古拉加斯]        # Lillia, Neeko, Gragas
+  ascend_seconds: 2.5
+"棱彩巡演：K/DA+":
+  units: [莉莉娅, 妮蔻, 古拉加斯]
+  ascend_seconds: 2.5
+"棱彩巡演：五杀乐队":
+  units: [奥拉夫, 纳尔, 卡尔萨斯]        # Olaf, Gnar, Karthus
+"棱彩巡演：五杀乐队+":
+  units: [奥拉夫, 纳尔, 佛耶戈]          # Olaf, Gnar, Viego
+  components: [暴风之剑, 锁子甲]         # B.F. Sword, Chain Vest
+"棱彩巡演：心之钢":
+  units: [凯隐, 瑟提, 伊泽瑞尔]          # Kayn, Sett, Ezreal
+"棱彩巡演：心之钢+":
+  units: [伊泽瑞尔, 瑟提, 奎桑提]        # Ezreal, Sett, K'Sante
+  components: [无用大棒, 反曲之弓, 锁子甲]   # Needlessly Large Rod, Recurve Bow, Chain Vest

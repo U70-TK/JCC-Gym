@@ -1,0 +1,23 @@
+# Tables of the augments in src/jccgym/content/augments/group_5.py.
+
+# 盔甲架: "总能刷新出坦克装备的【秘法手套】". JCC publishes no list of tank items.
+# Source: related/sources/tft_reference/tftflow_set19/barons-lair.json ("Barons Lair Tank Items"),
+# each name translated to the JCC item with the same recipe. Only the list is used: the odds of
+# that table belong to another augment, so the glove draws uniformly and without repeats, like
+# the ordinary 秘法手套 does.
+盔甲架_坦克装备:
+  - 狂徒铠甲        # Warmog's Armor
+  - 石像鬼石板甲    # Gargoyle Stoneplate
+  - 振奋盔甲        # Spirit Visage
+  - 巨龙之爪        # Dragon's Claw
+  - 棘刺背心        # Bramble Vest
+  - 日炎斗篷        # Sunfire Cape
+  - 圣盾使的誓约    # Protector's Vow
+  - 薄暮法袍        # Evenshroud
+  - 坚定之心        # Steadfast Heart
+  - 离子火花        # Ionic Spark
+
+# 蘑菇大礼包 / 蘑菇大礼包 II: "蘑菇有小概率变成巨型蘑菇". Neither JCC nor the TFT reference gives
+# the chance, so no giant mushroom is rolled until a number is entered here (0.05 = 5 %).
+蘑菇大礼包:
+  giant_chance: 0.0

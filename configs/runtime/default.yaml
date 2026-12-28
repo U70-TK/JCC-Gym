@@ -1,0 +1,8 @@
+# Machine rules. This server is shared: only GPUs 4-7 may be used, and never all eight.
+gpus: [4, 5, 6, 7]        # physical indices this project may touch (jccgym._hook enforces the same set)
+max_gpus: 4               # upper bound on how many of them one run takes
+process_title: python     # what the process looks like in nvidia-smi / ps
+cpu_workers: 24           # worker processes for simulation (the server has 32 cores; leave some free)
+torch_threads: 4          # intra-op threads of each torch process
+mixed_precision: bf16     # no | fp16 | bf16
+compile: false            # torch.compile the models

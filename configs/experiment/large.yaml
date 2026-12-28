@@ -1,0 +1,7 @@
+# ModernBERT-base sized models.
+defaults:
+  - model/scorer: modernbert_base
+  - model/policy: modernbert_decoder_base
+train:
+  scorer: {batch_size: 256, lr: 1.0e-4}
+  ppo: {minibatch_size: 256, lr: 1.0e-4, inference_batch: 1024}

@@ -1,0 +1,31 @@
+# The combat model (jccgym.sim.SimConfig). Times are game seconds: a fight is simulated event by
+# event, so movement, attack speed, cast time and the 30 s + 15 s limit keep their real proportions
+# no matter how fast the simulation runs.
+move_time: 0.3268                # seconds per hex = 1 / 3.06 (550 units/s over 180-unit hexes; inferred)
+cast_time: 0.5
+mana_lock: 1.0
+attack_speed_cap: 5.0
+combat_seconds: 30.0
+overtime_seconds: 15.0
+overtime_amp_per_second: 10.0    # assumed: the text only says the bonus stacks
+overtime_as_per_second: 10.0     # assumed
+crit_multiplier: 1.4             # TFT game data (JCC shows 25% chance, no multiplier)
+excess_crit_to_crit_damage: 0.5  # TFT rule
+ability_crit_extra: 10.0
+max_durability: 90.0
+mana_on_attack: {assassin: 10.0, marksman: 10.0, fighter: 10.0, caster: 7.0, tank: 5.0, specialist: 0.0}
+caster_mana_regen: 2.0
+tank_mana_pre_pct: 1.0
+tank_mana_post_pct: 3.0
+tank_mana_cap: 42.5
+assassin_offtarget_dr: 15.0
+fighter_as_by_stage: [5.0, 5.0, 10.0, 15.0, 20.0, 25.0, 30.0]   # assumed split of the printed "5-30%"
+melee_head_start: 0.05
+idle_retry: 0.1
+max_events: 400000
+# Values no source gives. Content code reads them by name; change them here, not in code.
+assumed:
+  range_stage_low: 2             # "x~y(基于当前阶段)": x up to this stage ...
+  range_stage_high: 5            # ... y from this stage on, linear in between
+  idol_scale_per_star: 0.35
+  bard_meep_xp: 1

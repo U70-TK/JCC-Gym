@@ -1,0 +1,23 @@
+# Root of the configuration tree. Each entry of `defaults` picks one option (a YAML file) of a
+# group (a folder); its content is mounted at the matching key path, e.g. model/scorer -> model.scorer.
+# Override on the command line:  jccgym <command> model/policy=modernbert_decoder_base train.ppo.lr=1e-4
+# or with a bundle:               jccgym <command> experiment=smoke
+defaults:
+  - runtime: default
+  - game: default
+  - sim: default
+  - tokens: default
+  - env/game: default
+  - env/duel: default
+  - model/scorer: modernbert_small
+  - model/policy: modernbert_decoder_small
+  - datagen/fights: default
+  - train/scorer: default
+  - train/ppo: default
+  - selfplay: default
+  - analysis: default
+  - serve: vllm
+  - advisor: default
+
+seed: 0
+run_dir: runs/${experiment_name}     # everything a run writes goes below this folder

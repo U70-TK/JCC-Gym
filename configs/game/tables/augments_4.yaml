@@ -1,0 +1,76 @@
+# Tables for the augments of src/jccgym/content/augments/group_4.py.
+#
+# JCC publishes the texts of these augments but not the lists below. Unless a table says
+# otherwise they come from the TFT Set 19 reference (related/sources/tft_reference/tftflow_set19/),
+# under the project rule "JCC first, TFT only where JCC has no number".
+
+# 棱彩巡演：真实伤害 / 棱彩巡演：真实伤害+
+# source: tftflow_set19/true-damage-prismatic-tour.json (champions, components, sequences) and
+# tftflow_set19/true-damage.json (the "5 Prismatic" column of the bling table and its line
+# "5) 67% true damage. 10 Bling on kill + 30 if you win combat.").
+# The same pages also print "True Damage members deal 99% bonus true damage and earn double the
+# bling" (A side) and "... and drop gold on kill" (B side, no amount); the tier line is used.
+棱彩巡演：真实伤害:
+  units: [凯南, 奇亚娜, 艾克]              # Kennen, Qiyana, Ekko
+  components: [暴风之剑, 锁子甲, 拳套]      # B.F. Sword, Chain Vest, Sparring Gloves
+  gold: 2                                  # only for the entry that has no JCC text; the + version reads its own text
+  sequences: [LWLWWLW, LWWLWWL, WLLWLWW, WLWLWLW]   # 25% each; W = win, L = loss of a player combat
+  prismatic:
+    true_damage_pct: 67
+    bling_per_kill: 10
+    bling_per_win: 30
+
+# 棱彩巡演：离子火花 (offered at 2-1) and 棱彩巡演：离子火花+ (3-2, 4-2)
+# source: tftflow_set19/ionic-spark-prismatic-tour.json and ionic-spark-prismatic-tour-plus.json.
+# How many of each list are handed out is in the JCC texts.
+棱彩巡演：离子火花:
+  units: [芸阿娜, 伊莉丝, 安妮]            # Yunara, Elise, Annie
+  items: [幸运装备宝箱]                    # Lucky Item Chest (named in the JCC text too)
+棱彩巡演：离子火花+:
+  units: [安妮, 拉克丝, 贝蕾亚]            # Annie, Lux, Briar
+  items: [无用大棒, 负极斗篷]              # Needlessly Large Rod, Negatron Cloak
+
+# 男爵幻域: "获得一件随机坦克装备"
+# source: tftflow_set19/barons-lair.json ("Barons Lair Tank Items", odds in percent)
+男爵幻域_坦克装备:
+  - any:
+      - [12.5, [{item: 狂徒铠甲}]]         # Warmog's Armor
+      - [12.5, [{item: 石像鬼石板甲}]]     # Gargoyle Stoneplate
+      - [12.5, [{item: 振奋盔甲}]]         # Spirit Visage
+      - [12.5, [{item: 巨龙之爪}]]         # Dragon's Claw
+      - [12.5, [{item: 棘刺背心}]]         # Bramble Vest
+      - [12.5, [{item: 日炎斗篷}]]         # Sunfire Cape
+      - [12.5, [{item: 圣盾使的誓约}]]     # Protector's Vow
+      - [4.17, [{item: 薄暮法袍}]]         # Evenshroud
+      - [4.17, [{item: 坚定之心}]]         # Steadfast Heart
+      - [4.17, [{item: 离子火花}]]         # Ionic Spark
+
+# 爆梗重拳 and 狂斧渐强音 turn the player's strongest 瑟提 / 奥拉夫 into another version of the
+# champion. The augment texts give no numbers; the versions are in the official JCC champion file.
+# source: related/sources/official_19.19.4/chess.json, the rows whose skillName is the augment's
+# name (ids 11566/21566/31566/41566 and 11567/21567/31567/41567, one per star level). Lists are
+# per star level; skill_desc is the 1-star text, the *_ad / *_ap rows are its skillValueDesc
+# ("X(【物理加成】)" scales with the attack-damage multiplier, "X(【法术加成】)" with 法术加成 / 100).
+爆梗重拳_英雄:
+  hp: [700, 1260, 2268, 3276]
+  ad: [50, 75, 113, 150]
+  attack_speed: 0.6
+  armor: 40
+  mr: 40
+  range: 1
+  mana: [0, 35]                            # start, maximum
+  skill_desc: "对目标打出重拳以造成355(【物理加成】【法术加成】)物理伤害。终结生命值低于14%的敌人，并将其沿直线击退，且对其途经的敌人们造成100(【物理加成】)物理伤害。该效果可连锁触发。 【心之钢】升级：在以坦克为目标时，获得45%物理加成。"
+  punch_ad: [305, 460, 735, 1250]          # 重拳伤害
+  punch_ap: [50, 75, 115, 195]
+  knock_ad: [100, 150, 240, 410]           # 击退沿途伤害
+狂斧渐强音_英雄:
+  hp: [500, 900, 1620, 2340]
+  ad: [45, 68, 101, 135]
+  attack_speed: 0.75
+  armor: 25
+  mr: 25
+  range: 4
+  mana: [0, 50]
+  skill_desc: "在接下来的3次攻击中，投掷烈焰战斧，造成180(【物理加成】【法术加成】)物理伤害。每次施放这个技能时，在战斗的剩余时间内投掷的烈焰战斧数量增加1。"
+  axe_ad: [165, 250, 400, 680]             # 伤害
+  axe_ap: [15, 20, 30, 50]

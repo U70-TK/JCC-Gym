@@ -1,0 +1,100 @@
+# Reward tables of augments whose JCC text does not list the rewards (group 6).
+#
+# Source of every table: Teamfight Tactics Set 19, tftflow.com tables saved under
+# related/sources/tft_reference/tftflow_set19/ (the file is named at each table). JCC's own augment
+# text gives the triggers and the numbers it prints; these tables only supply the contents.
+# In the saved pages a count ("x3") stands before the reward it belongs to; the two 重聚演出 tables
+# confirm it (every row adds up to the printed 10 / 16 gold in sell value only when read that way).
+#
+# Entries are the reward entries of configs/game/tables.yaml, plus a few that vocabulary cannot
+# express; jccgym.content.augments.group_6 resolves those itself:
+#   {champion: name, n: k, star: s}      a named champion
+#   {unit: {cost: c, n: k}, distinct: true}   k different random champions of that cost
+#   {unit: {cost: c}, not: [names]}      a random champion of that cost other than the named ones
+#   {free_rerolls: n}                    free shop refreshes
+#   {same_component: n}                  n copies of one random component
+#   {hugeify: 1}                         "Hugeify! Your team grows larger and gains Health." (see 魔法投掷)
+
+轻量魔法投掷:   # slightly-magic-roll.json: one row per face of the die, each 16.67%
+  faces:
+    - [{free_rerolls: 6}]
+    - [{gold: 10}]
+    - [{gold: 3}, {unit: {cost: 2, star: 2}}]
+    - [{completed: 1}, {item: 装备重铸器}]
+    - [{hugeify: 1}]
+    - [{emblem: 1}]
+
+魔法投掷:   # magic-roll.json: three dice; exact rolls are checked first, then the total
+  faces: 6
+  # No source prints how much Health "Hugeify" gives (JCC text, the saved table, the live tftflow and
+  # seemeta pages were all checked), so the amount is unknown. null = the roll pays nothing; put the
+  # number here when one is found. 轻量魔法投掷 reads the same value.
+  hugeify_hp: null
+  exact:
+    - rolls: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]          # 1.39%
+      grant: [{item: 次级英雄复制器, n: 3}, {any: [[1, [{gold: 4}]], [1, [{gold: 5}]], [1, [{gold: 6}]]]}]   # "x4-6 Gold Coin"
+    - rolls: [[4, 4, 4], [5, 5, 5], [6, 6, 6]]          # 1.39%
+      grant: [{item: 金锅锅冠冕}]                        # Tactician's Cape
+    - rolls: [[6, 2, 6]]                                # 0.46%: "The Golden Egg / Magic Roll Secret Reward"
+      grant: [{gold: 5}, {unit: {cost: 5, n: 2}, distinct: true}, {item: 金铲铲冠冕}]   # no hatch time is given: paid at once
+  totals:
+    - {from: 4, to: 8, grant: [{hugeify: 1}]}           # 25%
+    - {from: 9, to: 11, grant: [{unit: {cost: 1, star: 2}}, {unit: {cost: 3, star: 2}}, {unit: {cost: 2, star: 2, n: 2}}]}   # 36.11%
+    # 31.48%. The saved page prints the label "Same Component" once; the live page shows four icons
+    # and seemeta.com/en/tft/set-19/items/MagicRoll words it "Four copies of a component".
+    - {from: 12, to: 15, grant: [{same_component: 4}, {item: 装备重铸器}]}
+    - {from: 16, to: 17, grant: [{item: 金锅锅}, {component: 2}]}   # 4.17%: Frying Pan, x2 Random Components
+
+金蛋:   # the-golden-egg.json: what the egg holds when it hatches, [weight %, entries]
+  - [15, [{gold: 88}, {item: 金铲铲冠冕}]]
+  - [15, [{item: 金铲铲冠冕, n: 2}, {item: 秘法手套}, {gold: 30}]]                       # Thief's Gloves = 秘法手套
+  - [15, [{item: 金铲铲冠冕}, {item: 光明版秘法手套}, {item: 秘法手套}, {gold: 25}]]
+  - [15, [{radiant: 2}, {item: 金铲铲冠冕}, {gold: 10}]]
+  - [10, [{item: 三相之力}, {item: 中娅悖论}, {item: 顽强不屈}, {item: 英雄复制器}, {item: 装备拆卸器, n: 2}, {gold: 25}]]   # Infinity Force, Zhonya's Paradox, The Indomitable
+  - [10, [{completed: 1}, {artifact: 1}, {gold: 10}, {item: 装备拆卸器}, {item: 金铲铲冠冕}, {radiant: 1}]]
+  - [10, [{item: 金铲铲冠冕}, {item: 英雄复制器, n: 2}, {unit: {cost: 5, n: 4}}, {gold: 30}]]
+  - [10, [{item: 无尽之刃}, {item: 珠光护手}, {item: 强袭者的链枷}, {item: 金铲铲冠冕}, {item: 正义之手}, {item: 水银}, {item: 装备拆卸器}, {gold: 10}]]   # Infinity Edge, Jeweled Gauntlet, Striker's Flail, Hand of Justice, Quicksilver
+
+远征:   # expedition.json (last updated for TFT 18.7): the "powerful reward"
+  - {gold: 15}
+  - {anvil: component}
+  - {item: 杰作升级}
+
+重聚演出:   # reunion-show.json: [weight %, champions]; all of them come from one trait
+  - [24.5, [{unit: {cost: 1}}, {unit: {cost: 3}}, {unit: {cost: 4}}, {unit: {cost: 2}}]]
+  - [13.5, [{unit: {cost: 3}}, {unit: {cost: 1, n: 3}}, {unit: {cost: 4}}]]
+  - [13.5, [{unit: {cost: 4}}, {unit: {cost: 3}}, {unit: {cost: 1, star: 2}}]]
+  - [13.5, [{unit: {cost: 4}}, {unit: {cost: 3, n: 2}}]]
+  - [13.5, [{unit: {cost: 3, n: 2}}, {unit: {cost: 2, n: 2}}]]
+  - [8, [{unit: {cost: 4}}, {unit: {cost: 2, star: 2}}, {unit: {cost: 1}}]]
+  - [8, [{unit: {cost: 3}}, {unit: {cost: 1, n: 2}}, {unit: {cost: 2, star: 2}}]]
+  - [4, [{unit: {cost: 2}}, {unit: {cost: 4, n: 2}}]]
+  - [1.5, [{unit: {cost: 1, n: 2}}, {unit: {cost: 3, star: 2}}]]
+
+重聚演出 II:   # reunion-show-ii.json
+  - [25, [{unit: {cost: 2, n: 2}}, {unit: {cost: 4, n: 2}}, {unit: {cost: 1}}, {unit: {cost: 3}}]]
+  - [21, [{unit: {cost: 1, n: 2}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 4, n: 2}}]]
+  - [11, [{unit: {cost: 1}}, {unit: {cost: 3, n: 2}}, {unit: {cost: 4}}, {unit: {cost: 2, star: 2}}]]
+  - [11, [{unit: {cost: 2}}, {unit: {cost: 4, n: 2}}, {unit: {cost: 1, star: 2, n: 2}}]]
+  - [11, [{unit: {cost: 3, n: 2}}, {unit: {cost: 4}}, {unit: {cost: 1}}, {unit: {cost: 2, star: 2}}]]
+  - [10, [{unit: {cost: 3}}, {unit: {cost: 4}}, {unit: {cost: 1, star: 3}}]]
+  - [8, [{unit: {cost: 1, n: 2}}, {unit: {cost: 2}}, {unit: {cost: 4}}, {unit: {cost: 3, star: 2}}]]
+  - [3, [{unit: {cost: 3, n: 3}}, {unit: {cost: 2}}, {unit: {cost: 5}}]]
+
+赶海:   # unearthed-treasure.json: after a player combat every empowered 海之歌 champion may dig up one orb
+  stages: [2, 3, 4, 5, 6]                       # the columns of the table; the last one is "6+"
+  silver_pct: [45, 42.75, 40.5, 40.5, 36]       # chance of a silver orb per champion
+  blue_pct: [0, 2.25, 4.5, 4.5, 9]              # chance of a blue orb per champion
+  blue_limit: [0, 1, 2, 2, 2]                   # "Blue Orb limit": read as per combat; a blue orb over the limit is a silver one
+  silver:                                       # per stage column: [weight %, entries]
+    - [[75, [{gold: 1}]], [10, [{champion: 塔里克}]], [10, [{champion: 佐伊}]], [5, [{item: 次级英雄复制器}]]]   # "Tiny Champion Duplicator": JCC has no such item, the lesser one is given
+    - [[65, [{gold: 1}]], [10, [{champion: 艾希}]], [10, [{champion: 雷克顿}]], [10, [{gold: 2}]], [5, [{item: 次级英雄复制器}]]]
+    - [[50, [{gold: 1}]], [20, [{gold: 2}]], [15, [{unit: {cost: 2}, not: [艾希, 雷克顿]}]], [5, [{champion: 辛德拉}]], [5, [{item: 次级英雄复制器}]], [5, [{unit: {cost: 3}, not: [辛德拉]}]]]
+    - [[40, [{gold: 2}]], [20, [{gold: 1}]], [15, [{unit: {cost: 3}, not: [辛德拉]}]], [10, [{champion: 格雷福斯}]], [10, [{unit: {cost: 4}, not: [格雷福斯]}]], [5, [{item: 次级英雄复制器}]]]
+    - [[50, [{gold: 2}]], [15, [{gold: 3}]], [10, [{champion: 格雷福斯}]], [10, [{gold: 1}]], [10, [{unit: {cost: 4}, not: [格雷福斯]}]], [5, [{item: 次级英雄复制器}]]]
+  blue:
+    - []
+    - [[100, [{component: 1}]]]
+    - [[40, [{component: 1}]], [40, [{champion: 格雷福斯}]], [20, [{unit: {cost: 4}, not: [格雷福斯]}]]]
+    - [[44.44, [{component: 1}]], [16.67, [{anvil: component}]], [16.67, [{unit: {cost: 5}}]], [11.11, [{item: 英雄复制器}]], [11.11, [{gold: 5}]]]
+    - [[40, [{anvil: component}]], [20, [{component: 1}]], [20, [{unit: {cost: 5}}]], [20, [{gold: 8}]]]

@@ -1,0 +1,11 @@
+# How game states become token sequences (jccgym.tokens). The vocabulary itself is built from the
+# dataset: one token per champion, item, trait, augment, board hex, action, plus number buckets.
+policy_max_len: 512              # one player's view of the game, left-padded; the last position acts
+duel_max_len: 256                # two boards for the scorer
+opponents: boards                # what a player sees of the others: boards | summary | none
+opponent_units: 10               # at most this many units per opponent board
+opponent_items: false            # include the items on opponents' units
+gold_exact_to: 20                # gold is exact up to here, then in steps of `gold_step` up to `gold_max`
+gold_step: 5
+gold_max: 150
+hp_step: 5

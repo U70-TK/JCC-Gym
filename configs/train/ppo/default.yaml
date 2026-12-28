@@ -1,0 +1,23 @@
+# Self-play PPO for the game-playing policy (TorchRL losses, jccgym.train.ppo).
+out: ${run_dir}/policy
+iterations: 1000
+games_per_iteration: 256         # complete games collected per iteration, over all actors
+envs_per_worker: 16              # games each simulation process steps in parallel
+gamma: 0.999
+gae_lambda: 0.95
+clip_epsilon: 0.2
+entropy_coef: 0.01
+value_coef: 0.5
+placement_coef: 0.25             # auxiliary loss: predict the final placement (1st..8th)
+normalize_advantage: true
+epochs: 2
+minibatch_size: 512
+lr: 2.0e-4
+weight_decay: 0.0
+max_grad_norm: 1.0
+actor_gpus: 3                    # GPUs that run policy inference for the games (taken from runtime.gpus)
+learner_gpu: 0                   # index into runtime.gpus of the GPU that trains
+inference_batch: 2048
+checkpoint_every: 10
+log_every: 1
+resume: null

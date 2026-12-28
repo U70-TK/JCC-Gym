@@ -1,0 +1,17 @@
+# Supervised training of the board scorer with the Transformers Trainer.
+data: ${datagen.fights.out}
+out: ${run_dir}/scorer
+epochs: 3
+batch_size: 512                  # per GPU
+eval_batch_size: 1024
+lr: 3.0e-4
+weight_decay: 0.01
+warmup_ratio: 0.03
+lr_scheduler: cosine
+eval_fraction: 0.02
+loss_weights: {win: 1.0, own_left: 0.5, enemy_left: 0.5, duration: 0.1}
+augment_swap: true               # also train on each pair with the sides exchanged
+logging_steps: 50
+save_total_limit: 2
+dataloader_workers: 0            # the data is in memory; worker processes add nothing
+gpus: 1                          # how many of runtime.gpus to use

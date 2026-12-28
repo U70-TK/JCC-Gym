@@ -1,0 +1,12 @@
+# A minutes-long end-to-end check of every stage with tiny models.
+defaults:
+  - model/scorer: modernbert_tiny
+  - model/policy: modernbert_decoder_tiny
+runtime: {cpu_workers: 8, max_gpus: 1}
+datagen: {fights: {pairs: 4000, shard_size: 2000}}
+train:
+  scorer: {epochs: 1, batch_size: 256, logging_steps: 5}
+  ppo: {iterations: 2, games_per_iteration: 16, envs_per_worker: 4, actor_gpus: 1, minibatch_size: 256, checkpoint_every: 1}
+selfplay: {snapshot_every: 1}
+analysis: {games: 40, lineup: {min_games: 3}, transition: {min_games: 2}, items: {fights: 20, max_candidates: 20, field: 8}}
+advisor: {decisions: 40, rollouts_per_option: 2}

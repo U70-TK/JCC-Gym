@@ -1,0 +1,4 @@
+# The default full-size run on four A6000s: 3 GPUs act, 1 learns.
+defaults:
+  - model/scorer: modernbert_small
+  - model/policy: modernbert_decoder_small

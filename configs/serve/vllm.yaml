@@ -1,0 +1,11 @@
+# Serving the board scorer with vLLM (ModernBERT sequence classification is supported there).
+# The decoder policy is not supported by vLLM or SGLang; it is run with torch (jccgym.serve.policy).
+engine: vllm
+model_dir: ${train.scorer.out}/export
+host: 127.0.0.1
+port: 8431
+gpu: 0                           # index into runtime.gpus
+gpu_memory_utilization: 0.3
+max_num_seqs: 512
+served_name: jcc-scorer
+extra_args: []

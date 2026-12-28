@@ -1,0 +1,7 @@
+# The shape of ModernBERT-decoder-base (22 layers, 768 wide), trained from scratch on game tokens.
+defaults: [modernbert_decoder_tiny]
+hidden_size: 768
+num_hidden_layers: 22
+num_attention_heads: 12
+intermediate_size: 1152
+value_hidden: 768

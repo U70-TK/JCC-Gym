@@ -1,0 +1,7 @@
+# Who sits in the eight seats of a training game.
+learner_seats: 4                 # seats played by the policy being trained
+snapshot_seats: 2                # seats played by earlier versions of it (drawn from the pool)
+bot_seats: 2                     # seats played by scripted players (see `bots`)
+bots: {heuristic: 0.7, random: 0.3}
+pool_size: 16                    # how many earlier versions are kept
+snapshot_every: 20               # iterations between additions to the pool

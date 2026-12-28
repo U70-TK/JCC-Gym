@@ -1,0 +1,94 @@
+# Fallback tables for systems whose numbers JCC does not publish.
+#
+# Source of every table here: Teamfight Tactics Set 19 (tftflow.com tables, saved under
+# related/sources/tft_reference/tftflow_set19/), used under the project rule "JCC first, TFT only
+# where JCC has no number". JCC's own trait texts give the thresholds and formulas; these tables
+# only supply what those texts leave as "0" placeholders or do not list at all.
+#
+# Reward entries are resolved by jccgym.game.rewards:
+#   {gold: n}                      {xp: n}
+#   {unit: {cost: c, n: k, star: s}}   random champion of that cost (k copies, default 1)
+#   {component: n}                 random components
+#   {completed: n}  {radiant: n}  {artifact: n}  {emblem: n}   random items of that kind
+#   {item: name, n: k}             a named item or consumable
+#   {anvil: component|completed|artifact|support}   a choice of items of that kind
+#   {any: [[weight, [entries]], ...]}   one weighted alternative
+
+illbeats:   # 大触打击乐: bonus per decibel put on a channel (index 0 = 1 dB); (4) multiplies by 1.5 per JCC text
+  per_db:
+    hp:   [1.8, 3.6, 5.2, 6.8, 8.4, 10.0, 11.6, 13.2, 14.6, 16.0]
+    ad:   [3.5, 7.0, 10.2, 13.4, 16.2, 19.0, 21.5, 24.0, 26.0, 28.0]
+    ap:   [3.2, 6.4, 9.4, 12.4, 14.9, 17.4, 19.7, 22.0, 24.0, 26.0]
+    gold: [3.0, 6.0, 8.6, 11.2, 13.6, 15.8, 18.0, 20.2, 22.2, 24.2]   # % chance to drop gold on kill
+  gold_by_stage: [1, 1, 1, 1, 2, 2, 2, 2, 2]
+
+hyperpop:   # 高能流行: rewards when total 热度 reaches each level
+  - [5,    [{gold: 1}]]
+  - [15,   [{unit: {cost: 1}}]]
+  - [50,   [{gold: 2}]]
+  - [100,  [{gold: 3}]]
+  - [200,  [{unit: {cost: 2}}, {gold: 1}]]
+  - [350,  [{any: [[1, [{unit: {cost: 1}}]], [1, [{unit: {cost: 2, n: 2}}]]]}]]
+  - [450,  [{gold: 2}, {item: 装备拆卸器, n: 2}]]
+  - [600,  [{item: 次级英雄复制器}]]
+  - [750,  [{component: 1}]]
+  - [900,  [{gold: 9}]]
+  - [1050, [{unit: {cost: 4}}]]
+  - [1300, [{gold: 3}, {anvil: component}]]
+  - [1600, [{unit: {cost: 4}}, {unit: {cost: 5}}]]
+  - [2050, [{component: 2}]]
+  - [2400, [{emblem: 1}]]
+  - [2650, [{unit: {cost: 5, n: 2}}]]
+  - [2900, [{anvil: artifact}]]
+  - [3300, [{gold: 50}]]
+  - [3750, [{gold: 80}, {item: 金铲铲冠冕, n: 2}]]
+
+eight_bit:  # 8比特音乐: the score thresholds are in the JCC trait text; the rewards are not
+  - [50000,   [{gold: 4}]]
+  - [80000,   [{item: 次级英雄复制器}, {gold: 4}]]
+  - [125000,  [{unit: {cost: 5}}, {unit: {cost: 4}}]]
+  - [175000,  [{item: 窃贼手套}]]
+  - [275000,  [{completed: 1}, {item: 装备重铸器, n: 2}]]
+  - [500000,  [{anvil: artifact}]]
+  - [700000,  [{item: 光明版朔极之矛}, {item: 光明版无尽之刃}, {item: 光明版死亡之刃}, {item: 金制拆卸器}]]
+  - [1000000, [{item: 英雄复制器, n: 9}]]
+
+true_damage:   # 真实伤害: what 珠光贵气 converts into at a cash-out (largest level not above the total)
+  cashout_every: 4   # JCC text: 每过4个回合
+  levels:
+    - [0,    [{any: [[1, [{item: 装备拆卸器}]], [1, [{item: 装备重铸器}]]]}]]
+    - [30,   [{any: [[1, [{gold: 2}]], [2, [{unit: {cost: 2}}]]]}]]
+    - [60,   [{any: [[1, [{unit: {cost: 2}}, {unit: {cost: 3}}]], [1, [{gold: 5}]], [1, [{item: 次级英雄复制器}]]]}]]
+    - [100,  [{any: [[1, [{component: 1}]], [1, [{gold: 9}]], [1, [{unit: {cost: 3, n: 3}}]], [1, [{gold: 3}, {unit: {cost: 3, n: 2}}]]]}]]
+    - [150,  [{any: [[1, [{gold: 6}, {unit: {cost: 3, n: 2}}]], [1, [{gold: 5}, {item: 次级英雄复制器}]], [1, [{component: 1}, {gold: 4}]], [1, [{unit: {cost: 2}}, {unit: {cost: 3}}, {component: 1}]]]}]]
+    - [225,  [{any: [[1, [{gold: 2}, {emblem: 1}]], [1, [{component: 1}, {unit: {cost: 4}}, {gold: 4}]], [1, [{component: 2}]], [1, [{component: 1}, {gold: 12}]]]}]]
+    - [300,  [{any: [[1, [{component: 2}, {gold: 10}]], [1, [{unit: {cost: 4, n: 2}}, {gold: 1}, {component: 1}]], [1, [{completed: 1}, {gold: 10}, {item: 装备重铸器}]], [1, [{item: 真实伤害纹章}, {gold: 2}, {component: 1}]]]}]]
+    - [400,  [{any: [[1, [{component: 4}, {gold: 8}]], [1, [{unit: {cost: 4, n: 2}}, {item: 幸运装备宝箱}, {completed: 1}]], [1, [{item: 金铲铲}, {item: 金锅锅}, {gold: 15}]], [1, [{item: 真实伤害纹章}, {component: 2}, {unit: {cost: 5, n: 2}}]], [1, [{anvil: artifact}, {completed: 1}, {gold: 4}]]]}]]
+    - [500,  [{any: [[1, [{gold: 55}, {radiant: 1}]], [1, [{item: 金铲铲冠冕}, {gold: 10}, {radiant: 1}]], [1, [{unit: {cost: 5, n: 2}}, {radiant: 2}, {item: 装备重铸器}]], [1, [{anvil: completed}, {anvil: completed}, {gold: 8}, {radiant: 1}]]]}]]
+    - [600,  [{any: [[1, [{item: 金铲铲冠冕}, {gold: 25}, {item: 幸运装备宝箱}, {radiant: 1}]], [1, [{unit: {cost: 5, star: 2}}, {gold: 10}, {radiant: 1}, {completed: 3}]], [1, [{gold: 30}, {anvil: completed}, {anvil: completed}, {radiant: 1}]]]}]]
+    - [800,  [{any: [[1, [{item: 金铲铲冠冕, n: 2}, {radiant: 2}, {gold: 50}, {artifact: 2}]], [1, [{radiant: 5}, {gold: 30}, {unit: {cost: 5, star: 2}}]], [1, [{radiant: 3}, {gold: 45}, {item: 金铲铲冠冕}]]]}]]
+    - [1000, [{any: [[1, [{gold: 100}, {item: 英雄复制器, n: 8}, {radiant: 3}]], [1, [{unit: {cost: 5, star: 3}}, {radiant: 1}]]]}]]
+
+ionic_spark:   # 离子火花 (7): every 2 player combats; the charms are the JCC consumables
+  every: 2     # JCC text
+  gold: 5
+  charms: [元气护符, 热情护符, 喜悦护符, 无畏护符]
+
+seraphine:     # 独立音乐人: the "bank" that decides which champion she brings after each player combat
+  bank_by_stage: [1, 1, 1.5, 1.5, 2, 2.5, 2.5]
+  random_price: [1, 2, 3, 4, 5]        # by cost
+  tailored_price: [1.5, 3, 4, 5, 6]
+  tailored_from_stage: 3
+  tailored_chance: 0.5                 # not published; assumed
+  rising_star: [{item: 次级英雄复制器}]            # at 1 three-star unit
+  superstar: [{anvil: component}, {gold: 5}]       # at 4 three-star units
+
+# Loot that effects hand out by name. 崔斯特's JCC text says what each hand pays ("三条：随机弈子
+# 四条：神秘宝箱 五条：皇家神秘宝箱") but not what is inside; the contents below are the TFT ones.
+named_loot:
+  崔斯特三条:   [{any: [[75, [{unit: {cost: 3}}]], [20, [{unit: {cost: 4}}]], [5, [{unit: {cost: 5}}]]]}]
+  神秘宝箱:     [{any: [[1, [{unit: {cost: 4, n: 2}}]], [1, [{gold: 6}]], [1, [{component: 1}]]]}]
+  皇家神秘宝箱: [{any: [[1, [{anvil: completed}, {gold: 12}]], [1, [{anvil: component}, {gold: 12}]], [1, [{item: 幸运装备宝箱}, {gold: 10}]]]}]
+
+collab:        # 合奏: copies paid per 7 灵光一闪, by stage (from related/sources/tft_reference/collab_groups_set19.json)
+  source: related/sources/tft_reference/collab_groups_set19.json

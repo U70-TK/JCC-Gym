@@ -1,0 +1,29 @@
+# The meta report (jccgym.analysis): lineup tiers, winners per stage, transitions, items.
+out: ${run_dir}/report
+games: 2000                      # games to play for the report
+player: heuristic                # who plays them: heuristic | random | policy
+policy_checkpoint: null          # used when player = policy
+workers: ${runtime.cpu_workers}
+lineup:
+  min_tier: 1                    # a trait names a lineup from this breakpoint index (0 = first breakpoint)
+  max_traits: 2                  # at most this many traits in a lineup's name
+  min_games: 30                  # lineups seen in fewer games are not ranked
+tiers:                           # average final placement at or below the value gets the tier
+  S: 3.6
+  S-: 3.9
+  A+: 4.15
+  A: 4.4
+  A-: 4.6
+  B+: 4.8
+  B: 5.1
+  C: 9.0
+stages: [2, 3, 4, 5, 6]
+transition:
+  early_stage: 3                 # the lineup a player holds at the end of this stage ...
+  late_stage: 5                  # ... and what it has become by the end of this one
+  min_games: 15
+items:
+  fights: 200                    # fights per candidate build
+  max_candidates: 400            # three-item builds tried per champion
+  field: 64                      # opposing boards a build is tested against
+  star: 2
