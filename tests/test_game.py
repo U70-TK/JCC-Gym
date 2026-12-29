@@ -53,3 +53,41 @@ def test_committed_bot_builds_its_targets_only(gd):
     assert HeuristicBot(3, "舞者")._focus(g, g.players[0]) >= {"舞者"}
     finish_game(g, bots)
     assert sorted(g.placements()) == list(range(1, 9))
+
+
+def test_player_memory_records_rounds_shops_and_actions(gd):
+    from jccgym.game import actions as A
+    from jccgym.game.bots import finish_game, make_bot
+    from jccgym.game.game import Game, GameRules
+
+    g = Game(gd, GameRules(), seed=11)
+    bots = [make_bot("heuristic", i) for i in range(8)]
+    finish_game(g, bots, until_stage=2)
+    p = g.players[0]
+    mem = p.memory
+    assert not mem.actions  # a new round starts with an empty log of this round
+    played = [(r.stage, r.round) for r in mem.rounds]
+    assert played == sorted(played) and len(set(played)) == len(played) and played[-1][0] == 2
+    fights = [r for r in mem.rounds if r.kind == "pvp"]
+    assert fights and all(r.result in ("win", "loss", "draw") and r.opponent != p.pid for r in fights)
+    assert [r.opponent for r in fights] == p.opponents[: len(fights)]
+    assert all(r.result == r.kind for r in mem.rounds if r.kind != "pvp")
+    assert sum(r.result == "win" for r in fights) == p.stats.get("wins", 0)
+    assert sum(r.lost for r in mem.rounds) >= g.rules.start_hp - p.hp - 1e-6  # healing can only make the net loss smaller
+    assert mem.rounds_since_fought(fights[-1].opponent) == 1 and mem.rounds_since_fought(p.pid) is None
+    # the shop that a refresh replaces is remembered, and the action with what it touched
+    p.gold = 50
+    shown = list(p.last_shop)
+    assert g.act(0, A.REROLL)
+    assert mem.shops[-1] == tuple(shown) and mem.actions[-1] == (A.REROLL, ())
+    slot = next(i for i in range(5) if g.mask(0)[A.BUY + i])
+    key = p.shop[slot]
+    assert g.act(0, A.BUY + slot) and mem.actions[-1] == (A.BUY + slot, (("c", key),))
+    # a clone remembers the same and then goes its own way
+    c = g.clone()
+    c.act(0, A.REROLL)
+    assert len(c.players[0].memory.actions) == len(mem.actions) + 1 and c.players[0].memory.rounds == mem.rounds
+    n = len(mem.rounds)
+    finish_game(g, bots, until_stage=3)
+    done = g.players[0].memory.rounds[n]
+    assert done.rerolls >= 1 and key in done.bought

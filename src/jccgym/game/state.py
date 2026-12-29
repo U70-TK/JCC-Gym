@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from jccgym.game.memory import Memory
+
 BOARD = 28  # own hexes: 4 rows of 7, row 0 is the front row
 BENCH = 9
 SLOTS = BOARD + BENCH  # unit slots: 0..27 board hexes, 28..36 bench
@@ -87,6 +89,7 @@ class Player:
         self.free_rerolls = 0
         self.opponents: list[int] = []
         self.stats: dict[str, float] = {}
+        self.memory = Memory()  # finished rounds, earlier shops, this round's actions
         self.next_uid = pid * 100_000
 
     # -- queries ------------------------------------------------------------------------------
@@ -131,4 +134,5 @@ class Player:
         p.timers = [dict(x) for x in self.timers]
         p.opponents = list(self.opponents)
         p.stats = dict(self.stats)
+        p.memory = self.memory.copy()
         return p

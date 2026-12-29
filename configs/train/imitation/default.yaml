@@ -11,9 +11,9 @@ target_share: 0.0                # share of teachers that secretly aim for one t
 shard_games: 50
 workers: ${runtime.cpu_workers}
 epochs: 3
-batch_size: 512
-eval_batch_size: 1024
-lr: 3.0e-4
+batch_size: 256                  # 256 inputs of up to 768 tokens take about 35 GB; 512 does not fit a 48 GB GPU with memory on
+eval_batch_size: 512
+lr: 2.0e-4
 weight_decay: 0.01
 warmup_ratio: 0.03
 lr_scheduler: cosine

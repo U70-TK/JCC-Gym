@@ -14,6 +14,7 @@ import numpy as np
 
 from jccgym.data.gamedata import GameData
 from jccgym.game import actions as A
+from jccgym.game.memory import objects_of
 from jccgym.game.rewards import BASIC_COMPONENTS, ITEM_ALIASES, Rewards, english_to_entries, pick_weighted
 from jccgym.game.state import (
     BOARD,
@@ -446,6 +447,7 @@ class Game:
         return None
 
     def roll_shop(self, p: Player, only_cost: int | None = None, trait: str | None = None, same: bool = False) -> None:
+        p.memory.saw_shop(p.last_shop)
         for key in p.shop:
             if key is not None and key in self.pool.count:
                 self.pool.give(key)
@@ -707,6 +709,8 @@ class Game:
                 self._choose(p, 0)
             return False
         kind, a, b = A.decode(action)
+        if kind != "pass":
+            p.memory.did(action, objects_of(self, p, action))
         if kind == "choose":
             self._choose(p, a)
             return True
@@ -876,12 +880,15 @@ class Game:
         if self.done:
             return
         record = RoundRecord(self.stage, self.round, self.kind)
+        before = [(p, p.hp, p.gold, p.level) for p in self.alive]
         if self.kind == "pvp":
             self._pvp(record)
         elif self.kind == "pve":
             self._pve(record)
         else:
             self._close_carousel(record)
+        for p, hp, gold, level in before:
+            p.memory.close_round(self.stage, self.round, self.kind, hp, p.hp, gold, level)
         if self.rules.log_boards:
             self.log.append(record)
         self._eliminate()
@@ -931,6 +938,7 @@ class Game:
             else:
                 self.give_unit(p, key, 1, from_pool=True)
                 self.give_item(p, item)
+            p.memory.extra.append(key)
             record.players.append({"pid": p.pid, "picked": key, "item": item})
         self.carousel = None
 
@@ -1051,6 +1059,7 @@ class Game:
                 else:
                     p.streak = 0
                 p.opponents.append(other.pid)
+                p.memory.outcome = ("win" if won else "loss" if lost else "draw", other.pid)
                 self._apply_fight(p, side, res)
                 if self.rules.trait_rewards:
                     self.meta.combat_end(p, side, res, won, lost)

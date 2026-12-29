@@ -1,0 +1,13 @@
+# Charts for the training runs and the report on Weights & Biases (jccgym.tracking).
+# The account is the one logged in on this machine (`wandb login`). `WANDB_MODE` in the
+# environment overrides `mode`; `tracking=none` turns it off.
+backend: wandb
+project: jcc-gym
+entity: null                     # null: the default entity of the logged-in account
+mode: online                     # online | offline (upload later with `wandb sync`) | disabled
+group: ${experiment_name}        # runs of one experiment are grouped in the UI
+name: null                       # null: "<job>-<experiment_name>"
+tags: []
+dir: ${run_dir}                  # wandb keeps its local files in <dir>/wandb
+metadata: false                  # true also uploads wandb's description of the machine: host, user, paths, git remote
+tables: true                     # upload the report's tables (tiers, stages, switches, items)

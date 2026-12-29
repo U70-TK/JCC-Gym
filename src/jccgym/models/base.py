@@ -12,6 +12,10 @@ Observations are the token ids of ``jccgym.tokens.encode_player``, left-padded: 
 is the one that acts. The training code only uses these four methods, so a policy may be anything
 from a transformer to a table.
 
+A policy keeps no state between two decisions. What it remembers of the game (earlier rounds,
+earlier shops, its own actions of this round) is kept by the game (``Player.memory``) and written
+into each observation, so every decision can be trained and served on its own.
+
 A **scorer** judges a pair of boards. It is an ``nn.Module`` whose
 ``forward(input_ids, attention_mask, labels=None)`` returns an object or dict with ``logits``
 (``[B, len(targets)]``, read through a sigmoid) and, when ``labels`` are given, ``loss``; this is

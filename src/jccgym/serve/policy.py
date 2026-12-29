@@ -22,8 +22,9 @@ def load_policy(cfg, checkpoint: str | Path | None = None, device: str | None = 
     dev = torch.device(device or ("cuda:0" if torch.cuda.is_available() else "cpu"))
     policy = build_policy(cfg.model.policy, vocab).to(dev).eval()
     if checkpoint:
-        state = torch.load(str(checkpoint), map_location=dev, weights_only=True)
-        policy.load_state_dict(state["model"] if "model" in state else state)
+        from jccgym.train.ppo import load_weights
+
+        load_weights(policy, torch.load(str(checkpoint), map_location=dev, weights_only=True), checkpoint)
     return policy, vocab, gd
 
 

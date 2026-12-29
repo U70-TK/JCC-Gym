@@ -5,7 +5,9 @@ on a vocabulary of game tokens instead of words: one token per champion, item, t
 board hex and action, plus small sets of number buckets. Two encoders build the sequences:
 
 ``encode_player``  one player's view of a game, for the policy. Left-padded, so the last position
-                   is always the ``<act>`` token whose output chooses the next action.
+                   is always the ``<act>`` token whose output chooses the next action. With
+                   ``memory`` it also holds what the player remembers (``jccgym.game.memory``):
+                   the last finished rounds, earlier shops and this round's own actions.
 ``encode_duel``    two boards, for the scorer. ``[CLS] side A [SEP] side B [SEP]``, right-padded.
 
 Any other model can use the same encoders (ids in, ids out) or read ``Vocab`` to build its own.
@@ -14,7 +16,7 @@ Any other model can use the same encoders (ids in, ids out) or read ``Vocab`` to
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 import numpy as np
@@ -32,11 +34,28 @@ SECTIONS = (
 )  # fmt: skip
 KINDS = ("pvp", "pve", "carousel")
 CHOICES = ("augment", "item", "unit", "carousel", "option", "ask")
+# Tokens of the memory sections. They are appended to the vocabulary, after the action tokens and
+# only when memory is on, so that a vocabulary without memory is the one earlier checkpoints used.
+MEMORY_SECTIONS = ("<past>", "<r>", "<seen>", "<did>")
+RESULTS = ("win", "loss", "draw", "pve", "carousel")
+SEATS = 8
+
+
+@dataclass
+class MemoryConfig:
+    """What of ``Player.memory`` is written into the policy's input."""
+
+    enabled: bool = True
+    rounds: int = 8  # finished rounds described, most recent last
+    round_buys: int = 3  # champions bought in a finished round that are named
+    shops: int = 3  # earlier shops, most recent last
+    actions: int = 30  # this round's own actions so far, each with what it touched
+    opponents: bool = True  # a seat token on every opponent and in every past fight, and how long ago each was met
 
 
 @dataclass
 class TokenConfig:
-    policy_max_len: int = 512
+    policy_max_len: int = 768
     duel_max_len: int = 256
     action_markers: bool = True  # announce each slot with the token of the action that targets it
     unit_detail: bool = True  # per own unit: copies held and its traits; per shop champion: copies held and its traits
@@ -47,12 +66,20 @@ class TokenConfig:
     gold_step: int = 5
     gold_max: int = 150
     hp_step: int = 5
+    memory: MemoryConfig = field(default_factory=MemoryConfig)
 
     @classmethod
     def from_config(cls, cfg=None) -> TokenConfig:
         if cfg is None:
             return cls()
-        return cls(**{k: v for k, v in dict(cfg).items() if k in cls.__dataclass_fields__})
+        own = {k: v for k, v in dict(cfg).items() if k in cls.__dataclass_fields__}
+        memory = own.pop("memory", None)
+        out = cls(**own)
+        if isinstance(memory, MemoryConfig):
+            out.memory = memory
+        elif memory is not None:
+            out.memory = MemoryConfig(**{k: v for k, v in dict(memory).items() if k in MemoryConfig.__dataclass_fields__})
+        return out
 
 
 def _safe(name: str) -> str:
@@ -86,6 +113,8 @@ class Vocab:
         tokens += [f"t:{_safe(t.name)}" for t in gd.traits]
         tokens += [f"a:{a.key}" for a in gd.augments]
         tokens += [f"A{i}" for i in range(A.N_ACTIONS)]
+        if c.memory.enabled:
+            tokens += list(MEMORY_SECTIONS) + [f"res:{r}" for r in RESULTS] + [f"seat{i}" for i in range(SEATS)]
         assert len(set(tokens)) == len(tokens), "duplicate tokens"
         self.tokens = tokens
         self.id = {t: i for i, t in enumerate(tokens)}
@@ -109,6 +138,10 @@ class Vocab:
         self.kind = {k: g[f"kind:{k}"] for k in KINDS}
         self.choice = {k: g[f"ch:{k}"] for k in CHOICES}
         self.action_base = g["A0"]  # token id of action a is action_base + a
+        if c.memory.enabled:
+            self.mem = {s: g[s] for s in MEMORY_SECTIONS}
+            self.result = {r: g[f"res:{r}"] for r in RESULTS}
+            self.seat = [g[f"seat{i}"] for i in range(SEATS)]
         self.size = len(tokens)
 
     # ------------------------------------------------------------------ number buckets
@@ -148,7 +181,7 @@ class Vocab:
         folder.mkdir(parents=True, exist_ok=True)
         fast.save_pretrained(folder)
         with open(folder / "game_vocab.json", "w", encoding="utf-8") as fh:
-            json.dump({"tokens": self.tokens, "config": self.cfg.__dict__}, fh, ensure_ascii=False)
+            json.dump({"tokens": self.tokens, "config": asdict(self.cfg)}, fh, ensure_ascii=False)
 
     def text(self, ids) -> str:
         return " ".join(self.tokens[i] for i in ids if i != PAD)
@@ -174,10 +207,47 @@ def _units(v: Vocab, out: list[int], units, flags: bool = True, markers: list[in
                 out.append(v.id["f:唱片合约"])
 
 
+def _named(v: Vocab, objects) -> list[int]:
+    """Tokens of what an action touched (``jccgym.game.memory.objects_of``)."""
+    out = []
+    for kind, name in objects:
+        tok = (v.champ if kind == "c" else v.item if kind == "i" else v.aug).get(name)
+        if tok is not None:  # a mystical instrument bought from the shop has no token
+            out.append(tok)
+    return out
+
+
+def _past(v: Vocab, p) -> list[int]:
+    """The finished rounds and earlier shops a player remembers, oldest first."""
+    m = v.cfg.memory
+    out = [v.mem["<past>"]]
+    for r in p.memory.rounds[-m.rounds :] if m.rounds > 0 else ():
+        out += [v.mem["<r>"], v.stage[min(r.stage, 9)], v.round[min(r.round, 7)], v.result[r.result]]
+        if m.opponents and r.opponent >= 0:
+            out.append(v.seat[min(r.opponent, SEATS - 1)])
+        out += [v.hp(r.hp), v.hp(r.lost), v.gold(r.gold), v.level[min(r.level, 11)], v.n[min(16, r.rerolls)], v.n[min(16, r.xp_buys)]]
+        out += [v.champ[k] for k in r.bought[: m.round_buys] if k in v.champ]
+    for shop in p.memory.shops[-m.shops :] if m.shops > 0 else ():
+        out.append(v.mem["<seen>"])
+        out += [v.champ[k] for k in shop if k in v.champ]
+    return out
+
+
+def _did(v: Vocab, p) -> list[int]:
+    """This round's own actions so far: each as its action token followed by what it touched."""
+    m = v.cfg.memory
+    out = [v.mem["<did>"]]
+    for action, objects in p.memory.actions[-m.actions :] if m.actions > 0 else ():
+        out.append(v.action_base + action)
+        out += _named(v, objects)
+    return out
+
+
 def encode_player(v: Vocab, game, pid: int) -> list[int]:
     """Token ids of what player ``pid`` knows. Ends with ``<act>``; not padded."""
     p = game.players[pid]
     s = v.sec
+    memory = v.cfg.memory.enabled
     out = [BOS, s["<game>"], v.stage[min(game.stage, 9)], v.round[min(game.round, 7)], v.kind[game.kind], v.n[min(16, len(game.alive))]]
     out += [s["<me>"], v.level[min(p.level, 11)], v.xp(p.xp, game.xp_needed(p)), v.gold(p.gold), v.hp(p.hp), v.streak(p.streak)]
     out += [v.cap[min(15, game.board_cap(p))], v.id[f"fr{min(3, p.free_rerolls)}"], v.id[f"al{min(6, (p.actions_left + 4) // 5)}"]]
@@ -196,6 +266,8 @@ def encode_player(v: Vocab, game, pid: int) -> list[int]:
         gd = game.gd
         for name, count in sorted(counts.items(), key=lambda kv: -kv[1])[:12]:
             out += [v.trait[name], v.n[min(16, count)], v.tier[gd.trait(name).tier(count) + 1]]
+    if memory:
+        out += _past(v, p)
     # With ``action_markers`` every slot is announced by the token of the action that targets it
     # (sell that unit, buy that shop slot, use that item, pick that option). The policy's output
     # layer is tied to the token embeddings, so choosing a target becomes copying a token that
@@ -248,12 +320,17 @@ def encode_player(v: Vocab, game, pid: int) -> list[int]:
             elif isinstance(opt, str):
                 out.append(v.id.get(opt, v.item.get(opt, v.champ.get(opt, UNK))))
     cfg = v.cfg
+    tail = _did(v, p) if memory else []  # the last thing before <act>: what this player just did
+    budget = cfg.policy_max_len - 1 - len(tail)
     if cfg.opponents != "none":
-        budget = cfg.policy_max_len - 1
         for q in game.players:
             if q.pid == pid or not q.alive:
                 continue
-            part = [s["<opp>"], v.hp(q.hp), v.level[min(q.level, 11)], v.streak(q.streak)]
+            part = [s["<opp>"]]
+            if memory and cfg.memory.opponents:
+                ago = p.memory.rounds_since_fought(q.pid)
+                part += [v.seat[min(q.pid, SEATS - 1)], v.n[min(16, ago)] if ago is not None else s["<none>"]]
+            part += [v.hp(q.hp), v.level[min(q.level, 11)], v.streak(q.streak)]
             if cfg.opponents == "boards":
                 board = sorted(q.board(), key=lambda su: (-game.cost[su[1].key], -su[1].star))[: cfg.opponent_units]
                 for _slot, u in board:
@@ -263,7 +340,7 @@ def encode_player(v: Vocab, game, pid: int) -> list[int]:
             if len(out) + len(part) > budget:
                 break
             out += part
-    out = out[: cfg.policy_max_len - 1]
+    out = out[:budget] + tail
     out.append(s["<act>"])
     return out
 

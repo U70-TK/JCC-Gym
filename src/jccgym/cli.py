@@ -93,6 +93,15 @@ def cmd_train_policy(args) -> int:
     return 0
 
 
+def cmd_eval_policy(args) -> int:
+    """Play a checkpoint against scripted players and report how it places and what it does."""
+    from jccgym.train import ppo
+
+    cfg = _cfg(args)
+    _show(ppo.evaluate(cfg, args.checkpoint or f"{cfg.train.ppo.out}/latest.pt", args.games, args.greedy))
+    return 0
+
+
 def cmd_report(args) -> int:
     from jccgym.analysis import report
 
@@ -184,6 +193,7 @@ COMMANDS = {
     "train-scorer": (cmd_train_scorer, "train the board scorer (ModernBERT encoder by default)"),
     "pretrain-policy": (cmd_pretrain_policy, "teach the policy the scripted player's decisions before self-play"),
     "train-policy": (cmd_train_policy, "self-play PPO for the policy (ModernBERT decoder by default)"),
+    "eval-policy": (cmd_eval_policy, "play a policy checkpoint against scripted players: placement, actions taken"),
     "report": (cmd_report, "lineup tiers, winners per stage, transitions and items"),
     "items": (cmd_items, "best items for one champion, optionally from given components"),
     "serve-scorer": (cmd_serve_scorer, "serve the exported scorer with vLLM"),
@@ -200,6 +210,10 @@ def main(argv: list[str] | None = None) -> int:
         if name == "play":
             p.add_argument("--games", type=int, default=64)
             p.add_argument("--player", default="heuristic", choices=["heuristic", "random"])
+        if name == "eval-policy":
+            p.add_argument("--checkpoint", default="", help="policy weights (default: <train.ppo.out>/latest.pt)")
+            p.add_argument("--games", type=int, default=64)
+            p.add_argument("--greedy", action="store_true", help="take the most likely action instead of sampling")
         if name == "report":
             p.add_argument("--champions", default="", help="comma-separated champions to run item tests for (default: all seen)")
         if name == "items":

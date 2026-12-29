@@ -83,3 +83,38 @@ def test_factorised_targets_keep_the_action_layout(gd):
             logits = policy.action_logits(policy.trunk(ids, torch.ones_like(ids)))
         assert logits.shape == (3, actions.N_ACTIONS)
         assert hasattr(policy, "pair") == flag
+
+
+def test_policy_input_holds_the_memory_and_none_without_it(gd):
+    from jccgym.game import actions as A
+    from jccgym.game.bots import finish_game, make_bot
+    from jccgym.game.game import Game, GameRules
+    from jccgym.tokens import MemoryConfig, TokenConfig, Vocab, encode_player
+
+    g = Game(gd, GameRules(), seed=4)
+    finish_game(g, [make_bot("heuristic", i) for i in range(8)], until_stage=3)
+    p = g.players[0]
+    p.gold = 50
+    g.act(0, A.REROLL)
+    slot = next(i for i in range(5) if g.mask(0)[A.BUY + i])
+    bought = p.shop[slot]
+    g.act(0, A.BUY + slot)
+    on, off = Vocab(gd), Vocab(gd, TokenConfig(memory=MemoryConfig(enabled=False)))
+    assert on.tokens[: off.size] == off.tokens and on.size > off.size  # memory only appends tokens
+    ids, plain = encode_player(on, g, 0), encode_player(off, g, 0)
+    assert len(plain) < len(ids) <= on.cfg.policy_max_len and ids[-1] == on.sec["<act>"]
+    assert not set(plain) & set(range(off.size, on.size))
+    # this round's actions close the input: <did> refresh, buy <champion>, <act>
+    assert ids[-5:] == [on.mem["<did>"], on.action_base + A.REROLL, on.action_base + A.BUY + slot, on.champ[bought], on.sec["<act>"]]
+    # one record per remembered round, the shop that was refreshed away, a seat on every opponent
+    assert ids.count(on.mem["<r>"]) == min(on.cfg.memory.rounds, len(p.memory.rounds))
+    assert ids.count(on.mem["<seen>"]) == min(on.cfg.memory.shops, len(p.memory.shops))
+    last = p.memory.rounds[-1]
+    assert on.result[last.result] in ids
+    rivals = [q.pid for q in g.players if q.alive and q.pid != 0]
+    assert all(on.seat[q] in ids for q in rivals) and on.seat[0] not in ids
+    # fewer remembered rounds give a shorter input; settings are read from the nested config
+    short = Vocab(gd, TokenConfig.from_config({"policy_max_len": 768, "memory": {"rounds": 2, "shops": 0, "actions": 0, "opponents": False}}))
+    few = encode_player(short, g, 0)
+    assert few.count(short.mem["<r>"]) == 2 and short.mem["<seen>"] not in few and len(plain) < len(few) < len(ids)
+    assert few[-2:] == [short.mem["<did>"], short.sec["<act>"]]

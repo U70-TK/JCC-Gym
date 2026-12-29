@@ -1,4 +1,8 @@
+import os
+
 import pytest
+
+os.environ["WANDB_MODE"] = "disabled"  # no test opens a wandb run
 
 
 @pytest.fixture(scope="session")

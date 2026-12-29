@@ -96,7 +96,8 @@ def generate(cfg) -> dict:
         with mp.get_context("spawn").Pool(workers) as pool:
             shards = pool.map(_shard, jobs, chunksize=1)
     summary = {"rows": sum(s["rows"] for s in shards), "games": sum(s["games"] for s in shards), "decisions": sum(s["decisions"] for s in shards),
-               "width": max(s["width"] for s in shards), "shards": [s["path"] for s in shards], "seconds": time.perf_counter() - t0, "teacher": str(im.teacher)}  # fmt: skip
+               "width": max(s["width"] for s in shards), "shards": [s["path"] for s in shards], "seconds": time.perf_counter() - t0, "teacher": str(im.teacher),
+               "tokens": job["tokens"]}  # fmt: skip
     with open(out / "index.json", "w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=1)
     return summary
@@ -169,16 +170,43 @@ class Imitation(nn.Module):
         return out
 
 
+_KIND = [A.decode(a)[0] for a in range(A.N_ACTIONS)]
+KINDS = tuple(dict.fromkeys(_KIND))
+
+
 def _metrics(pred) -> dict:
+    """Share of the teacher's decisions that are matched, overall and for each kind of action."""
     logits, labels = pred.predictions, pred.label_ids
     logits = logits[0] if isinstance(logits, tuple) else logits
-    return {"action_accuracy": float((logits.argmax(-1) == labels).mean())}
+    hit = logits.argmax(-1) == labels
+    kinds = np.asarray([KINDS.index(k) for k in _KIND])[labels]
+    out = {"action_accuracy": float(hit.mean())}
+    for i, kind in enumerate(KINDS):
+        rows = kinds == i
+        if rows.any():
+            out[f"accuracy_{kind}"] = float(hit[rows].mean())
+            out[f"share_{kind}"] = float(rows.mean())
+    return out
+
+
+def check_tokens(index: dict, tokens: dict, folder) -> None:
+    """Recorded decisions hold token ids: they are only valid for the token settings they were written with."""
+    recorded = index.get("tokens")
+    if recorded is None and (tokens.get("memory") or {}).get("enabled"):
+        raise ValueError(f"the decisions in {folder} were recorded before memory was added to the policy's input; "
+                         "point train.imitation.data at a new folder, delete this one, or use `tokens/memory=off`")  # fmt: skip
+    if recorded is not None and recorded != tokens:
+        changed = sorted(k for k in set(recorded) | set(tokens) if recorded.get(k) != tokens.get(k))
+        raise ValueError(f"the decisions in {folder} were recorded with other token settings ({', '.join(changed)}); "
+                         "point train.imitation.data at a new folder or delete this one")  # fmt: skip
 
 
 def train(cfg) -> dict:
     """Fit ``cfg.model.policy`` to the recorded decisions; write ``policy.pt`` for self-play to start from."""
+    from omegaconf import OmegaConf
     from transformers import Trainer, TrainingArguments
 
+    from jccgym import tracking
     from jccgym.data import load_game_data
     from jccgym.models import build_policy
     from jccgym.runtime import select_gpus
@@ -187,7 +215,9 @@ def train(cfg) -> dict:
     im = cfg.train.imitation
     if not (Path(im.data) / "index.json").is_file():
         generate(cfg)
-    select_gpus(list(cfg.runtime.gpus), max_count=min(int(im.gpus), int(cfg.runtime.max_gpus)))
+    with open(Path(im.data) / "index.json", encoding="utf-8") as fh:
+        check_tokens(json.load(fh), OmegaConf.to_container(cfg.tokens, resolve=True), im.data)
+    used = select_gpus(list(cfg.runtime.gpus), max_count=min(int(im.gpus), int(cfg.runtime.max_gpus)))
     gd = load_game_data(cfg.game.data, cfg.game.tables)
     vocab = Vocab(gd, TokenConfig.from_config(cfg.tokens))
     data = load(im.data)
@@ -199,11 +229,12 @@ def train(cfg) -> dict:
     amp = {"bf16": torch.bfloat16, "fp16": torch.float16}.get(str(cfg.runtime.mixed_precision))
     model = Imitation(policy, [float(x) for x in cfg.env.game.reward.placement], float(im.value_coef), float(im.placement_coef), amp)
     out = Path(im.out)
+    tracker = tracking.start(cfg, "pretrain-policy", out, gpus=used)
     args = TrainingArguments(
         output_dir=str(out), num_train_epochs=float(im.epochs), per_device_train_batch_size=int(im.batch_size),
         per_device_eval_batch_size=int(im.eval_batch_size), learning_rate=float(im.lr), weight_decay=float(im.weight_decay),
         warmup_steps=int(float(im.warmup_ratio) * float(im.epochs) * -(-len(tr) // int(im.batch_size))), lr_scheduler_type=str(im.lr_scheduler),
-        logging_steps=int(im.logging_steps), eval_strategy="epoch", save_strategy="no", report_to=[],
+        logging_steps=int(im.logging_steps), eval_strategy="epoch", save_strategy="no", report_to=["wandb"] if tracker.on else [],
         seed=int(cfg.seed), dataloader_num_workers=0, remove_unused_columns=False, label_names=["labels"], disable_tqdm=True,
     )  # fmt: skip  (mixed precision is applied inside Imitation.forward)
     trainer = Trainer(model=model, args=args, train_dataset=DecisionDataset(data, tr), eval_dataset=DecisionDataset(data, ev),
@@ -216,4 +247,6 @@ def train(cfg) -> dict:
                **{k: float(v) for k, v in metrics.items() if isinstance(v, (int, float))}, "policy": str(out / "policy.pt")}  # fmt: skip
     with open(out / "summary.json", "w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=1)
+    tracker.summary(summary)
+    tracker.finish()
     return summary

@@ -69,8 +69,7 @@ def _policy_games(cfg, n_games: int) -> list[dict]:
     gd = load_game_data(cfg.game.data, cfg.game.tables)
     vocab = Vocab(gd, TokenConfig.from_config(cfg.tokens))
     policy = build_policy(cfg.model.policy, vocab).to(device).eval()
-    state = torch.load(str(cfg.analysis.policy_checkpoint), map_location=device, weights_only=True)
-    policy.load_state_dict(state["model"] if isinstance(state, dict) and "model" in state else state)
+    ppo.load_weights(policy, torch.load(str(cfg.analysis.policy_checkpoint), map_location=device, weights_only=True), cfg.analysis.policy_checkpoint)
     vec = VecGames(int(cfg.analysis.workers), ppo.worker_init(cfg_dict, int(cfg.seed) + 17, log_boards=True))
     try:
         amp = ppo.amp_dtype_of(cfg.runtime.mixed_precision) if device.type == "cuda" else None

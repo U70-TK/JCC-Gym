@@ -74,3 +74,27 @@ def test_reward_tables_name_real_items(gd):
     for path in [folder / "tables.yaml", *sorted((folder / "tables").glob("*.yaml"))]:
         walk(yaml.safe_load(path.read_text(encoding="utf-8")))
     assert unknown == []
+
+
+def test_memory_and_tracking_are_config_groups():
+    from jccgym.tokens import TokenConfig
+
+    cfg = load_config([])
+    assert cfg.tokens.memory.enabled and cfg.tracking.backend == "wandb" and cfg.choices["tokens/memory"] == "default"
+    off = load_config(["tokens/memory=off", "tracking=none", "tokens.memory.rounds=3"])
+    assert not off.tokens.memory.enabled and off.tokens.memory.rounds == 3 and off.tracking.backend == "none"
+    assert not TokenConfig.from_config(off.tokens).memory.enabled and TokenConfig.from_config(cfg.tokens).memory.rounds == cfg.tokens.memory.rounds
+    assert load_config(["experiment=smoke"]).tracking.backend == "none"
+
+
+def test_tracking_is_a_no_op_when_off(tmp_path):
+    from jccgym import tracking
+
+    for overrides in (["tracking=none"], []):  # the second relies on WANDB_MODE=disabled (tests/conftest.py)
+        t = tracking.start(load_config(overrides + [f"run_dir={tmp_path}"]), "test", tmp_path)
+        assert not t.on and t.url is None
+        t.log({"a": 1.0}, step=0)
+        t.summary({"b": 2})
+        t.table("rows", [{"x": 1, "y": [1, 2]}])
+        t.finish()
+    assert not (tmp_path / "wandb").exists()

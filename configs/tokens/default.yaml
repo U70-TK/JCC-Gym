@@ -1,6 +1,6 @@
 # How game states become token sequences (jccgym.tokens). The vocabulary itself is built from the
 # dataset: one token per champion, item, trait, augment, board hex, action, plus number buckets.
-policy_max_len: 512              # one player's view of the game, left-padded; the last position acts
+policy_max_len: 768              # one player's view of the game, left-padded; the last position acts
 duel_max_len: 256                # two boards for the scorer
 opponents: boards                # what a player sees of the others: boards | summary | none
 opponent_units: 10               # at most this many units per opponent board
@@ -11,3 +11,4 @@ gold_max: 150
 hp_step: 5
 action_markers: true            # mark each slot with the token of the action that targets it (see jccgym.tokens)
 unit_detail: true               # per own unit: copies held and its traits; per shop champion: copies held and its traits
+# What the player remembers is the sub-group tokens/memory (default: on; `tokens/memory=off` for none).

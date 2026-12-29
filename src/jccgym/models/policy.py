@@ -23,6 +23,10 @@ class ModernBertDecoderPolicy(nn.Module):
     at the last position are the policy. The language-model head is the model's own (tied to the
     token embeddings), so an action's logit is the match between the state and that action's
     embedding. Value and placement heads read the same last hidden state.
+
+    The prompt also holds the player's memory when ``tokens.memory`` is on: finished rounds and
+    earlier shops before the state, this round's own actions (as the same action tokens the
+    model outputs) right before the acting position.
     """
 
     def __init__(self, vocab, n_actions: int, hidden_size: int = 384, num_hidden_layers: int = 10, num_attention_heads: int = 6,

@@ -2,6 +2,7 @@
 defaults:
   - model/scorer: modernbert_tiny
   - model/policy: modernbert_decoder_tiny
+  - tracking: none            # a smoke check opens no wandb run
 runtime: {cpu_workers: 8, max_gpus: 1}
 datagen: {fights: {pairs: 4000, shard_size: 2000}}
 train:

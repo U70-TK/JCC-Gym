@@ -1,0 +1,9 @@
+# What a player remembers, written into the policy's input (jccgym.game.memory, jccgym.tokens).
+# The game keeps the log in any case; these settings choose what the policy is shown of it.
+enabled: true
+rounds: 8                        # finished rounds described, most recent last: when, result, who was fought,
+                                 # health after and lost, gold, level, refreshes, experience bought
+round_buys: 3                    # champions bought in a finished round that are named
+shops: 3                         # earlier shops, most recent last
+actions: 30                      # this round's own actions so far, each with the champion or item it touched
+opponents: true                  # a seat token on every opponent and in every past fight, and how many fights ago each was met

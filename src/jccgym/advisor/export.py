@@ -53,7 +53,29 @@ def describe_state(game, pid: int) -> str:
         top = sorted(((n, name) for name, n in game.traits(q).items() if qt[name] >= 0), reverse=True)[:3]
         others.append(f"{int(q.hp)} health, level {q.level}, " + ("+".join(f"{n}{name}" for n, name in top) or "no traits"))
     lines.append("Opponents: " + "; ".join(others))
+    lines += describe_memory(game, pid)
     return "\n".join(lines)
+
+
+def describe_memory(game, pid: int, rounds: int = 5) -> list[str]:
+    """What the player remembers (``jccgym.game.memory``): the last rounds and this round's actions."""
+    gd, mem = game.gd, game.players[pid].memory
+    name = lambda key: gd.champion(key).name if key in game.cost else str(key)  # noqa: E731
+    lines = []
+    past = []
+    for r in mem.rounds[-rounds:]:
+        what = {"win": "won", "loss": f"lost {r.lost:.0f} health", "draw": "drew", "pve": "monsters", "carousel": "carousel"}[r.result]
+        bought = f", bought {' '.join(name(k) for k in r.bought[:4])}" if r.bought else ""
+        past.append(f"{r.stage}-{r.round} {what}{f', {r.rerolls} refreshes' if r.rerolls else ''}{bought}")
+    if past:
+        lines.append("Earlier rounds: " + "; ".join(past))
+    done = []
+    for action, objects in mem.actions:
+        kind = A.decode(action)[0]
+        done.append(f"{kind} {' '.join(name(n) if k == 'c' else str(n) for k, n in objects)}".strip())
+    if done:
+        lines.append("Done this round: " + ", ".join(done))
+    return lines
 
 
 def describe_option(game, pid: int, action: int) -> str:

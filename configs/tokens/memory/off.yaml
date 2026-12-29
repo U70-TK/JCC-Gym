@@ -1,0 +1,4 @@
+# No memory: the policy sees the present state only. The vocabulary and the input are then the
+# ones of checkpoints trained before memory was added.
+defaults: [default]
+enabled: false

@@ -133,4 +133,29 @@ def build(cfg, games: list[dict] | None = None, champions: list[str] | None = No
         json.dump(rep, fh, ensure_ascii=False, indent=1)
     with open(out / "report.md", "w", encoding="utf-8") as fh:
         fh.write(to_markdown(rep))
+    track(cfg, rep, out)
     return rep
+
+
+def track(cfg, rep: dict, out) -> None:
+    """Upload the report's tables to the tracking run (nothing happens when tracking is off)."""
+    from jccgym import tracking
+
+    tracker = tracking.start(cfg, "report", out, gpus=[])
+    if not tracker.on:
+        return
+    try:
+        tracker.summary({"games": rep["meta"]["games"], "player": rep["meta"]["player"], "patch": str(rep["meta"]["patch"]),
+                         "lineups": len(rep["tiers"]), "seconds": rep["meta"]["seconds"]})  # fmt: skip
+        tracker.table("tiers", rep["tiers"])
+        tracker.table("stage_winners", [{"stage": stage, **r} for stage, rows in rep["stages"].items() for r in rows])
+        tracker.table("transitions", rep["transitions"])
+        tracker.table("forced_switches", rep.get("switches") or [])
+        tracker.table("item_builds", [{"champion": b.get("champion"), "star": b.get("star"), "stage": b.get("stage"),
+                                       "best_build": " + ".join(b["builds"][0]["build"]) if b.get("builds") else "",
+                                       "win_rate": b["builds"][0]["win_rate"] if b.get("builds") else None,
+                                       "components": " ".join(b["builds"][0]["components"]) if b.get("builds") else "",
+                                       "single_items": ", ".join(f"{s['item']} {s['win_rate']:.0%}" for s in b.get("single_items", [])[:5])}
+                                      for b in rep["builds"]])  # fmt: skip
+    finally:
+        tracker.finish()

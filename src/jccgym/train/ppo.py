@@ -42,7 +42,7 @@ def _widen(tokens: np.ndarray, width: int) -> np.ndarray:
 
 
 def collect(vec, policies: list[nn.Module], n_games: int, parallel: int, seats: dict, seed: int, device, amp_dtype, batch: int, gamma: float, lam: float,
-            lam_action: float = 1.0) -> dict:  # fmt: skip
+            lam_action: float = 1.0, greedy: bool = False) -> dict:  # fmt: skip
     """Play ``n_games`` games and return the learner seats' decisions with advantages.
 
     ``gamma`` and ``lam`` apply once per round, not per decision: a player takes a few dozen
@@ -101,7 +101,7 @@ def collect(vec, policies: list[nn.Module], n_games: int, parallel: int, seats: 
                     ids = torch.from_numpy(tokens[idx].astype(np.int64)).to(device)
                     mask = _unpack(torch.from_numpy(packed[idx]).to(device))
                     with torch.autocast(device.type, dtype=amp_dtype, enabled=amp_dtype is not None):
-                        a, lp, v = act(model, ids, ids != 0, mask)
+                        a, lp, v = act(model, ids, ids != 0, mask, greedy=greedy)
                     out_actions[idx] = a.cpu().numpy()
                     logp[idx] = lp.float().cpu().numpy()
                     value[idx] = v.float().cpu().numpy()
@@ -343,6 +343,48 @@ def next_lr(lr: float, stats: dict, ppo) -> float:
     return float(min(float(ppo.lr_max), max(float(ppo.lr_min), lr)))
 
 
+_KIND = [A.decode(a)[0] for a in range(A.N_ACTIONS)]
+KINDS = tuple(dict.fromkeys(_KIND))
+
+
+def describe_decisions(data: dict) -> dict:
+    """What the learner did and saw this iteration: share of each kind of action, length of its input."""
+    kinds = np.asarray([KINDS.index(k) for k in _KIND])[data["action"]]
+    share = np.bincount(kinds, minlength=len(KINDS)) / max(1, len(kinds))
+    lengths = (data["tokens"] != 0).sum(1)
+    return {**{f"share_{k}": float(s) for k, s in zip(KINDS, share)}, "tokens_mean": float(lengths.mean()), "tokens_max": int(lengths.max())}
+
+
+def chart_names(row: dict) -> dict:
+    """The metrics of one iteration under the section names of the tracking UI."""
+    out = {}
+    for k, v in row.items():
+        if not isinstance(v, (int, float)) or k == "iteration":
+            continue
+        if k.startswith("placement_") or k in ("learner_top4", "learner_first", "episode_return"):
+            out[f"play/{k}"] = v
+        elif k.startswith("share_"):
+            out[f"actions/{k[6:]}"] = v
+        elif k.endswith("_seconds") or k == "decisions_per_second":
+            out[f"speed/{k}"] = v
+        elif k in ("games", "decisions", "learner_decisions", "unfinished_streams", "tokens_mean", "tokens_max", "games_total", "decisions_total"):
+            out[f"data/{k}"] = v
+        else:
+            out[f"ppo/{k}"] = v
+    return out
+
+
+def load_weights(policy: nn.Module, state: dict, source) -> None:
+    """Load a state dict; a checkpoint made with another token set gets an error that says so."""
+    try:
+        policy.load_state_dict(state["model"] if "model" in state else state)
+    except RuntimeError as e:
+        if "size mismatch" in str(e):
+            raise RuntimeError(f"{source} does not fit this configuration: it was trained with a different vocabulary or model size. "
+                               "A checkpoint from before memory was added needs `tokens/memory=off`.") from e  # fmt: skip
+        raise
+
+
 def summarize_games(games: list[dict]) -> dict:
     by_kind: dict[str, list[int]] = {}
     for g in games:
@@ -353,6 +395,40 @@ def summarize_games(games: list[dict]) -> dict:
         out["learner_top4"] = float(np.mean([p <= 4 for p in by_kind["learner"]]))
         out["learner_first"] = float(np.mean([p == 1 for p in by_kind["learner"]]))
     return out
+
+
+def evaluate(cfg, checkpoint, games: int = 64, greedy: bool = False, seed: int = 4242) -> dict:
+    """How a checkpoint fares: it plays ``selfplay.learner_seats`` seats of each game, scripted players the rest.
+
+    Returns the average placement of each kind of seat, the policy's top-four and first-place
+    rates, the share of each kind of action it took and the length of its input.
+    """
+    from omegaconf import OmegaConf
+
+    from jccgym.data import load_game_data
+    from jccgym.envs.vec import VecGames
+    from jccgym.models import build_policy
+    from jccgym.runtime import select_gpus
+    from jccgym.tokens import TokenConfig, Vocab
+
+    select_gpus(list(cfg.runtime.gpus), max_count=1)
+    device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    cfg_dict = OmegaConf.to_container(cfg, resolve=True)
+    gd = load_game_data(cfg.game.data, cfg.game.tables)
+    vocab = Vocab(gd, TokenConfig.from_config(cfg.tokens))
+    policy = build_policy(cfg.model.policy, vocab).to(device).eval()
+    load_weights(policy, torch.load(str(checkpoint), map_location=device, weights_only=True), checkpoint)
+    n_learn = int(cfg.selfplay.learner_seats)
+    seats = {"learner": n_learn, "snapshot": 0, "n_snap": 1, "bots": dict(cfg.selfplay.bots)}
+    vec = VecGames(int(cfg.runtime.cpu_workers), worker_init(cfg_dict, seed))
+    try:
+        amp = amp_dtype_of(cfg.runtime.mixed_precision) if device.type == "cuda" else None
+        data = collect(vec, [policy], games, int(cfg.train.ppo.envs_per_worker), seats, seed, device, amp, int(cfg.train.ppo.inference_batch), 1.0, 1.0, greedy=greedy)
+    finally:
+        vec.close()
+    seat_games = max(1, len(data["games"]) * n_learn)
+    return {"checkpoint": str(checkpoint), "games": len(data["games"]), "greedy": greedy, "learner_seats": n_learn, **summarize_games(data["games"]),
+            "decisions_per_seat": data["n"] / seat_games, **describe_decisions(data), "seconds": round(data["seconds"], 1)}  # fmt: skip
 
 
 def plan_gpus(cfg) -> tuple[int | None, list[int | None]]:
@@ -377,6 +453,7 @@ def train(cfg) -> dict:
     """Run self-play PPO as configured by ``cfg.train.ppo`` and ``cfg.selfplay``."""
     from omegaconf import OmegaConf
 
+    from jccgym import tracking
     from jccgym.data import load_game_data
     from jccgym.models import build_policy
     from jccgym.runtime import select_gpus, stop_on_sigterm, write_pid
@@ -413,17 +490,20 @@ def train(cfg) -> dict:
     OmegaConf.save(cfg, out / "config.yaml")
     vocab.save_tokenizer(out / "tokenizer")
     start = 0
+    totals = {"games": 0, "decisions": 0}
     if ppo.resume:
         ck = torch.load(ppo.resume, map_location=device, weights_only=False)
-        policy.load_state_dict(ck["model"])
+        load_weights(policy, ck, ppo.resume)
         optimizer.load_state_dict(ck["optimizer"])
         start = int(ck["iteration"]) + 1
+        totals.update(ck.get("totals", {}))
     elif ppo.get("init_from"):
-        state = torch.load(str(ppo.init_from), map_location=device, weights_only=True)
-        policy.load_state_dict(state["model"] if "model" in state else state)
+        load_weights(policy, torch.load(str(ppo.init_from), map_location=device, weights_only=True), ppo.init_from)
     pool = sorted((out / "pool").glob("iter_*.pt"))
     rng = np.random.default_rng(int(cfg.seed))
     history = []
+    # opened after the actors were started, so that they do not inherit the tracking service
+    tracker = tracking.start(cfg, "train-policy", out, resume=bool(ppo.resume), gpus=sorted({g for g in [learner_gpu, *actor_gpus] if g is not None}))
     try:
         for it in range(start, int(ppo.iterations)):
             t0 = time.perf_counter()
@@ -448,15 +528,19 @@ def train(cfg) -> dict:
                 for group in optimizer.param_groups:
                     group["lr"] = next_lr(stats["lr"], stats, ppo)
             games = [g for p in parts for g in p["games"]]
+            totals["games"] += len(games)
+            totals["decisions"] += sum(p["decisions"] for p in parts)
             row = {
                 "iteration": it, "games": len(games), "learner_decisions": data["n"], "decisions": sum(p["decisions"] for p in parts),
+                "games_total": totals["games"], "decisions_total": totals["decisions"],
                 "collect_seconds": t1 - t0, "update_seconds": time.perf_counter() - t1, "decisions_per_second": sum(p["decisions"] for p in parts) / max(1e-9, t1 - t0),
                 "episode_return": float(np.mean([p["episode_return"] for p in parts])), "unfinished_streams": sum(p["unfinished"] for p in parts),
-                **summarize_games(games), **stats,
+                **summarize_games(games), **describe_decisions(data), **stats, "critic_only": float(warmup),
             }  # fmt: skip
             history.append(row)
             with open(out / "metrics.jsonl", "a", encoding="utf-8") as fh:
                 fh.write(json.dumps(row) + "\n")
+            tracker.log(chart_names(row), step=it)
             if it % int(ppo.log_every) == 0:
                 print(f"iter {it}: games {row['games']}  learner placement {row.get('placement_learner', float('nan')):.2f}  return {row['episode_return']:+.3f}  "
                       f"entropy {row.get('entropy', float('nan')):.2f}  kl {row.get('kl_last', float('nan')):.4f}  steps {int(row['minibatches'])}/{int(row['planned'])}"
@@ -469,8 +553,9 @@ def train(cfg) -> dict:
                     old.unlink(missing_ok=True)
                 pool = pool[-int(sp.pool_size) :]
             if (it + 1) % int(ppo.checkpoint_every) == 0 or it + 1 == int(ppo.iterations):
-                torch.save({"model": policy.state_dict(), "optimizer": optimizer.state_dict(), "iteration": it}, out / "checkpoint.pt")
+                torch.save({"model": policy.state_dict(), "optimizer": optimizer.state_dict(), "iteration": it, "totals": dict(totals)}, out / "checkpoint.pt")
     finally:
+        tracker.finish()
         for conn, _proc in actors:
             try:
                 conn.send(("close",))

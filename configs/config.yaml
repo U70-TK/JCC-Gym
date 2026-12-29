@@ -7,6 +7,7 @@ defaults:
   - game: default
   - sim: default
   - tokens: default
+  - tokens/memory: default
   - env/game: default
   - env/duel: default
   - model/scorer: modernbert_small
@@ -19,6 +20,7 @@ defaults:
   - analysis: default
   - serve: vllm
   - advisor: default
+  - tracking: wandb
 
 seed: 0
 run_dir: runs/${experiment_name}     # everything a run writes goes below this folder

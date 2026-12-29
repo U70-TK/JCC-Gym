@@ -56,13 +56,14 @@ def train(cfg) -> dict:
     """Train ``cfg.model.scorer`` on the fights in ``cfg.train.scorer.data``; export for serving."""
     from transformers import Trainer, TrainingArguments
 
+    from jccgym import tracking
     from jccgym.data import load_game_data
     from jccgym.models import build_scorer
     from jccgym.runtime import select_gpus
     from jccgym.tokens import TokenConfig, Vocab
 
     t = cfg.train.scorer
-    select_gpus(list(cfg.runtime.gpus), max_count=min(int(t.gpus), int(cfg.runtime.max_gpus)))
+    used = select_gpus(list(cfg.runtime.gpus), max_count=min(int(t.gpus), int(cfg.runtime.max_gpus)))
     gd = load_game_data(cfg.game.data, cfg.game.tables)
     vocab = Vocab(gd, TokenConfig.from_config(cfg.tokens))
     ids, labels, index = fights.load(t.data)
@@ -84,11 +85,12 @@ def train(cfg) -> dict:
             return (loss, out) if return_outputs else loss
 
     out = Path(t.out)
+    tracker = tracking.start(cfg, "train-scorer", out, gpus=used)
     args = TrainingArguments(
         output_dir=str(out), num_train_epochs=float(t.epochs), per_device_train_batch_size=int(t.batch_size),
         per_device_eval_batch_size=int(t.eval_batch_size), learning_rate=float(t.lr), weight_decay=float(t.weight_decay),
         warmup_steps=int(float(t.warmup_ratio) * float(t.epochs) * -(-len(tr) // int(t.batch_size))), lr_scheduler_type=str(t.lr_scheduler), logging_steps=int(t.logging_steps),
-        eval_strategy="epoch", save_strategy="epoch", save_total_limit=int(t.save_total_limit), report_to=[],
+        eval_strategy="epoch", save_strategy="epoch", save_total_limit=int(t.save_total_limit), report_to=["wandb"] if tracker.on else [],
         bf16=cfg.runtime.mixed_precision == "bf16", fp16=cfg.runtime.mixed_precision == "fp16", seed=int(cfg.seed),
         dataloader_num_workers=int(t.dataloader_workers), remove_unused_columns=False, label_names=["labels"], disable_tqdm=True,
     )  # fmt: skip
@@ -107,4 +109,6 @@ def train(cfg) -> dict:
                **{k: float(v) for k, v in metrics.items() if isinstance(v, (int, float))}, "export": str(export)}  # fmt: skip
     with open(out / "summary.json", "w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=1)
+    tracker.summary(summary)
+    tracker.finish()
     return summary
